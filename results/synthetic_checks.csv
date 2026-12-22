@@ -1,0 +1,8 @@
+model,variant,split,n,correct,predicted_B
+frozen,shuffled,validation,96,57,71
+fixed,shuffled,validation,96,95,41
+shuffled,shuffled,validation,96,95,41
+fixed_lr1e-4,shuffled,validation,96,44,30
+fixed_lr1e-4,fixed,train,528,329,173
+shuffled_lr1e-4,shuffled,validation,96,42,96
+shuffled_lr1e-4,shuffled,train,528,291,528

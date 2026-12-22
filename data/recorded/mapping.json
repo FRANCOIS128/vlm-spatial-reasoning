@@ -1,0 +1,8292 @@
+[
+  {
+    "id": "q001",
+    "source_id": "154_0",
+    "image_id": "i001",
+    "image_path": "data/recorded/images/i001.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is bleach cleanser on the left or right of bowl in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "bleach cleanser",
+    "reference": "bowl",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        20.0,
+        160.0,
+        180.0
+      ],
+      "reference": [
+        120.0,
+        20.0,
+        200.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        4,
+        176,
+        196
+      ],
+      "expanded": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        4,
+        200,
+        196
+      ],
+      "area_matched": [
+        0,
+        4,
+        200,
+        196
+      ],
+      "target_shift": [
+        16,
+        4,
+        200,
+        196
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "pair_shift": [
+        15,
+        4,
+        200,
+        196
+      ]
+    },
+    "localization_s": 2.666994750034064,
+    "crop_s": {
+      "target": 0.0012022079899907112,
+      "expanded": 0.0006972500123083591,
+      "pair": 0.0006998330354690552,
+      "area_matched": 0.0006642912048846483,
+      "target_shift": 0.0006712500471621752,
+      "expanded_shift": 0.0006715829949826002,
+      "pair_shift": 0.0006382500287145376
+    }
+  },
+  {
+    "id": "q002",
+    "source_id": "219_1",
+    "image_id": "i002",
+    "image_path": "data/recorded/images/i002.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pitcher base on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pitcher base",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        2.0,
+        60.0,
+        80.0
+      ],
+      "reference": [
+        80.0,
+        60.0,
+        200.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        0,
+        66,
+        88
+      ],
+      "expanded": [
+        0,
+        0,
+        101,
+        135
+      ],
+      "pair": [
+        0,
+        0,
+        200,
+        132
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        132
+      ],
+      "target_shift": [
+        26,
+        0,
+        96,
+        88
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        131,
+        135
+      ],
+      "pair_shift": [
+        15,
+        0,
+        200,
+        132
+      ]
+    },
+    "localization_s": 2.825963209150359,
+    "crop_s": {
+      "target": 0.00044233305379748344,
+      "expanded": 0.0004527501296252012,
+      "pair": 0.000460917130112648,
+      "area_matched": 0.00045108282938599586,
+      "target_shift": 0.00042391708120703697,
+      "expanded_shift": 0.0005533341318368912,
+      "pair_shift": 0.00046733301132917404
+    }
+  },
+  {
+    "id": "q003",
+    "source_id": "169_0",
+    "image_id": "i003",
+    "image_path": "data/recorded/images/i003.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is tuna fish can on the left or right of potted meat can in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "potted meat can",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        72.0,
+        92.0,
+        132.0,
+        144.0
+      ],
+      "reference": [
+        40.0,
+        0.0,
+        140.0,
+        40.0
+      ]
+    },
+    "crops": {
+      "target": [
+        66,
+        86,
+        138,
+        150
+      ],
+      "expanded": [
+        30,
+        55,
+        174,
+        181
+      ],
+      "pair": [
+        30,
+        0,
+        150,
+        159
+      ],
+      "area_matched": [
+        42,
+        38,
+        162,
+        197
+      ],
+      "target_shift": [
+        96,
+        86,
+        168,
+        150
+      ],
+      "expanded_shift": [
+        60,
+        55,
+        200,
+        181
+      ],
+      "pair_shift": [
+        27,
+        0,
+        175,
+        159
+      ]
+    },
+    "localization_s": 2.7841135829221457,
+    "crop_s": {
+      "target": 0.0004722920712083578,
+      "expanded": 0.0005266671068966389,
+      "pair": 0.00047454191371798515,
+      "area_matched": 0.00046783313155174255,
+      "target_shift": 0.0004511659499257803,
+      "expanded_shift": 0.0005367500707507133,
+      "pair_shift": 0.0005864580161869526
+    }
+  },
+  {
+    "id": "q004",
+    "source_id": "228_2",
+    "image_id": "i004",
+    "image_path": "data/recorded/images/i004.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. banana\nB. pitcher base\nOnly answer with a single capital letter from (A, B).",
+    "target": "banana",
+    "reference": "pitcher base",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        70.0,
+        80.0,
+        100.0,
+        120.0
+      ],
+      "reference": [
+        160.0,
+        40.0,
+        200.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        67,
+        76,
+        103,
+        124
+      ],
+      "expanded": [
+        49,
+        52,
+        121,
+        148
+      ],
+      "pair": [
+        57,
+        32,
+        200,
+        128
+      ],
+      "area_matched": [
+        14,
+        52,
+        157,
+        148
+      ],
+      "target_shift": [
+        97,
+        76,
+        133,
+        124
+      ],
+      "expanded_shift": [
+        79,
+        52,
+        151,
+        148
+      ],
+      "pair_shift": [
+        90,
+        32,
+        200,
+        128
+      ]
+    },
+    "localization_s": 2.4605711249168962,
+    "crop_s": {
+      "target": 0.0003580839838832617,
+      "expanded": 0.0004061248619109392,
+      "pair": 0.0004032908473163843,
+      "area_matched": 0.0004028750117868185,
+      "target_shift": 0.00034325011074543,
+      "expanded_shift": 0.0003962081391364336,
+      "pair_shift": 0.00046716583892703056
+    }
+  },
+  {
+    "id": "q005",
+    "source_id": "94_1",
+    "image_id": "i005",
+    "image_path": "data/recorded/images/i005.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        56.0,
+        70.0,
+        96.0,
+        130.0
+      ],
+      "reference": [
+        0.0,
+        50.0,
+        32.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        52,
+        64,
+        100,
+        136
+      ],
+      "expanded": [
+        28,
+        28,
+        124,
+        172
+      ],
+      "pair": [
+        0,
+        42,
+        106,
+        138
+      ],
+      "area_matched": [
+        23,
+        52,
+        129,
+        148
+      ],
+      "target_shift": [
+        82,
+        64,
+        130,
+        136
+      ],
+      "expanded_shift": [
+        58,
+        28,
+        154,
+        172
+      ],
+      "pair_shift": [
+        0,
+        42,
+        139,
+        138
+      ]
+    },
+    "localization_s": 2.4254550840705633,
+    "crop_s": {
+      "target": 0.00036420789547264576,
+      "expanded": 0.0004061248619109392,
+      "pair": 0.00048675015568733215,
+      "area_matched": 0.0005002920515835285,
+      "target_shift": 0.0003372090868651867,
+      "expanded_shift": 0.0004193750210106373,
+      "pair_shift": 0.00040641590021550655
+    }
+  },
+  {
+    "id": "q006",
+    "source_id": "173_0",
+    "image_id": "i006",
+    "image_path": "data/recorded/images/i006.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is tuna fish can on the left or right of pudding box in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        50.0,
+        80.0,
+        130.0,
+        150.0
+      ],
+      "reference": [
+        130.0,
+        30.0,
+        190.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        42,
+        73,
+        138,
+        157
+      ],
+      "expanded": [
+        0,
+        31,
+        186,
+        199
+      ],
+      "pair": [
+        36,
+        18,
+        200,
+        162
+      ],
+      "area_matched": [
+        8,
+        43,
+        172,
+        187
+      ],
+      "target_shift": [
+        72,
+        73,
+        168,
+        157
+      ],
+      "expanded_shift": [
+        24,
+        31,
+        200,
+        199
+      ],
+      "pair_shift": [
+        69,
+        18,
+        200,
+        162
+      ]
+    },
+    "localization_s": 2.486354083986953,
+    "crop_s": {
+      "target": 0.0004986249841749668,
+      "expanded": 0.000594333978369832,
+      "pair": 0.0005462919361889362,
+      "area_matched": 0.000546041876077652,
+      "target_shift": 0.0004456669557839632,
+      "expanded_shift": 0.0006011670920997858,
+      "pair_shift": 0.0005285830702632666
+    }
+  },
+  {
+    "id": "q007",
+    "source_id": "123_1",
+    "image_id": "i007",
+    "image_path": "data/recorded/images/i007.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        132.0,
+        52.0,
+        176.0,
+        92.0
+      ],
+      "reference": [
+        76.0,
+        76.0,
+        112.0,
+        112.0
+      ]
+    },
+    "crops": {
+      "target": [
+        127,
+        48,
+        181,
+        96
+      ],
+      "expanded": [
+        101,
+        24,
+        200,
+        120
+      ],
+      "pair": [
+        66,
+        46,
+        186,
+        118
+      ],
+      "area_matched": [
+        80,
+        36,
+        200,
+        108
+      ],
+      "target_shift": [
+        151,
+        48,
+        200,
+        96
+      ],
+      "expanded_shift": [
+        125,
+        24,
+        200,
+        120
+      ],
+      "pair_shift": [
+        63,
+        46,
+        200,
+        118
+      ]
+    },
+    "localization_s": 2.9050878330599517,
+    "crop_s": {
+      "target": 0.0008808751590549946,
+      "expanded": 0.0009793750941753387,
+      "pair": 0.0006824578158557415,
+      "area_matched": 0.0005869159940630198,
+      "target_shift": 0.000665250001475215,
+      "expanded_shift": 0.0006352080963551998,
+      "pair_shift": 0.00045266677625477314
+    }
+  },
+  {
+    "id": "q008",
+    "source_id": "215_1",
+    "image_id": "i008",
+    "image_path": "data/recorded/images/i008.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of pitcher base in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "pitcher base",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        40.0,
+        40.0,
+        70.0
+      ],
+      "reference": [
+        120.0,
+        40.0,
+        200.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        37,
+        44,
+        73
+      ],
+      "expanded": [
+        0,
+        19,
+        67,
+        91
+      ],
+      "pair": [
+        0,
+        30,
+        200,
+        150
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        120
+      ],
+      "target_shift": [
+        28,
+        37,
+        74,
+        73
+      ],
+      "expanded_shift": [
+        5,
+        19,
+        97,
+        91
+      ],
+      "pair_shift": [
+        15,
+        30,
+        200,
+        150
+      ]
+    },
+    "localization_s": 2.1252166668418795,
+    "crop_s": {
+      "target": 0.0004323751199990511,
+      "expanded": 0.000481792027130723,
+      "pair": 0.0004363330081105232,
+      "area_matched": 0.0004402920603752136,
+      "target_shift": 0.00036033312790095806,
+      "expanded_shift": 0.00041658314876258373,
+      "pair_shift": 0.0004486250691115856
+    }
+  },
+  {
+    "id": "q009",
+    "source_id": "118_0",
+    "image_id": "i009",
+    "image_path": "data/recorded/images/i009.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        148.0,
+        72.0,
+        186.0,
+        96.0
+      ],
+      "reference": [
+        80.0,
+        80.0,
+        110.0,
+        110.0
+      ]
+    },
+    "crops": {
+      "target": [
+        144,
+        69,
+        190,
+        99
+      ],
+      "expanded": [
+        121,
+        55,
+        200,
+        113
+      ],
+      "pair": [
+        69,
+        68,
+        197,
+        114
+      ],
+      "area_matched": [
+        72,
+        61,
+        200,
+        107
+      ],
+      "target_shift": [
+        158,
+        69,
+        200,
+        99
+      ],
+      "expanded_shift": [
+        135,
+        55,
+        200,
+        113
+      ],
+      "pair_shift": [
+        68,
+        68,
+        200,
+        114
+      ]
+    },
+    "localization_s": 2.846550416899845,
+    "crop_s": {
+      "target": 0.0003673338796943426,
+      "expanded": 0.00038445787504315376,
+      "pair": 0.0002379578072577715,
+      "area_matched": 0.00022208387963473797,
+      "target_shift": 0.000321459025144577,
+      "expanded_shift": 0.00043095787987113,
+      "pair_shift": 0.0002238750457763672
+    }
+  },
+  {
+    "id": "q010",
+    "source_id": "165_2",
+    "image_id": "i010",
+    "image_path": "data/recorded/images/i010.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. tuna fish can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        92.0,
+        72.0,
+        150.0,
+        140.0
+      ],
+      "reference": [
+        20.0,
+        40.0,
+        80.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        86,
+        65,
+        156,
+        147
+      ],
+      "expanded": [
+        51,
+        24,
+        191,
+        188
+      ],
+      "pair": [
+        7,
+        30,
+        163,
+        150
+      ],
+      "area_matched": [
+        43,
+        46,
+        199,
+        166
+      ],
+      "target_shift": [
+        116,
+        65,
+        186,
+        147
+      ],
+      "expanded_shift": [
+        81,
+        24,
+        200,
+        188
+      ],
+      "pair_shift": [
+        4,
+        30,
+        196,
+        150
+      ]
+    },
+    "localization_s": 2.522955457912758,
+    "crop_s": {
+      "target": 0.00045545795001089573,
+      "expanded": 0.0005532500799745321,
+      "pair": 0.00047604204155504704,
+      "area_matched": 0.0004805000498890877,
+      "target_shift": 0.0004329171497374773,
+      "expanded_shift": 0.00047487509436905384,
+      "pair_shift": 0.0004282919690012932
+    }
+  },
+  {
+    "id": "q011",
+    "source_id": "79_0",
+    "image_id": "i011",
+    "image_path": "data/recorded/images/i011.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        40.0,
+        120.0,
+        80.0,
+        160.0
+      ],
+      "reference": [
+        100.0,
+        60.0,
+        140.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        36,
+        116,
+        84,
+        164
+      ],
+      "expanded": [
+        12,
+        92,
+        108,
+        188
+      ],
+      "pair": [
+        30,
+        50,
+        150,
+        170
+      ],
+      "area_matched": [
+        0,
+        80,
+        120,
+        200
+      ],
+      "target_shift": [
+        66,
+        116,
+        114,
+        164
+      ],
+      "expanded_shift": [
+        42,
+        92,
+        138,
+        188
+      ],
+      "pair_shift": [
+        63,
+        50,
+        147,
+        170
+      ]
+    },
+    "localization_s": 2.882203040877357,
+    "crop_s": {
+      "target": 0.00045654200948774815,
+      "expanded": 0.0005330001004040241,
+      "pair": 0.0005642080213874578,
+      "area_matched": 0.0005650410894304514,
+      "target_shift": 0.0004396250005811453,
+      "expanded_shift": 0.000527125084772706,
+      "pair_shift": 0.00041545811109244823
+    }
+  },
+  {
+    "id": "q012",
+    "source_id": "145_0",
+    "image_id": "i012",
+    "image_path": "data/recorded/images/i012.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large marker on the left or right of large clamp in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large marker",
+    "reference": "large clamp",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        132.0,
+        52.0,
+        199.8,
+        84.0
+      ],
+      "reference": [
+        20.0,
+        80.0,
+        132.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        125,
+        48,
+        200,
+        88
+      ],
+      "expanded": [
+        84,
+        29,
+        200,
+        107
+      ],
+      "pair": [
+        2,
+        43,
+        200,
+        149
+      ],
+      "area_matched": [
+        2,
+        15,
+        200,
+        121
+      ],
+      "target_shift": [
+        125,
+        48,
+        200,
+        88
+      ],
+      "expanded_shift": [
+        84,
+        29,
+        200,
+        107
+      ],
+      "pair_shift": [
+        2,
+        43,
+        200,
+        149
+      ]
+    },
+    "localization_s": 2.9112259158864617,
+    "crop_s": {
+      "target": 0.00033454084768891335,
+      "expanded": 0.00040366710163652897,
+      "pair": 0.0003859591670334339,
+      "area_matched": 0.0003937091678380966,
+      "target_shift": 0.00028200005181133747,
+      "expanded_shift": 0.0004012079443782568,
+      "pair_shift": 0.0003910418599843979
+    }
+  },
+  {
+    "id": "q013",
+    "source_id": "106_1",
+    "image_id": "i013",
+    "image_path": "data/recorded/images/i013.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        126.4,
+        40.0,
+        176.4,
+        80.0
+      ],
+      "reference": [
+        126.4,
+        40.0,
+        176.4,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        121,
+        36,
+        182,
+        84
+      ],
+      "expanded": [
+        91,
+        12,
+        200,
+        108
+      ],
+      "pair": [
+        121,
+        36,
+        182,
+        84
+      ],
+      "area_matched": [
+        121,
+        36,
+        182,
+        84
+      ],
+      "target_shift": [
+        145,
+        36,
+        200,
+        84
+      ],
+      "expanded_shift": [
+        115,
+        12,
+        200,
+        108
+      ],
+      "pair_shift": [
+        119,
+        36,
+        200,
+        84
+      ]
+    },
+    "localization_s": 3.6683047499973327,
+    "crop_s": {
+      "target": 0.00040883314795792103,
+      "expanded": 0.0005062918644398451,
+      "pair": 0.0003746659494936466,
+      "area_matched": 0.00039083301089704037,
+      "target_shift": 0.00041808304376900196,
+      "expanded_shift": 0.000484999967738986,
+      "pair_shift": 0.0003452498931437731
+    }
+  },
+  {
+    "id": "q014",
+    "source_id": "97_2",
+    "image_id": "i014",
+    "image_path": "data/recorded/images/i014.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. mug\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        130.0,
+        80.0,
+        199.8,
+        140.0
+      ],
+      "reference": [
+        76.0,
+        70.0,
+        150.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        123,
+        74,
+        200,
+        146
+      ],
+      "expanded": [
+        81,
+        38,
+        200,
+        182
+      ],
+      "pair": [
+        63,
+        63,
+        200,
+        147
+      ],
+      "area_matched": [
+        63,
+        68,
+        200,
+        152
+      ],
+      "target_shift": [
+        123,
+        74,
+        200,
+        146
+      ],
+      "expanded_shift": [
+        81,
+        38,
+        200,
+        182
+      ],
+      "pair_shift": [
+        63,
+        63,
+        200,
+        147
+      ]
+    },
+    "localization_s": 3.6776964999735355,
+    "crop_s": {
+      "target": 0.0005300829652696848,
+      "expanded": 0.0005156248807907104,
+      "pair": 0.0003800000995397568,
+      "area_matched": 0.0003723341505974531,
+      "target_shift": 0.000472125131636858,
+      "expanded_shift": 0.0005115419626235962,
+      "pair_shift": 0.0003690000157803297
+    }
+  },
+  {
+    "id": "q015",
+    "source_id": "78_3",
+    "image_id": "i015",
+    "image_path": "data/recorded/images/i015.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. mug\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        86.0,
+        74.0,
+        132.0,
+        112.0
+      ],
+      "reference": [
+        0.0,
+        74.0,
+        60.0,
+        112.0
+      ]
+    },
+    "crops": {
+      "target": [
+        81,
+        70,
+        137,
+        116
+      ],
+      "expanded": [
+        53,
+        47,
+        165,
+        139
+      ],
+      "pair": [
+        0,
+        70,
+        146,
+        116
+      ],
+      "area_matched": [
+        36,
+        70,
+        182,
+        116
+      ],
+      "target_shift": [
+        111,
+        70,
+        167,
+        116
+      ],
+      "expanded_shift": [
+        83,
+        47,
+        195,
+        139
+      ],
+      "pair_shift": [
+        0,
+        70,
+        179,
+        116
+      ]
+    },
+    "localization_s": 3.518202083883807,
+    "crop_s": {
+      "target": 0.0004093749448657036,
+      "expanded": 0.0004640419501811266,
+      "pair": 0.00022900011390447617,
+      "area_matched": 0.00021450011990964413,
+      "target_shift": 0.00038575008511543274,
+      "expanded_shift": 0.0004581250250339508,
+      "pair_shift": 0.00019279192201793194
+    }
+  },
+  {
+    "id": "q016",
+    "source_id": "226_0",
+    "image_id": "i016",
+    "image_path": "data/recorded/images/i016.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of banana in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "banana",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        32.0,
+        20.0,
+        90.0,
+        60.0
+      ],
+      "reference": [
+        70.0,
+        70.0,
+        110.0,
+        110.0
+      ]
+    },
+    "crops": {
+      "target": [
+        26,
+        16,
+        96,
+        64
+      ],
+      "expanded": [
+        0,
+        0,
+        131,
+        88
+      ],
+      "pair": [
+        24,
+        11,
+        118,
+        119
+      ],
+      "area_matched": [
+        14,
+        0,
+        108,
+        108
+      ],
+      "target_shift": [
+        56,
+        16,
+        126,
+        64
+      ],
+      "expanded_shift": [
+        21,
+        0,
+        161,
+        88
+      ],
+      "pair_shift": [
+        56,
+        11,
+        126,
+        119
+      ]
+    },
+    "localization_s": 2.9303627079352736,
+    "crop_s": {
+      "target": 0.0004367090296000242,
+      "expanded": 0.0003998749889433384,
+      "pair": 0.0005179590079933405,
+      "area_matched": 0.00048629194498062134,
+      "target_shift": 0.00035266694612801075,
+      "expanded_shift": 0.0003987499512732029,
+      "pair_shift": 0.00038195797242224216
+    }
+  },
+  {
+    "id": "q017",
+    "source_id": "111_2",
+    "image_id": "i017",
+    "image_path": "data/recorded/images/i017.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. large clamp\nB. mug\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        26.0,
+        72.0,
+        132.0,
+        120.0
+      ],
+      "reference": [
+        100.0,
+        40.0,
+        140.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        15,
+        67,
+        143,
+        125
+      ],
+      "expanded": [
+        0,
+        38,
+        200,
+        154
+      ],
+      "pair": [
+        14,
+        32,
+        152,
+        128
+      ],
+      "area_matched": [
+        10,
+        48,
+        148,
+        144
+      ],
+      "target_shift": [
+        45,
+        67,
+        173,
+        125
+      ],
+      "expanded_shift": [
+        0,
+        38,
+        200,
+        154
+      ],
+      "pair_shift": [
+        45,
+        32,
+        173,
+        128
+      ]
+    },
+    "localization_s": 3.769082457991317,
+    "crop_s": {
+      "target": 0.0003016658592969179,
+      "expanded": 0.0004336251877248287,
+      "pair": 0.00042866705916821957,
+      "area_matched": 0.00042983307503163815,
+      "target_shift": 0.00028050015680491924,
+      "expanded_shift": 0.0004247501492500305,
+      "pair_shift": 0.00044254190288484097
+    }
+  },
+  {
+    "id": "q018",
+    "source_id": "127_1",
+    "image_id": "i018",
+    "image_path": "data/recorded/images/i018.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        160.0,
+        60.0,
+        200.0,
+        80.0
+      ],
+      "reference": [
+        76.0,
+        80.0,
+        110.0,
+        110.0
+      ]
+    },
+    "crops": {
+      "target": [
+        156,
+        58,
+        200,
+        82
+      ],
+      "expanded": [
+        132,
+        46,
+        200,
+        94
+      ],
+      "pair": [
+        63,
+        55,
+        200,
+        115
+      ],
+      "area_matched": [
+        63,
+        40,
+        200,
+        100
+      ],
+      "target_shift": [
+        156,
+        58,
+        200,
+        82
+      ],
+      "expanded_shift": [
+        132,
+        46,
+        200,
+        94
+      ],
+      "pair_shift": [
+        63,
+        55,
+        200,
+        115
+      ]
+    },
+    "localization_s": 2.953554416075349,
+    "crop_s": {
+      "target": 0.0003529579844325781,
+      "expanded": 0.0003709588199853897,
+      "pair": 0.00027941586449742317,
+      "area_matched": 0.0002749161794781685,
+      "target_shift": 0.0002612920943647623,
+      "expanded_shift": 0.00035516684874892235,
+      "pair_shift": 0.0002747501712292433
+    }
+  },
+  {
+    "id": "q019",
+    "source_id": "204_0",
+    "image_id": "i019",
+    "image_path": "data/recorded/images/i019.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pudding box on the left or right of potted meat can in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "potted meat can",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        76.0,
+        96.0,
+        199.8
+      ],
+      "reference": [
+        140.0,
+        20.0,
+        198.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        63,
+        106,
+        200
+      ],
+      "expanded": [
+        0,
+        0,
+        162,
+        200
+      ],
+      "pair": [
+        0,
+        2,
+        200,
+        200
+      ],
+      "area_matched": [
+        0,
+        2,
+        200,
+        200
+      ],
+      "target_shift": [
+        22,
+        63,
+        136,
+        200
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        192,
+        200
+      ],
+      "pair_shift": [
+        15,
+        2,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.067320500034839,
+    "crop_s": {
+      "target": 0.000479165930300951,
+      "expanded": 0.0005789999850094318,
+      "pair": 0.0006899170111864805,
+      "area_matched": 0.0006774580106139183,
+      "target_shift": 0.0005117079708725214,
+      "expanded_shift": 0.0006695829797536135,
+      "pair_shift": 0.000631874892860651
+    }
+  },
+  {
+    "id": "q020",
+    "source_id": "223_2",
+    "image_id": "i020",
+    "image_path": "data/recorded/images/i020.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. mustard bottle\nB. banana\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "banana",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        152.0,
+        150.0,
+        199.8,
+        199.8
+      ],
+      "reference": [
+        70.0,
+        60.0,
+        110.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        147,
+        145,
+        200,
+        200
+      ],
+      "expanded": [
+        118,
+        115,
+        200,
+        200
+      ],
+      "pair": [
+        57,
+        46,
+        200,
+        200
+      ],
+      "area_matched": [
+        57,
+        46,
+        200,
+        200
+      ],
+      "target_shift": [
+        147,
+        145,
+        200,
+        200
+      ],
+      "expanded_shift": [
+        118,
+        115,
+        200,
+        200
+      ],
+      "pair_shift": [
+        57,
+        46,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.9206215830054134,
+    "crop_s": {
+      "target": 0.00046779215335845947,
+      "expanded": 0.0005075410008430481,
+      "pair": 0.0005776670295745134,
+      "area_matched": 0.0005761249922215939,
+      "target_shift": 0.0004506248515099287,
+      "expanded_shift": 0.000488499877974391,
+      "pair_shift": 0.0005776248872280121
+    }
+  },
+  {
+    "id": "q021",
+    "source_id": "209_0",
+    "image_id": "i021",
+    "image_path": "data/recorded/images/i021.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pitcher base on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pitcher base",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        80.0,
+        20.0,
+        120.0,
+        120.0
+      ],
+      "reference": [
+        2.0,
+        60.0,
+        50.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        76,
+        10,
+        124,
+        130
+      ],
+      "expanded": [
+        52,
+        0,
+        148,
+        190
+      ],
+      "pair": [
+        0,
+        10,
+        132,
+        130
+      ],
+      "area_matched": [
+        34,
+        10,
+        166,
+        130
+      ],
+      "target_shift": [
+        106,
+        10,
+        154,
+        130
+      ],
+      "expanded_shift": [
+        82,
+        0,
+        178,
+        190
+      ],
+      "pair_shift": [
+        0,
+        10,
+        165,
+        130
+      ]
+    },
+    "localization_s": 2.8848411662038416,
+    "crop_s": {
+      "target": 0.0004057080950587988,
+      "expanded": 0.00042095803655683994,
+      "pair": 0.0005549581255763769,
+      "area_matched": 0.0005493331700563431,
+      "target_shift": 0.0002533330116420984,
+      "expanded_shift": 0.0003618330229073763,
+      "pair_shift": 0.0004777910653501749
+    }
+  },
+  {
+    "id": "q022",
+    "source_id": "87_2",
+    "image_id": "i022",
+    "image_path": "data/recorded/images/i022.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. mug\nB. rubiks cube\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        96.0,
+        76.0,
+        140.0,
+        116.0
+      ],
+      "reference": [
+        40.0,
+        140.0,
+        96.0,
+        190.0
+      ]
+    },
+    "crops": {
+      "target": [
+        91,
+        72,
+        145,
+        120
+      ],
+      "expanded": [
+        65,
+        48,
+        171,
+        144
+      ],
+      "pair": [
+        30,
+        64,
+        150,
+        200
+      ],
+      "area_matched": [
+        58,
+        28,
+        178,
+        164
+      ],
+      "target_shift": [
+        121,
+        72,
+        175,
+        120
+      ],
+      "expanded_shift": [
+        95,
+        48,
+        200,
+        144
+      ],
+      "pair_shift": [
+        27,
+        64,
+        183,
+        200
+      ]
+    },
+    "localization_s": 2.475183292059228,
+    "crop_s": {
+      "target": 0.00042587495408952236,
+      "expanded": 0.0005035421345382929,
+      "pair": 0.0005230000242590904,
+      "area_matched": 0.0005243748892098665,
+      "target_shift": 0.0004208330065011978,
+      "expanded_shift": 0.0005029591266065836,
+      "pair_shift": 0.0005551669746637344
+    }
+  },
+  {
+    "id": "q023",
+    "source_id": "113_0",
+    "image_id": "i023",
+    "image_path": "data/recorded/images/i023.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of large clamp in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "large clamp",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        70.0,
+        38.0,
+        150.0
+      ],
+      "reference": [
+        40.0,
+        70.0,
+        140.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        62,
+        42,
+        158
+      ],
+      "expanded": [
+        0,
+        14,
+        65,
+        200
+      ],
+      "pair": [
+        0,
+        62,
+        154,
+        158
+      ],
+      "area_matched": [
+        0,
+        62,
+        154,
+        158
+      ],
+      "target_shift": [
+        26,
+        62,
+        72,
+        158
+      ],
+      "expanded_shift": [
+        3,
+        14,
+        95,
+        200
+      ],
+      "pair_shift": [
+        19,
+        62,
+        151,
+        158
+      ]
+    },
+    "localization_s": 2.83610074990429,
+    "crop_s": {
+      "target": 0.0003168329130858183,
+      "expanded": 0.00027895811945199966,
+      "pair": 0.00040033389814198017,
+      "area_matched": 0.00038937502540647984,
+      "target_shift": 0.00028562499210238457,
+      "expanded_shift": 0.00035337498411536217,
+      "pair_shift": 0.00043158396147191525
+    }
+  },
+  {
+    "id": "q024",
+    "source_id": "129_1",
+    "image_id": "i024",
+    "image_path": "data/recorded/images/i024.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        70.0,
+        70.0,
+        130.0,
+        110.0
+      ],
+      "reference": [
+        30.0,
+        30.0,
+        70.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        64,
+        66,
+        136,
+        114
+      ],
+      "expanded": [
+        28,
+        42,
+        172,
+        138
+      ],
+      "pair": [
+        20,
+        22,
+        140,
+        118
+      ],
+      "area_matched": [
+        40,
+        42,
+        160,
+        138
+      ],
+      "target_shift": [
+        94,
+        66,
+        166,
+        114
+      ],
+      "expanded_shift": [
+        58,
+        42,
+        200,
+        138
+      ],
+      "pair_shift": [
+        17,
+        22,
+        173,
+        118
+      ]
+    },
+    "localization_s": 3.7933537499047816,
+    "crop_s": {
+      "target": 0.0005198752041906118,
+      "expanded": 0.00042437505908310413,
+      "pair": 0.0004660829436033964,
+      "area_matched": 0.00045091682113707066,
+      "target_shift": 0.0003348342142999172,
+      "expanded_shift": 0.00040945783257484436,
+      "pair_shift": 0.0003982079215347767
+    }
+  },
+  {
+    "id": "q025",
+    "source_id": "120_0",
+    "image_id": "i025",
+    "image_path": "data/recorded/images/i025.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        140.0,
+        70.0,
+        180.0,
+        110.0
+      ],
+      "reference": [
+        20.0,
+        150.0,
+        100.0,
+        199.8
+      ]
+    },
+    "crops": {
+      "target": [
+        136,
+        66,
+        184,
+        114
+      ],
+      "expanded": [
+        112,
+        42,
+        200,
+        138
+      ],
+      "pair": [
+        4,
+        57,
+        196,
+        200
+      ],
+      "area_matched": [
+        8,
+        18,
+        200,
+        161
+      ],
+      "target_shift": [
+        156,
+        66,
+        200,
+        114
+      ],
+      "expanded_shift": [
+        132,
+        42,
+        200,
+        138
+      ],
+      "pair_shift": [
+        2,
+        57,
+        200,
+        200
+      ]
+    },
+    "localization_s": 3.6982621669303626,
+    "crop_s": {
+      "target": 0.00045425002463161945,
+      "expanded": 0.0005027910228818655,
+      "pair": 0.0005101670976728201,
+      "area_matched": 0.0005112090148031712,
+      "target_shift": 0.00042112497612833977,
+      "expanded_shift": 0.0003960828762501478,
+      "pair_shift": 0.0004934580065310001
+    }
+  },
+  {
+    "id": "q026",
+    "source_id": "116_1",
+    "image_id": "i026",
+    "image_path": "data/recorded/images/i026.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        154.0,
+        136.0,
+        200.0,
+        170.0
+      ],
+      "reference": [
+        20.0,
+        70.0,
+        70.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        149,
+        132,
+        200,
+        174
+      ],
+      "expanded": [
+        121,
+        112,
+        200,
+        194
+      ],
+      "pair": [
+        2,
+        60,
+        200,
+        180
+      ],
+      "area_matched": [
+        2,
+        80,
+        200,
+        200
+      ],
+      "target_shift": [
+        149,
+        132,
+        200,
+        174
+      ],
+      "expanded_shift": [
+        121,
+        112,
+        200,
+        194
+      ],
+      "pair_shift": [
+        2,
+        60,
+        200,
+        180
+      ]
+    },
+    "localization_s": 3.2185005419887602,
+    "crop_s": {
+      "target": 0.0017002499662339687,
+      "expanded": 0.0020353328436613083,
+      "pair": 0.0007575422059744596,
+      "area_matched": 0.0007289999630302191,
+      "target_shift": 0.0004360000602900982,
+      "expanded_shift": 0.000576582970097661,
+      "pair_shift": 0.000469875056296587
+    }
+  },
+  {
+    "id": "q027",
+    "source_id": "131_1",
+    "image_id": "i027",
+    "image_path": "data/recorded/images/i027.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is foam brick on the left or right of large marker in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "foam brick",
+    "reference": "large marker",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        160.0,
+        40.0,
+        200.0,
+        70.0
+      ],
+      "reference": [
+        80.0,
+        40.0,
+        100.0,
+        70.0
+      ]
+    },
+    "crops": {
+      "target": [
+        156,
+        37,
+        200,
+        73
+      ],
+      "expanded": [
+        132,
+        19,
+        200,
+        91
+      ],
+      "pair": [
+        68,
+        37,
+        200,
+        73
+      ],
+      "area_matched": [
+        68,
+        37,
+        200,
+        73
+      ],
+      "target_shift": [
+        156,
+        37,
+        200,
+        73
+      ],
+      "expanded_shift": [
+        132,
+        19,
+        200,
+        91
+      ],
+      "pair_shift": [
+        68,
+        37,
+        200,
+        73
+      ]
+    },
+    "localization_s": 3.0418371250852942,
+    "crop_s": {
+      "target": 0.0007092079613357782,
+      "expanded": 0.0005591658409684896,
+      "pair": 0.00019950000569224358,
+      "area_matched": 0.00020662485621869564,
+      "target_shift": 0.0003736251965165138,
+      "expanded_shift": 0.0004819580353796482,
+      "pair_shift": 0.00019337492994964123
+    }
+  },
+  {
+    "id": "q028",
+    "source_id": "192_1",
+    "image_id": "i028",
+    "image_path": "data/recorded/images/i028.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of pudding box in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        40.0,
+        60.0,
+        160.0
+      ],
+      "reference": [
+        80.0,
+        40.0,
+        160.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        28,
+        66,
+        172
+      ],
+      "expanded": [
+        0,
+        0,
+        101,
+        200
+      ],
+      "pair": [
+        0,
+        28,
+        176,
+        172
+      ],
+      "area_matched": [
+        0,
+        28,
+        176,
+        172
+      ],
+      "target_shift": [
+        26,
+        28,
+        96,
+        172
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        131,
+        200
+      ],
+      "pair_shift": [
+        19,
+        28,
+        173,
+        172
+      ]
+    },
+    "localization_s": 4.058388292090967,
+    "crop_s": {
+      "target": 0.000589792151004076,
+      "expanded": 0.0003854171372950077,
+      "pair": 0.000550874974578619,
+      "area_matched": 0.0005640420131385326,
+      "target_shift": 0.0003209169954061508,
+      "expanded_shift": 0.0004916670732200146,
+      "pair_shift": 0.0006135839503258467
+    }
+  },
+  {
+    "id": "q029",
+    "source_id": "180_2",
+    "image_id": "i029",
+    "image_path": "data/recorded/images/i029.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. pudding box\nB. banana\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "banana",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        40.0,
+        40.0,
+        120.0,
+        100.0
+      ],
+      "reference": [
+        0.0,
+        80.0,
+        40.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        32,
+        34,
+        128,
+        106
+      ],
+      "expanded": [
+        0,
+        0,
+        176,
+        142
+      ],
+      "pair": [
+        0,
+        30,
+        132,
+        150
+      ],
+      "area_matched": [
+        14,
+        10,
+        146,
+        130
+      ],
+      "target_shift": [
+        62,
+        34,
+        158,
+        106
+      ],
+      "expanded_shift": [
+        14,
+        0,
+        200,
+        142
+      ],
+      "pair_shift": [
+        0,
+        30,
+        165,
+        150
+      ]
+    },
+    "localization_s": 2.9677642919123173,
+    "crop_s": {
+      "target": 0.0007060000207275152,
+      "expanded": 0.0005462090484797955,
+      "pair": 0.0005438339430838823,
+      "area_matched": 0.000561750028282404,
+      "target_shift": 0.0004075830802321434,
+      "expanded_shift": 0.0005192081443965435,
+      "pair_shift": 0.0004740830045193434
+    }
+  },
+  {
+    "id": "q030",
+    "source_id": "163_3",
+    "image_id": "i030",
+    "image_path": "data/recorded/images/i030.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. power drill\nB. bowl\nOnly answer with a single capital letter from (A, B).",
+    "target": "power drill",
+    "reference": "bowl",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        140.0,
+        0.0,
+        200.0,
+        60.0
+      ],
+      "reference": [
+        20.0,
+        40.0,
+        100.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        134,
+        0,
+        200,
+        66
+      ],
+      "expanded": [
+        98,
+        0,
+        200,
+        102
+      ],
+      "pair": [
+        2,
+        0,
+        200,
+        132
+      ],
+      "area_matched": [
+        2,
+        0,
+        200,
+        132
+      ],
+      "target_shift": [
+        134,
+        0,
+        200,
+        66
+      ],
+      "expanded_shift": [
+        98,
+        0,
+        200,
+        102
+      ],
+      "pair_shift": [
+        2,
+        0,
+        200,
+        132
+      ]
+    },
+    "localization_s": 3.815169625217095,
+    "crop_s": {
+      "target": 0.0012207911349833012,
+      "expanded": 0.001084042014554143,
+      "pair": 0.000583041924983263,
+      "area_matched": 0.0005096250679343939,
+      "target_shift": 0.0004719169810414314,
+      "expanded_shift": 0.0005403750110417604,
+      "pair_shift": 0.00046250014565885067
+    }
+  },
+  {
+    "id": "q031",
+    "source_id": "148_1",
+    "image_id": "i031",
+    "image_path": "data/recorded/images/i031.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is scissors on the left or right of large clamp in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "scissors",
+    "reference": "large clamp",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        58.0,
+        60.0,
+        136.0,
+        136.0
+      ],
+      "reference": [
+        0.0,
+        0.0,
+        58.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        50,
+        52,
+        144,
+        144
+      ],
+      "expanded": [
+        3,
+        6,
+        191,
+        190
+      ],
+      "pair": [
+        0,
+        0,
+        150,
+        150
+      ],
+      "area_matched": [
+        22,
+        23,
+        172,
+        173
+      ],
+      "target_shift": [
+        80,
+        52,
+        174,
+        144
+      ],
+      "expanded_shift": [
+        33,
+        6,
+        200,
+        190
+      ],
+      "pair_shift": [
+        0,
+        0,
+        183,
+        150
+      ]
+    },
+    "localization_s": 2.5351939159445465,
+    "crop_s": {
+      "target": 0.0005310841370373964,
+      "expanded": 0.0006763329729437828,
+      "pair": 0.0006180829368531704,
+      "area_matched": 0.0006024169269949198,
+      "target_shift": 0.0005182081367820501,
+      "expanded_shift": 0.0006009161006659269,
+      "pair_shift": 0.0005536249373108149
+    }
+  },
+  {
+    "id": "q032",
+    "source_id": "133_3",
+    "image_id": "i032",
+    "image_path": "data/recorded/images/i032.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. large marker\nB. foam brick\nOnly answer with a single capital letter from (A, B).",
+    "target": "large marker",
+    "reference": "foam brick",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        46.0,
+        76.0,
+        140.0,
+        110.0
+      ],
+      "reference": [
+        20.0,
+        30.0,
+        50.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        36,
+        72,
+        150,
+        114
+      ],
+      "expanded": [
+        0,
+        52,
+        200,
+        134
+      ],
+      "pair": [
+        8,
+        22,
+        152,
+        118
+      ],
+      "area_matched": [
+        21,
+        45,
+        165,
+        141
+      ],
+      "target_shift": [
+        66,
+        72,
+        180,
+        114
+      ],
+      "expanded_shift": [
+        10,
+        52,
+        200,
+        134
+      ],
+      "pair_shift": [
+        5,
+        22,
+        185,
+        118
+      ]
+    },
+    "localization_s": 2.496454375097528,
+    "crop_s": {
+      "target": 0.00043195788748562336,
+      "expanded": 0.0003470419906079769,
+      "pair": 0.00044470815919339657,
+      "area_matched": 0.00041720899753272533,
+      "target_shift": 0.0002240829635411501,
+      "expanded_shift": 0.0003096249420195818,
+      "pair_shift": 0.00037012482061982155
+    }
+  },
+  {
+    "id": "q033",
+    "source_id": "152_3",
+    "image_id": "i033",
+    "image_path": "data/recorded/images/i033.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. large clamp\nB. wood block\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "wood block",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        136.0,
+        2.0,
+        199.8,
+        40.0
+      ],
+      "reference": [
+        2.0,
+        2.0,
+        200.0,
+        200.0
+      ]
+    },
+    "crops": {
+      "target": [
+        129,
+        0,
+        200,
+        44
+      ],
+      "expanded": [
+        91,
+        0,
+        200,
+        67
+      ],
+      "pair": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "target_shift": [
+        129,
+        0,
+        200,
+        44
+      ],
+      "expanded_shift": [
+        91,
+        0,
+        200,
+        67
+      ],
+      "pair_shift": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.8340163328684866,
+    "crop_s": {
+      "target": 0.0003387080505490303,
+      "expanded": 0.00037320912815630436,
+      "pair": 0.0006969580426812172,
+      "area_matched": 0.0006944579072296619,
+      "target_shift": 0.0003340838011354208,
+      "expanded_shift": 0.000354791060090065,
+      "pair_shift": 0.000681291101500392
+    }
+  },
+  {
+    "id": "q034",
+    "source_id": "201_1",
+    "image_id": "i034",
+    "image_path": "data/recorded/images/i034.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pudding box on the left or right of tuna fish can in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "tuna fish can",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        20.0,
+        20.0,
+        80.0,
+        60.0
+      ],
+      "reference": [
+        0.0,
+        60.0,
+        56.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        14,
+        16,
+        86,
+        64
+      ],
+      "expanded": [
+        0,
+        0,
+        122,
+        88
+      ],
+      "pair": [
+        0,
+        8,
+        88,
+        152
+      ],
+      "area_matched": [
+        6,
+        0,
+        94,
+        144
+      ],
+      "target_shift": [
+        44,
+        16,
+        116,
+        64
+      ],
+      "expanded_shift": [
+        8,
+        0,
+        152,
+        88
+      ],
+      "pair_shift": [
+        0,
+        8,
+        121,
+        152
+      ]
+    },
+    "localization_s": 3.6621070839464664,
+    "crop_s": {
+      "target": 0.00034687481820583344,
+      "expanded": 0.0004176660440862179,
+      "pair": 0.00038645812310278416,
+      "area_matched": 0.00038100010715425014,
+      "target_shift": 0.00034012505784630775,
+      "expanded_shift": 0.00037795910611748695,
+      "pair_shift": 0.00050595891661942
+    }
+  },
+  {
+    "id": "q035",
+    "source_id": "167_3",
+    "image_id": "i035",
+    "image_path": "data/recorded/images/i035.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. pudding box\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        90.0,
+        100.0,
+        180.0,
+        170.0
+      ],
+      "reference": [
+        0.0,
+        70.0,
+        100.0,
+        170.0
+      ]
+    },
+    "crops": {
+      "target": [
+        81,
+        93,
+        189,
+        177
+      ],
+      "expanded": [
+        27,
+        51,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        60,
+        198,
+        180
+      ],
+      "area_matched": [
+        2,
+        75,
+        200,
+        195
+      ],
+      "target_shift": [
+        101,
+        93,
+        200,
+        177
+      ],
+      "expanded_shift": [
+        47,
+        51,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        60,
+        200,
+        180
+      ]
+    },
+    "localization_s": 3.498074834002182,
+    "crop_s": {
+      "target": 0.0005154171958565712,
+      "expanded": 0.0005722078494727612,
+      "pair": 0.0004414580762386322,
+      "area_matched": 0.0004394578281790018,
+      "target_shift": 0.00045766704715788364,
+      "expanded_shift": 0.0006125420331954956,
+      "pair_shift": 0.00045170821249485016
+    }
+  },
+  {
+    "id": "q036",
+    "source_id": "95_1",
+    "image_id": "i036",
+    "image_path": "data/recorded/images/i036.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        120.0,
+        76.0,
+        170.0,
+        120.0
+      ],
+      "reference": [
+        4.0,
+        96.0,
+        50.0,
+        160.0
+      ]
+    },
+    "crops": {
+      "target": [
+        115,
+        71,
+        175,
+        125
+      ],
+      "expanded": [
+        85,
+        45,
+        200,
+        151
+      ],
+      "pair": [
+        0,
+        67,
+        187,
+        169
+      ],
+      "area_matched": [
+        13,
+        47,
+        200,
+        149
+      ],
+      "target_shift": [
+        145,
+        71,
+        200,
+        125
+      ],
+      "expanded_shift": [
+        115,
+        45,
+        200,
+        151
+      ],
+      "pair_shift": [
+        0,
+        67,
+        200,
+        169
+      ]
+    },
+    "localization_s": 2.493610000004992,
+    "crop_s": {
+      "target": 0.00045499997213482857,
+      "expanded": 0.0005283330101519823,
+      "pair": 0.00038424995727837086,
+      "area_matched": 0.0003827919717878103,
+      "target_shift": 0.0004740410950034857,
+      "expanded_shift": 0.000451207859441638,
+      "pair_shift": 0.0003642500378191471
+    }
+  },
+  {
+    "id": "q037",
+    "source_id": "160_0",
+    "image_id": "i037",
+    "image_path": "data/recorded/images/i037.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is bowl on the left or right of wood block in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "bowl",
+    "reference": "wood block",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        0.0,
+        200.0,
+        200.0
+      ],
+      "reference": [
+        80.0,
+        0.0,
+        200.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "expanded": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "target_shift": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.829936041031033,
+    "crop_s": {
+      "target": 0.0007241670973598957,
+      "expanded": 0.0007029580883681774,
+      "pair": 0.0006870839279145002,
+      "area_matched": 0.0006784170400351286,
+      "target_shift": 0.0006798750255256891,
+      "expanded_shift": 0.0006771250627934933,
+      "pair_shift": 0.0006827078759670258
+    }
+  },
+  {
+    "id": "q038",
+    "source_id": "83_0",
+    "image_id": "i038",
+    "image_path": "data/recorded/images/i038.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        80.0,
+        60.0,
+        120.0,
+        100.0
+      ],
+      "reference": [
+        20.0,
+        100.0,
+        60.0,
+        160.0
+      ]
+    },
+    "crops": {
+      "target": [
+        76,
+        56,
+        124,
+        104
+      ],
+      "expanded": [
+        52,
+        32,
+        148,
+        128
+      ],
+      "pair": [
+        10,
+        50,
+        130,
+        170
+      ],
+      "area_matched": [
+        40,
+        20,
+        160,
+        140
+      ],
+      "target_shift": [
+        106,
+        56,
+        154,
+        104
+      ],
+      "expanded_shift": [
+        82,
+        32,
+        178,
+        128
+      ],
+      "pair_shift": [
+        7,
+        50,
+        163,
+        170
+      ]
+    },
+    "localization_s": 2.5794621671084315,
+    "crop_s": {
+      "target": 0.0005489590112119913,
+      "expanded": 0.0005377079360187054,
+      "pair": 0.000565333990380168,
+      "area_matched": 0.000563375186175108,
+      "target_shift": 0.00044779200106859207,
+      "expanded_shift": 0.0005181669257581234,
+      "pair_shift": 0.0005313751753419638
+    }
+  },
+  {
+    "id": "q039",
+    "source_id": "199_1",
+    "image_id": "i039",
+    "image_path": "data/recorded/images/i039.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of pudding box in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        76.0,
+        40.0,
+        180.0,
+        140.0
+      ],
+      "reference": [
+        0.0,
+        40.0,
+        60.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        65,
+        30,
+        191,
+        150
+      ],
+      "expanded": [
+        3,
+        0,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        30,
+        198,
+        150
+      ],
+      "area_matched": [
+        2,
+        30,
+        200,
+        150
+      ],
+      "target_shift": [
+        85,
+        30,
+        200,
+        150
+      ],
+      "expanded_shift": [
+        23,
+        0,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        30,
+        200,
+        150
+      ]
+    },
+    "localization_s": 2.425012624822557,
+    "crop_s": {
+      "target": 0.0005652080290019512,
+      "expanded": 0.0006882080342620611,
+      "pair": 0.000432583037763834,
+      "area_matched": 0.00042854202911257744,
+      "target_shift": 0.0005413328763097525,
+      "expanded_shift": 0.0006170419510453939,
+      "pair_shift": 0.0004243329167366028
+    }
+  },
+  {
+    "id": "q040",
+    "source_id": "91_1",
+    "image_id": "i040",
+    "image_path": "data/recorded/images/i040.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        86.0,
+        80.0,
+        140.0,
+        120.0
+      ],
+      "reference": [
+        2.0,
+        20.0,
+        20.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        80,
+        76,
+        146,
+        124
+      ],
+      "expanded": [
+        48,
+        52,
+        178,
+        148
+      ],
+      "pair": [
+        0,
+        10,
+        154,
+        130
+      ],
+      "area_matched": [
+        36,
+        40,
+        190,
+        160
+      ],
+      "target_shift": [
+        110,
+        76,
+        176,
+        124
+      ],
+      "expanded_shift": [
+        78,
+        52,
+        200,
+        148
+      ],
+      "pair_shift": [
+        0,
+        10,
+        187,
+        130
+      ]
+    },
+    "localization_s": 2.3875779998488724,
+    "crop_s": {
+      "target": 0.0004562919493764639,
+      "expanded": 0.00045312498696148396,
+      "pair": 0.000493708997964859,
+      "area_matched": 0.0004938340280205011,
+      "target_shift": 0.0003663341049104929,
+      "expanded_shift": 0.0004527920391410589,
+      "pair_shift": 0.0004342920146882534
+    }
+  },
+  {
+    "id": "q041",
+    "source_id": "89_2",
+    "image_id": "i041",
+    "image_path": "data/recorded/images/i041.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. mug\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        106.0,
+        60.0,
+        150.0,
+        100.0
+      ],
+      "reference": [
+        20.0,
+        120.0,
+        80.0,
+        180.0
+      ]
+    },
+    "crops": {
+      "target": [
+        101,
+        56,
+        155,
+        104
+      ],
+      "expanded": [
+        75,
+        32,
+        181,
+        128
+      ],
+      "pair": [
+        7,
+        48,
+        163,
+        192
+      ],
+      "area_matched": [
+        44,
+        8,
+        200,
+        152
+      ],
+      "target_shift": [
+        131,
+        56,
+        185,
+        104
+      ],
+      "expanded_shift": [
+        105,
+        32,
+        200,
+        128
+      ],
+      "pair_shift": [
+        4,
+        48,
+        196,
+        192
+      ]
+    },
+    "localization_s": 4.239837457891554,
+    "crop_s": {
+      "target": 0.0005368748679757118,
+      "expanded": 0.0005430418532341719,
+      "pair": 0.00064316694624722,
+      "area_matched": 0.0006234999746084213,
+      "target_shift": 0.0004541249945759773,
+      "expanded_shift": 0.0005482921842485666,
+      "pair_shift": 0.000549208140000701
+    }
+  },
+  {
+    "id": "q042",
+    "source_id": "196_2",
+    "image_id": "i042",
+    "image_path": "data/recorded/images/i042.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. tuna fish can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        155.0,
+        62.0,
+        200.0,
+        100.0
+      ],
+      "reference": [
+        60.0,
+        60.0,
+        130.0,
+        130.0
+      ]
+    },
+    "crops": {
+      "target": [
+        150,
+        58,
+        200,
+        104
+      ],
+      "expanded": [
+        123,
+        35,
+        200,
+        127
+      ],
+      "pair": [
+        46,
+        53,
+        200,
+        137
+      ],
+      "area_matched": [
+        46,
+        39,
+        200,
+        123
+      ],
+      "target_shift": [
+        150,
+        58,
+        200,
+        104
+      ],
+      "expanded_shift": [
+        123,
+        35,
+        200,
+        127
+      ],
+      "pair_shift": [
+        46,
+        53,
+        200,
+        137
+      ]
+    },
+    "localization_s": 2.6207382921129465,
+    "crop_s": {
+      "target": 0.0004308330826461315,
+      "expanded": 0.00046495883725583553,
+      "pair": 0.00036358414217829704,
+      "area_matched": 0.00035924999974668026,
+      "target_shift": 0.0004204581491649151,
+      "expanded_shift": 0.00044387485831975937,
+      "pair_shift": 0.00034979195334017277
+    }
+  },
+  {
+    "id": "q043",
+    "source_id": "101_3",
+    "image_id": "i043",
+    "image_path": "data/recorded/images/i043.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. mustard bottle\nB. rubiks cube\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        86.0,
+        70.0,
+        132.0,
+        120.0
+      ],
+      "reference": [
+        160.0,
+        80.0,
+        200.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        81,
+        65,
+        137,
+        125
+      ],
+      "expanded": [
+        53,
+        35,
+        165,
+        155
+      ],
+      "pair": [
+        74,
+        65,
+        200,
+        125
+      ],
+      "area_matched": [
+        46,
+        65,
+        172,
+        125
+      ],
+      "target_shift": [
+        111,
+        65,
+        167,
+        125
+      ],
+      "expanded_shift": [
+        83,
+        35,
+        195,
+        155
+      ],
+      "pair_shift": [
+        107,
+        65,
+        200,
+        125
+      ]
+    },
+    "localization_s": 2.5201778339687735,
+    "crop_s": {
+      "target": 0.0005236668512225151,
+      "expanded": 0.0005672501865774393,
+      "pair": 0.0003226250410079956,
+      "area_matched": 0.0002935410011559725,
+      "target_shift": 0.00045299995690584183,
+      "expanded_shift": 0.0005387500859797001,
+      "pair_shift": 0.00036529218778014183
+    }
+  },
+  {
+    "id": "q044",
+    "source_id": "176_1",
+    "image_id": "i044",
+    "image_path": "data/recorded/images/i044.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is potted meat can on the left or right of pudding box in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "potted meat can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        120.0,
+        40.0,
+        160.0,
+        80.0
+      ],
+      "reference": [
+        40.0,
+        60.0,
+        120.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        116,
+        36,
+        164,
+        84
+      ],
+      "expanded": [
+        92,
+        12,
+        188,
+        108
+      ],
+      "pair": [
+        28,
+        32,
+        172,
+        128
+      ],
+      "area_matched": [
+        56,
+        12,
+        200,
+        108
+      ],
+      "target_shift": [
+        146,
+        36,
+        194,
+        84
+      ],
+      "expanded_shift": [
+        122,
+        12,
+        200,
+        108
+      ],
+      "pair_shift": [
+        25,
+        32,
+        200,
+        128
+      ]
+    },
+    "localization_s": 2.959156666882336,
+    "crop_s": {
+      "target": 0.0004386669024825096,
+      "expanded": 0.0005179587751626968,
+      "pair": 0.00042491708882153034,
+      "area_matched": 0.00041620898991823196,
+      "target_shift": 0.0004447090905159712,
+      "expanded_shift": 0.00045337481424212456,
+      "pair_shift": 0.0003637080080807209
+    }
+  },
+  {
+    "id": "q045",
+    "source_id": "137_1",
+    "image_id": "i045",
+    "image_path": "data/recorded/images/i045.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large clamp on the left or right of large marker in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "large marker",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        56.0,
+        70.0,
+        140.0,
+        130.0
+      ],
+      "reference": [
+        2.0,
+        50.0,
+        60.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        47,
+        64,
+        149,
+        136
+      ],
+      "expanded": [
+        0,
+        28,
+        199,
+        172
+      ],
+      "pair": [
+        0,
+        42,
+        154,
+        138
+      ],
+      "area_matched": [
+        21,
+        52,
+        175,
+        148
+      ],
+      "target_shift": [
+        77,
+        64,
+        179,
+        136
+      ],
+      "expanded_shift": [
+        27,
+        28,
+        200,
+        172
+      ],
+      "pair_shift": [
+        0,
+        42,
+        187,
+        138
+      ]
+    },
+    "localization_s": 2.4345150841400027,
+    "crop_s": {
+      "target": 0.00045937509275972843,
+      "expanded": 0.0005053328350186348,
+      "pair": 0.00039412500336766243,
+      "area_matched": 0.0003924579359591007,
+      "target_shift": 0.00038808397948741913,
+      "expanded_shift": 0.0005366660188883543,
+      "pair_shift": 0.0003542909398674965
+    }
+  },
+  {
+    "id": "q046",
+    "source_id": "108_0",
+    "image_id": "i046",
+    "image_path": "data/recorded/images/i046.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        20.0,
+        40.0,
+        80.0
+      ],
+      "reference": [
+        100.0,
+        20.0,
+        130.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        14,
+        44,
+        86
+      ],
+      "expanded": [
+        0,
+        0,
+        68,
+        122
+      ],
+      "pair": [
+        0,
+        14,
+        143,
+        86
+      ],
+      "area_matched": [
+        0,
+        14,
+        143,
+        86
+      ],
+      "target_shift": [
+        26,
+        14,
+        74,
+        86
+      ],
+      "expanded_shift": [
+        2,
+        0,
+        98,
+        122
+      ],
+      "pair_shift": [
+        20,
+        14,
+        140,
+        86
+      ]
+    },
+    "localization_s": 2.8715934578794986,
+    "crop_s": {
+      "target": 0.000525499926880002,
+      "expanded": 0.0003711672034114599,
+      "pair": 0.00032312492839992046,
+      "area_matched": 0.00033716694451868534,
+      "target_shift": 0.000352540984749794,
+      "expanded_shift": 0.0004712080117315054,
+      "pair_shift": 0.00035450002178549767
+    }
+  },
+  {
+    "id": "q047",
+    "source_id": "81_1",
+    "image_id": "i047",
+    "image_path": "data/recorded/images/i047.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        160.0,
+        20.0,
+        200.0,
+        60.0
+      ],
+      "reference": [
+        60.0,
+        20.0,
+        100.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        156,
+        16,
+        200,
+        64
+      ],
+      "expanded": [
+        132,
+        0,
+        200,
+        88
+      ],
+      "pair": [
+        46,
+        16,
+        200,
+        64
+      ],
+      "area_matched": [
+        46,
+        16,
+        200,
+        64
+      ],
+      "target_shift": [
+        156,
+        16,
+        200,
+        64
+      ],
+      "expanded_shift": [
+        132,
+        0,
+        200,
+        88
+      ],
+      "pair_shift": [
+        46,
+        16,
+        200,
+        64
+      ]
+    },
+    "localization_s": 2.9798441249877214,
+    "crop_s": {
+      "target": 0.0004458329640328884,
+      "expanded": 0.0004271250218153,
+      "pair": 0.00022737495601177216,
+      "area_matched": 0.00021704216487705708,
+      "target_shift": 0.00042841583490371704,
+      "expanded_shift": 0.0004206250887364149,
+      "pair_shift": 0.00021466589532792568
+    }
+  },
+  {
+    "id": "q048",
+    "source_id": "155_1",
+    "image_id": "i048",
+    "image_path": "data/recorded/images/i048.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is power drill on the left or right of bleach cleanser in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "power drill",
+    "reference": "bleach cleanser",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        96.0,
+        100.0,
+        199.8,
+        199.8
+      ],
+      "reference": [
+        96.0,
+        100.0,
+        199.8,
+        199.8
+      ]
+    },
+    "crops": {
+      "target": [
+        85,
+        90,
+        200,
+        200
+      ],
+      "expanded": [
+        23,
+        30,
+        200,
+        200
+      ],
+      "pair": [
+        85,
+        90,
+        200,
+        200
+      ],
+      "area_matched": [
+        85,
+        90,
+        200,
+        200
+      ],
+      "target_shift": [
+        85,
+        90,
+        200,
+        200
+      ],
+      "expanded_shift": [
+        23,
+        30,
+        200,
+        200
+      ],
+      "pair_shift": [
+        85,
+        90,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.579274417134002,
+    "crop_s": {
+      "target": 0.0006287500727921724,
+      "expanded": 0.0006801658309996128,
+      "pair": 0.000545124989002943,
+      "area_matched": 0.000536999898031354,
+      "target_shift": 0.0005469999741762877,
+      "expanded_shift": 0.0006452919915318489,
+      "pair_shift": 0.0005419577937573195
+    }
+  },
+  {
+    "id": "q049",
+    "source_id": "212_3",
+    "image_id": "i049",
+    "image_path": "data/recorded/images/i049.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. mustard bottle\nB. pitcher base\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "pitcher base",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        32.0,
+        96.0,
+        96.0,
+        150.0
+      ],
+      "reference": [
+        80.0,
+        100.0,
+        160.0,
+        180.0
+      ]
+    },
+    "crops": {
+      "target": [
+        25,
+        90,
+        103,
+        156
+      ],
+      "expanded": [
+        0,
+        58,
+        141,
+        188
+      ],
+      "pair": [
+        19,
+        87,
+        173,
+        189
+      ],
+      "area_matched": [
+        0,
+        72,
+        154,
+        174
+      ],
+      "target_shift": [
+        55,
+        90,
+        133,
+        156
+      ],
+      "expanded_shift": [
+        17,
+        58,
+        171,
+        188
+      ],
+      "pair_shift": [
+        52,
+        87,
+        170,
+        189
+      ]
+    },
+    "localization_s": 2.5680156250018626,
+    "crop_s": {
+      "target": 0.0005438330117613077,
+      "expanded": 0.0006149171385914087,
+      "pair": 0.00045445910654962063,
+      "area_matched": 0.00043170806020498276,
+      "target_shift": 0.00042754109017550945,
+      "expanded_shift": 0.0005233748815953732,
+      "pair_shift": 0.000488499877974391
+    }
+  },
+  {
+    "id": "q050",
+    "source_id": "189_3",
+    "image_id": "i050",
+    "image_path": "data/recorded/images/i050.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. potted meat can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "potted meat can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        92.0,
+        60.0,
+        160.0,
+        140.0
+      ],
+      "reference": [
+        0.0,
+        20.0,
+        56.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        85,
+        52,
+        167,
+        148
+      ],
+      "expanded": [
+        44,
+        4,
+        200,
+        196
+      ],
+      "pair": [
+        0,
+        8,
+        176,
+        152
+      ],
+      "area_matched": [
+        24,
+        28,
+        200,
+        172
+      ],
+      "target_shift": [
+        115,
+        52,
+        197,
+        148
+      ],
+      "expanded_shift": [
+        74,
+        4,
+        200,
+        196
+      ],
+      "pair_shift": [
+        0,
+        8,
+        200,
+        152
+      ]
+    },
+    "localization_s": 2.4337659999728203,
+    "crop_s": {
+      "target": 0.0005393750034272671,
+      "expanded": 0.0005680830217897892,
+      "pair": 0.0005398329813033342,
+      "area_matched": 0.0005503748543560505,
+      "target_shift": 0.00045291706919670105,
+      "expanded_shift": 0.0004598749801516533,
+      "pair_shift": 0.0004958331119269133
+    }
+  },
+  {
+    "id": "q051",
+    "source_id": "109_1",
+    "image_id": "i051",
+    "image_path": "data/recorded/images/i051.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        64.0,
+        20.0,
+        136.0,
+        160.0
+      ],
+      "reference": [
+        2.0,
+        60.0,
+        198.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        56,
+        6,
+        144,
+        174
+      ],
+      "expanded": [
+        13,
+        0,
+        187,
+        200
+      ],
+      "pair": [
+        0,
+        6,
+        200,
+        174
+      ],
+      "area_matched": [
+        0,
+        6,
+        200,
+        174
+      ],
+      "target_shift": [
+        86,
+        6,
+        174,
+        174
+      ],
+      "expanded_shift": [
+        43,
+        0,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        6,
+        200,
+        174
+      ]
+    },
+    "localization_s": 3.6837255409918725,
+    "crop_s": {
+      "target": 0.00045720813795924187,
+      "expanded": 0.0006764591671526432,
+      "pair": 0.0005935828667134047,
+      "area_matched": 0.0005947919562458992,
+      "target_shift": 0.00036162487231194973,
+      "expanded_shift": 0.0005616249982267618,
+      "pair_shift": 0.0005912079941481352
+    }
+  },
+  {
+    "id": "q052",
+    "source_id": "168_2",
+    "image_id": "i052",
+    "image_path": "data/recorded/images/i052.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. tuna fish can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        62.0,
+        80.0,
+        130.0,
+        130.0
+      ],
+      "reference": [
+        150.0,
+        50.0,
+        200.0,
+        110.0
+      ]
+    },
+    "crops": {
+      "target": [
+        55,
+        75,
+        137,
+        135
+      ],
+      "expanded": [
+        14,
+        45,
+        178,
+        165
+      ],
+      "pair": [
+        48,
+        42,
+        200,
+        138
+      ],
+      "area_matched": [
+        20,
+        57,
+        172,
+        153
+      ],
+      "target_shift": [
+        85,
+        75,
+        167,
+        135
+      ],
+      "expanded_shift": [
+        44,
+        45,
+        200,
+        165
+      ],
+      "pair_shift": [
+        81,
+        42,
+        200,
+        138
+      ]
+    },
+    "localization_s": 2.8344482500106096,
+    "crop_s": {
+      "target": 0.0006285838317126036,
+      "expanded": 0.00048174988478422165,
+      "pair": 0.000411083921790123,
+      "area_matched": 0.0004007501993328333,
+      "target_shift": 0.0003802911378443241,
+      "expanded_shift": 0.00048191705718636513,
+      "pair_shift": 0.0004694580566138029
+    }
+  },
+  {
+    "id": "q053",
+    "source_id": "182_0",
+    "image_id": "i053",
+    "image_path": "data/recorded/images/i053.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pudding box on the left or right of banana in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "banana",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        60.0,
+        70.0,
+        140.0,
+        130.0
+      ],
+      "reference": [
+        20.0,
+        20.0,
+        60.0,
+        70.0
+      ]
+    },
+    "crops": {
+      "target": [
+        52,
+        64,
+        148,
+        136
+      ],
+      "expanded": [
+        4,
+        28,
+        196,
+        172
+      ],
+      "pair": [
+        8,
+        9,
+        152,
+        141
+      ],
+      "area_matched": [
+        28,
+        34,
+        172,
+        166
+      ],
+      "target_shift": [
+        82,
+        64,
+        178,
+        136
+      ],
+      "expanded_shift": [
+        34,
+        28,
+        200,
+        172
+      ],
+      "pair_shift": [
+        5,
+        9,
+        185,
+        141
+      ]
+    },
+    "localization_s": 3.7025326672010124,
+    "crop_s": {
+      "target": 0.00042187515646219254,
+      "expanded": 0.0005217911675572395,
+      "pair": 0.0005685840733349323,
+      "area_matched": 0.0005737498868256807,
+      "target_shift": 0.00040616607293486595,
+      "expanded_shift": 0.0005684159696102142,
+      "pair_shift": 0.0004886670503765345
+    }
+  },
+  {
+    "id": "q054",
+    "source_id": "197_3",
+    "image_id": "i054",
+    "image_path": "data/recorded/images/i054.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. potted meat can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "potted meat can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        40.0,
+        56.0,
+        96.0
+      ],
+      "reference": [
+        120.0,
+        60.0,
+        180.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        34,
+        62,
+        102
+      ],
+      "expanded": [
+        0,
+        0,
+        96,
+        136
+      ],
+      "pair": [
+        0,
+        32,
+        198,
+        128
+      ],
+      "area_matched": [
+        0,
+        20,
+        198,
+        116
+      ],
+      "target_shift": [
+        24,
+        34,
+        92,
+        102
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        126,
+        136
+      ],
+      "pair_shift": [
+        15,
+        32,
+        195,
+        128
+      ]
+    },
+    "localization_s": 2.850926083046943,
+    "crop_s": {
+      "target": 0.0006499157752841711,
+      "expanded": 0.0004466250538825989,
+      "pair": 0.00035170908086001873,
+      "area_matched": 0.00034604198299348354,
+      "target_shift": 0.000477291876450181,
+      "expanded_shift": 0.0005586249753832817,
+      "pair_shift": 0.000386958010494709
+    }
+  },
+  {
+    "id": "q055",
+    "source_id": "154_1",
+    "image_id": "i001",
+    "image_path": "data/recorded/images/i001.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is bowl on the left or right of bleach cleanser in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "bowl",
+    "reference": "bleach cleanser",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        132.0,
+        20.0,
+        200.0,
+        80.0
+      ],
+      "reference": [
+        0.0,
+        20.0,
+        140.0,
+        180.0
+      ]
+    },
+    "crops": {
+      "target": [
+        125,
+        14,
+        200,
+        86
+      ],
+      "expanded": [
+        84,
+        0,
+        200,
+        122
+      ],
+      "pair": [
+        0,
+        4,
+        200,
+        196
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        192
+      ],
+      "target_shift": [
+        125,
+        14,
+        200,
+        86
+      ],
+      "expanded_shift": [
+        84,
+        0,
+        200,
+        122
+      ],
+      "pair_shift": [
+        0,
+        4,
+        200,
+        196
+      ]
+    },
+    "localization_s": 2.0601820000447333,
+    "crop_s": {
+      "target": 0.0005435000639408827,
+      "expanded": 0.0005520828999578953,
+      "pair": 0.0006969159003347158,
+      "area_matched": 0.0006599579937756062,
+      "target_shift": 0.00047983299009501934,
+      "expanded_shift": 0.0005452078767120838,
+      "pair_shift": 0.0006617091130465269
+    }
+  },
+  {
+    "id": "q056",
+    "source_id": "219_3",
+    "image_id": "i002",
+    "image_path": "data/recorded/images/i002.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. mustard bottle\nB. pitcher base\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "pitcher base",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        60.0,
+        80.0,
+        120.0,
+        120.0
+      ],
+      "reference": [
+        0.0,
+        0.0,
+        60.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        54,
+        76,
+        126,
+        124
+      ],
+      "expanded": [
+        18,
+        52,
+        162,
+        148
+      ],
+      "pair": [
+        0,
+        0,
+        132,
+        132
+      ],
+      "area_matched": [
+        24,
+        34,
+        156,
+        166
+      ],
+      "target_shift": [
+        84,
+        76,
+        156,
+        124
+      ],
+      "expanded_shift": [
+        48,
+        52,
+        192,
+        148
+      ],
+      "pair_shift": [
+        0,
+        0,
+        165,
+        132
+      ]
+    },
+    "localization_s": 2.8145804170053452,
+    "crop_s": {
+      "target": 0.0003968749660998583,
+      "expanded": 0.00041974987834692,
+      "pair": 0.0005808749701827765,
+      "area_matched": 0.0005845001433044672,
+      "target_shift": 0.0003368749748915434,
+      "expanded_shift": 0.0004106250125914812,
+      "pair_shift": 0.0005204160697758198
+    }
+  },
+  {
+    "id": "q057",
+    "source_id": "169_2",
+    "image_id": "i003",
+    "image_path": "data/recorded/images/i003.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. tuna fish can\nB. potted meat can\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "potted meat can",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        72.0,
+        92.0,
+        132.0,
+        144.0
+      ],
+      "reference": [
+        40.0,
+        0.0,
+        140.0,
+        40.0
+      ]
+    },
+    "crops": {
+      "target": [
+        66,
+        86,
+        138,
+        150
+      ],
+      "expanded": [
+        30,
+        55,
+        174,
+        181
+      ],
+      "pair": [
+        30,
+        0,
+        150,
+        159
+      ],
+      "area_matched": [
+        42,
+        38,
+        162,
+        197
+      ],
+      "target_shift": [
+        96,
+        86,
+        168,
+        150
+      ],
+      "expanded_shift": [
+        60,
+        55,
+        200,
+        181
+      ],
+      "pair_shift": [
+        27,
+        0,
+        175,
+        159
+      ]
+    },
+    "localization_s": 2.816509041003883,
+    "crop_s": {
+      "target": 0.00045329099521040916,
+      "expanded": 0.000533499987795949,
+      "pair": 0.0005053749773651361,
+      "area_matched": 0.0005104169249534607,
+      "target_shift": 0.000459291972219944,
+      "expanded_shift": 0.0005505001172423363,
+      "pair_shift": 0.0005940841510891914
+    }
+  },
+  {
+    "id": "q058",
+    "source_id": "228_3",
+    "image_id": "i004",
+    "image_path": "data/recorded/images/i004.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. banana\nB. pitcher base\nOnly answer with a single capital letter from (A, B).",
+    "target": "banana",
+    "reference": "pitcher base",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        70.0,
+        80.0,
+        100.0,
+        120.0
+      ],
+      "reference": [
+        160.0,
+        40.0,
+        200.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        67,
+        76,
+        103,
+        124
+      ],
+      "expanded": [
+        49,
+        52,
+        121,
+        148
+      ],
+      "pair": [
+        57,
+        32,
+        200,
+        128
+      ],
+      "area_matched": [
+        14,
+        52,
+        157,
+        148
+      ],
+      "target_shift": [
+        97,
+        76,
+        133,
+        124
+      ],
+      "expanded_shift": [
+        79,
+        52,
+        151,
+        148
+      ],
+      "pair_shift": [
+        90,
+        32,
+        200,
+        128
+      ]
+    },
+    "localization_s": 2.5347917499020696,
+    "crop_s": {
+      "target": 0.00037020910531282425,
+      "expanded": 0.00041675008833408356,
+      "pair": 0.0004129160661250353,
+      "area_matched": 0.00041254214011132717,
+      "target_shift": 0.00035204109735786915,
+      "expanded_shift": 0.0004076249897480011,
+      "pair_shift": 0.00047695799730718136
+    }
+  },
+  {
+    "id": "q059",
+    "source_id": "94_2",
+    "image_id": "i005",
+    "image_path": "data/recorded/images/i005.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. mustard bottle\nB. rubiks cube\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        56.0,
+        32.0,
+        96.0
+      ],
+      "reference": [
+        52.0,
+        72.0,
+        120.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        52,
+        36,
+        100
+      ],
+      "expanded": [
+        0,
+        28,
+        55,
+        124
+      ],
+      "pair": [
+        0,
+        49,
+        132,
+        127
+      ],
+      "area_matched": [
+        0,
+        37,
+        132,
+        115
+      ],
+      "target_shift": [
+        26,
+        52,
+        66,
+        100
+      ],
+      "expanded_shift": [
+        7,
+        28,
+        85,
+        124
+      ],
+      "pair_shift": [
+        21,
+        49,
+        129,
+        127
+      ]
+    },
+    "localization_s": 2.8570132919121534,
+    "crop_s": {
+      "target": 0.0003800000995397568,
+      "expanded": 0.0003499169833958149,
+      "pair": 0.000378625001758337,
+      "area_matched": 0.0003788750618696213,
+      "target_shift": 0.0004314580000936985,
+      "expanded_shift": 0.00045483303256332874,
+      "pair_shift": 0.0004063751548528671
+    }
+  },
+  {
+    "id": "q060",
+    "source_id": "173_2",
+    "image_id": "i006",
+    "image_path": "data/recorded/images/i006.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. tuna fish can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        50.0,
+        80.0,
+        130.0,
+        150.0
+      ],
+      "reference": [
+        130.0,
+        30.0,
+        190.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        42,
+        73,
+        138,
+        157
+      ],
+      "expanded": [
+        0,
+        31,
+        186,
+        199
+      ],
+      "pair": [
+        36,
+        18,
+        200,
+        162
+      ],
+      "area_matched": [
+        8,
+        43,
+        172,
+        187
+      ],
+      "target_shift": [
+        72,
+        73,
+        168,
+        157
+      ],
+      "expanded_shift": [
+        24,
+        31,
+        200,
+        199
+      ],
+      "pair_shift": [
+        69,
+        18,
+        200,
+        162
+      ]
+    },
+    "localization_s": 2.48546633310616,
+    "crop_s": {
+      "target": 0.0006225828547030687,
+      "expanded": 0.0007191249169409275,
+      "pair": 0.0006362921558320522,
+      "area_matched": 0.0006365419831126928,
+      "target_shift": 0.0005397908389568329,
+      "expanded_shift": 0.0007014169823378325,
+      "pair_shift": 0.0006146249361336231
+    }
+  },
+  {
+    "id": "q061",
+    "source_id": "123_0",
+    "image_id": "i007",
+    "image_path": "data/recorded/images/i007.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        76.0,
+        80.0,
+        116.0,
+        120.0
+      ],
+      "reference": [
+        120.0,
+        40.0,
+        160.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        72,
+        76,
+        120,
+        124
+      ],
+      "expanded": [
+        48,
+        52,
+        144,
+        148
+      ],
+      "pair": [
+        67,
+        32,
+        169,
+        128
+      ],
+      "area_matched": [
+        45,
+        52,
+        147,
+        148
+      ],
+      "target_shift": [
+        102,
+        76,
+        150,
+        124
+      ],
+      "expanded_shift": [
+        78,
+        52,
+        174,
+        148
+      ],
+      "pair_shift": [
+        100,
+        32,
+        166,
+        128
+      ]
+    },
+    "localization_s": 3.096026332816109,
+    "crop_s": {
+      "target": 0.0013939999043941498,
+      "expanded": 0.0006042909808456898,
+      "pair": 0.0005937498062849045,
+      "area_matched": 0.0005191660020500422,
+      "target_shift": 0.00045220786705613136,
+      "expanded_shift": 0.0005257921293377876,
+      "pair_shift": 0.0004012079443782568
+    }
+  },
+  {
+    "id": "q062",
+    "source_id": "215_0",
+    "image_id": "i008",
+    "image_path": "data/recorded/images/i008.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pitcher base on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pitcher base",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        136.0,
+        76.0,
+        200.0,
+        200.0
+      ],
+      "reference": [
+        2.0,
+        40.0,
+        40.0,
+        60.0
+      ]
+    },
+    "crops": {
+      "target": [
+        129,
+        63,
+        200,
+        200
+      ],
+      "expanded": [
+        91,
+        0,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        24,
+        200,
+        200
+      ],
+      "area_matched": [
+        0,
+        24,
+        200,
+        200
+      ],
+      "target_shift": [
+        129,
+        63,
+        200,
+        200
+      ],
+      "expanded_shift": [
+        91,
+        0,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        24,
+        200,
+        200
+      ]
+    },
+    "localization_s": 3.056268042186275,
+    "crop_s": {
+      "target": 0.00041987490840256214,
+      "expanded": 0.0004087919369339943,
+      "pair": 0.0006438749842345715,
+      "area_matched": 0.0006313750054687262,
+      "target_shift": 0.0003376668319106102,
+      "expanded_shift": 0.0004261250142008066,
+      "pair_shift": 0.0006195420864969492
+    }
+  },
+  {
+    "id": "q063",
+    "source_id": "118_1",
+    "image_id": "i009",
+    "image_path": "data/recorded/images/i009.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        80.0,
+        76.0,
+        120.0,
+        116.0
+      ],
+      "reference": [
+        140.0,
+        56.0,
+        170.0,
+        96.0
+      ]
+    },
+    "crops": {
+      "target": [
+        76,
+        72,
+        124,
+        120
+      ],
+      "expanded": [
+        52,
+        48,
+        148,
+        144
+      ],
+      "pair": [
+        71,
+        50,
+        179,
+        122
+      ],
+      "area_matched": [
+        46,
+        60,
+        154,
+        132
+      ],
+      "target_shift": [
+        106,
+        72,
+        154,
+        120
+      ],
+      "expanded_shift": [
+        82,
+        48,
+        178,
+        144
+      ],
+      "pair_shift": [
+        104,
+        50,
+        176,
+        122
+      ]
+    },
+    "localization_s": 2.32177579193376,
+    "crop_s": {
+      "target": 0.0005827499553561211,
+      "expanded": 0.000580082880333066,
+      "pair": 0.0004610831383615732,
+      "area_matched": 0.0004089160356670618,
+      "target_shift": 0.0004728750791400671,
+      "expanded_shift": 0.00053191720508039,
+      "pair_shift": 0.0005052092019468546
+    }
+  },
+  {
+    "id": "q064",
+    "source_id": "165_0",
+    "image_id": "i010",
+    "image_path": "data/recorded/images/i010.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is tuna fish can on the left or right of pudding box in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        92.0,
+        72.0,
+        150.0,
+        140.0
+      ],
+      "reference": [
+        20.0,
+        40.0,
+        80.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        86,
+        65,
+        156,
+        147
+      ],
+      "expanded": [
+        51,
+        24,
+        191,
+        188
+      ],
+      "pair": [
+        7,
+        30,
+        163,
+        150
+      ],
+      "area_matched": [
+        43,
+        46,
+        199,
+        166
+      ],
+      "target_shift": [
+        116,
+        65,
+        186,
+        147
+      ],
+      "expanded_shift": [
+        81,
+        24,
+        200,
+        188
+      ],
+      "pair_shift": [
+        4,
+        30,
+        196,
+        150
+      ]
+    },
+    "localization_s": 2.752791916951537,
+    "crop_s": {
+      "target": 0.0006384579464793205,
+      "expanded": 0.0005603749305009842,
+      "pair": 0.000501417089253664,
+      "area_matched": 0.0004830840043723583,
+      "target_shift": 0.0004396250005811453,
+      "expanded_shift": 0.0004710000939667225,
+      "pair_shift": 0.00044291699305176735
+    }
+  },
+  {
+    "id": "q065",
+    "source_id": "79_2",
+    "image_id": "i011",
+    "image_path": "data/recorded/images/i011.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. rubiks cube\nB. mug\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        40.0,
+        120.0,
+        80.0,
+        160.0
+      ],
+      "reference": [
+        100.0,
+        60.0,
+        140.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        36,
+        116,
+        84,
+        164
+      ],
+      "expanded": [
+        12,
+        92,
+        108,
+        188
+      ],
+      "pair": [
+        30,
+        50,
+        150,
+        170
+      ],
+      "area_matched": [
+        0,
+        80,
+        120,
+        200
+      ],
+      "target_shift": [
+        66,
+        116,
+        114,
+        164
+      ],
+      "expanded_shift": [
+        42,
+        92,
+        138,
+        188
+      ],
+      "pair_shift": [
+        63,
+        50,
+        147,
+        170
+      ]
+    },
+    "localization_s": 2.936741166980937,
+    "crop_s": {
+      "target": 0.00045974995009601116,
+      "expanded": 0.0005375409964472055,
+      "pair": 0.0005601248703896999,
+      "area_matched": 0.0005719170439988375,
+      "target_shift": 0.0004632500931620598,
+      "expanded_shift": 0.0005297909956425428,
+      "pair_shift": 0.00042091705836355686
+    }
+  },
+  {
+    "id": "q066",
+    "source_id": "145_1",
+    "image_id": "i012",
+    "image_path": "data/recorded/images/i012.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large clamp on the left or right of large marker in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "large marker",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        46.0,
+        80.0,
+        140.0,
+        140.0
+      ],
+      "reference": [
+        130.0,
+        60.0,
+        180.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        36,
+        74,
+        150,
+        146
+      ],
+      "expanded": [
+        0,
+        38,
+        200,
+        182
+      ],
+      "pair": [
+        32,
+        52,
+        194,
+        148
+      ],
+      "area_matched": [
+        12,
+        62,
+        174,
+        158
+      ],
+      "target_shift": [
+        66,
+        74,
+        180,
+        146
+      ],
+      "expanded_shift": [
+        10,
+        38,
+        200,
+        182
+      ],
+      "pair_shift": [
+        65,
+        52,
+        191,
+        148
+      ]
+    },
+    "localization_s": 2.4692709168884903,
+    "crop_s": {
+      "target": 0.00045449985191226006,
+      "expanded": 0.0005196670535951853,
+      "pair": 0.0003886669874191284,
+      "area_matched": 0.00038479198701679707,
+      "target_shift": 0.0003695420455187559,
+      "expanded_shift": 0.000517458887770772,
+      "pair_shift": 0.00043420889414846897
+    }
+  },
+  {
+    "id": "q067",
+    "source_id": "106_0",
+    "image_id": "i013",
+    "image_path": "data/recorded/images/i013.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": null,
+      "reference": null
+    },
+    "crops": {
+      "target": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "expanded": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "target_shift": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.6723557501100004,
+    "crop_s": {
+      "target": 0.0006772910710424185,
+      "expanded": 0.0006845418829470873,
+      "pair": 0.0006857078988105059,
+      "area_matched": 0.0006763329729437828,
+      "target_shift": 0.0006796249654144049,
+      "expanded_shift": 0.0006860829889774323,
+      "pair_shift": 0.0006809160113334656
+    }
+  },
+  {
+    "id": "q068",
+    "source_id": "97_0",
+    "image_id": "i014",
+    "image_path": "data/recorded/images/i014.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        130.0,
+        80.0,
+        199.8,
+        140.0
+      ],
+      "reference": [
+        76.0,
+        70.0,
+        150.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        123,
+        74,
+        200,
+        146
+      ],
+      "expanded": [
+        81,
+        38,
+        200,
+        182
+      ],
+      "pair": [
+        63,
+        63,
+        200,
+        147
+      ],
+      "area_matched": [
+        63,
+        68,
+        200,
+        152
+      ],
+      "target_shift": [
+        123,
+        74,
+        200,
+        146
+      ],
+      "expanded_shift": [
+        81,
+        38,
+        200,
+        182
+      ],
+      "pair_shift": [
+        63,
+        63,
+        200,
+        147
+      ]
+    },
+    "localization_s": 3.8021750000771135,
+    "crop_s": {
+      "target": 0.0007131670136004686,
+      "expanded": 0.0005321251228451729,
+      "pair": 0.0003942090552300215,
+      "area_matched": 0.0003754999488592148,
+      "target_shift": 0.0004777500871568918,
+      "expanded_shift": 0.0005185420159250498,
+      "pair_shift": 0.00038599991239607334
+    }
+  },
+  {
+    "id": "q069",
+    "source_id": "78_0",
+    "image_id": "i015",
+    "image_path": "data/recorded/images/i015.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        86.0,
+        74.0,
+        132.0,
+        112.0
+      ],
+      "reference": [
+        0.0,
+        74.0,
+        60.0,
+        112.0
+      ]
+    },
+    "crops": {
+      "target": [
+        81,
+        70,
+        137,
+        116
+      ],
+      "expanded": [
+        53,
+        47,
+        165,
+        139
+      ],
+      "pair": [
+        0,
+        70,
+        146,
+        116
+      ],
+      "area_matched": [
+        36,
+        70,
+        182,
+        116
+      ],
+      "target_shift": [
+        111,
+        70,
+        167,
+        116
+      ],
+      "expanded_shift": [
+        83,
+        47,
+        195,
+        139
+      ],
+      "pair_shift": [
+        0,
+        70,
+        179,
+        116
+      ]
+    },
+    "localization_s": 3.4919669998344034,
+    "crop_s": {
+      "target": 0.0005035828799009323,
+      "expanded": 0.0004792502149939537,
+      "pair": 0.0003124999348074198,
+      "area_matched": 0.00022716610692441463,
+      "target_shift": 0.0004235419910401106,
+      "expanded_shift": 0.0004678328987210989,
+      "pair_shift": 0.00020804093219339848
+    }
+  },
+  {
+    "id": "q070",
+    "source_id": "226_1",
+    "image_id": "i016",
+    "image_path": "data/recorded/images/i016.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is banana on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "banana",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        72.0,
+        72.0,
+        120.0,
+        100.0
+      ],
+      "reference": [
+        30.0,
+        30.0,
+        90.0,
+        70.0
+      ]
+    },
+    "crops": {
+      "target": [
+        67,
+        69,
+        125,
+        103
+      ],
+      "expanded": [
+        38,
+        52,
+        154,
+        120
+      ],
+      "pair": [
+        21,
+        23,
+        129,
+        107
+      ],
+      "area_matched": [
+        42,
+        44,
+        150,
+        128
+      ],
+      "target_shift": [
+        97,
+        69,
+        155,
+        103
+      ],
+      "expanded_shift": [
+        68,
+        52,
+        184,
+        120
+      ],
+      "pair_shift": [
+        18,
+        23,
+        162,
+        107
+      ]
+    },
+    "localization_s": 3.7805943340063095,
+    "crop_s": {
+      "target": 0.0003489591181278229,
+      "expanded": 0.00037704105488955975,
+      "pair": 0.0004498339258134365,
+      "area_matched": 0.0004316249396651983,
+      "target_shift": 0.0002878329250961542,
+      "expanded_shift": 0.00033883308060467243,
+      "pair_shift": 0.00036025000736117363
+    }
+  },
+  {
+    "id": "q071",
+    "source_id": "111_0",
+    "image_id": "i017",
+    "image_path": "data/recorded/images/i017.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large clamp on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        26.0,
+        72.0,
+        132.0,
+        120.0
+      ],
+      "reference": [
+        100.0,
+        40.0,
+        140.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        15,
+        67,
+        143,
+        125
+      ],
+      "expanded": [
+        0,
+        38,
+        200,
+        154
+      ],
+      "pair": [
+        14,
+        32,
+        152,
+        128
+      ],
+      "area_matched": [
+        10,
+        48,
+        148,
+        144
+      ],
+      "target_shift": [
+        45,
+        67,
+        173,
+        125
+      ],
+      "expanded_shift": [
+        0,
+        38,
+        200,
+        154
+      ],
+      "pair_shift": [
+        45,
+        32,
+        173,
+        128
+      ]
+    },
+    "localization_s": 3.76312637492083,
+    "crop_s": {
+      "target": 0.0003379590343683958,
+      "expanded": 0.00042799999937415123,
+      "pair": 0.0004202921409159899,
+      "area_matched": 0.000414916779845953,
+      "target_shift": 0.0002756670583039522,
+      "expanded_shift": 0.0004165000282227993,
+      "pair_shift": 0.00043458398431539536
+    }
+  },
+  {
+    "id": "q072",
+    "source_id": "127_2",
+    "image_id": "i018",
+    "image_path": "data/recorded/images/i018.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. rubiks cube\nB. mug\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        76.0,
+        80.0,
+        112.0,
+        120.0
+      ],
+      "reference": [
+        140.0,
+        60.0,
+        180.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        72,
+        76,
+        116,
+        124
+      ],
+      "expanded": [
+        50,
+        52,
+        138,
+        148
+      ],
+      "pair": [
+        65,
+        54,
+        191,
+        126
+      ],
+      "area_matched": [
+        31,
+        64,
+        157,
+        136
+      ],
+      "target_shift": [
+        102,
+        76,
+        146,
+        124
+      ],
+      "expanded_shift": [
+        80,
+        52,
+        168,
+        148
+      ],
+      "pair_shift": [
+        98,
+        54,
+        188,
+        126
+      ]
+    },
+    "localization_s": 2.973568667192012,
+    "crop_s": {
+      "target": 0.0005071668419986963,
+      "expanded": 0.0005595828406512737,
+      "pair": 0.00037579191848635674,
+      "area_matched": 0.0003741250839084387,
+      "target_shift": 0.000465999823063612,
+      "expanded_shift": 0.000544500071555376,
+      "pair_shift": 0.0005040830001235008
+    }
+  },
+  {
+    "id": "q073",
+    "source_id": "204_1",
+    "image_id": "i019",
+    "image_path": "data/recorded/images/i019.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is potted meat can on the left or right of pudding box in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "potted meat can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        76.0,
+        60.0,
+        120.0,
+        140.0
+      ],
+      "reference": [
+        0.0,
+        80.0,
+        80.0,
+        180.0
+      ]
+    },
+    "crops": {
+      "target": [
+        71,
+        52,
+        125,
+        148
+      ],
+      "expanded": [
+        45,
+        4,
+        151,
+        196
+      ],
+      "pair": [
+        0,
+        48,
+        132,
+        192
+      ],
+      "area_matched": [
+        32,
+        28,
+        164,
+        172
+      ],
+      "target_shift": [
+        101,
+        52,
+        155,
+        148
+      ],
+      "expanded_shift": [
+        75,
+        4,
+        181,
+        196
+      ],
+      "pair_shift": [
+        0,
+        48,
+        165,
+        192
+      ]
+    },
+    "localization_s": 2.516395582817495,
+    "crop_s": {
+      "target": 0.0004923339001834393,
+      "expanded": 0.00041149999015033245,
+      "pair": 0.0005840410012751818,
+      "area_matched": 0.0005574580281972885,
+      "target_shift": 0.00032199989072978497,
+      "expanded_shift": 0.00039429101161658764,
+      "pair_shift": 0.0005561669822782278
+    }
+  },
+  {
+    "id": "q074",
+    "source_id": "223_1",
+    "image_id": "i020",
+    "image_path": "data/recorded/images/i020.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is banana on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "banana",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        76.0,
+        56.0,
+        110.0,
+        96.0
+      ],
+      "reference": [
+        152.0,
+        132.0,
+        199.8,
+        199.8
+      ]
+    },
+    "crops": {
+      "target": [
+        72,
+        52,
+        114,
+        100
+      ],
+      "expanded": [
+        52,
+        28,
+        134,
+        124
+      ],
+      "pair": [
+        63,
+        41,
+        200,
+        200
+      ],
+      "area_matched": [
+        24,
+        0,
+        161,
+        159
+      ],
+      "target_shift": [
+        102,
+        52,
+        144,
+        100
+      ],
+      "expanded_shift": [
+        82,
+        28,
+        164,
+        124
+      ],
+      "pair_shift": [
+        96,
+        41,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.5150654590688646,
+    "crop_s": {
+      "target": 0.0004722920712083578,
+      "expanded": 0.0007949171122163534,
+      "pair": 0.0005928329192101955,
+      "area_matched": 0.0006086670327931643,
+      "target_shift": 0.00043625012040138245,
+      "expanded_shift": 0.0005402080714702606,
+      "pair_shift": 0.0005230840761214495
+    }
+  },
+  {
+    "id": "q075",
+    "source_id": "209_3",
+    "image_id": "i021",
+    "image_path": "data/recorded/images/i021.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. pitcher base\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "pitcher base",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        80.0,
+        20.0,
+        120.0,
+        120.0
+      ],
+      "reference": [
+        2.0,
+        60.0,
+        50.0,
+        100.0
+      ]
+    },
+    "crops": {
+      "target": [
+        76,
+        10,
+        124,
+        130
+      ],
+      "expanded": [
+        52,
+        0,
+        148,
+        190
+      ],
+      "pair": [
+        0,
+        10,
+        132,
+        130
+      ],
+      "area_matched": [
+        34,
+        10,
+        166,
+        130
+      ],
+      "target_shift": [
+        106,
+        10,
+        154,
+        130
+      ],
+      "expanded_shift": [
+        82,
+        0,
+        178,
+        190
+      ],
+      "pair_shift": [
+        0,
+        10,
+        165,
+        130
+      ]
+    },
+    "localization_s": 2.8900158749893308,
+    "crop_s": {
+      "target": 0.00026124995201826096,
+      "expanded": 0.00036058295518159866,
+      "pair": 0.000567917013540864,
+      "area_matched": 0.0005375829059630632,
+      "target_shift": 0.00025275000371038914,
+      "expanded_shift": 0.00036191591061651707,
+      "pair_shift": 0.00046141701750457287
+    }
+  },
+  {
+    "id": "q076",
+    "source_id": "87_0",
+    "image_id": "i022",
+    "image_path": "data/recorded/images/i022.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of rubiks cube in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        96.0,
+        76.0,
+        140.0,
+        116.0
+      ],
+      "reference": [
+        40.0,
+        140.0,
+        96.0,
+        190.0
+      ]
+    },
+    "crops": {
+      "target": [
+        91,
+        72,
+        145,
+        120
+      ],
+      "expanded": [
+        65,
+        48,
+        171,
+        144
+      ],
+      "pair": [
+        30,
+        64,
+        150,
+        200
+      ],
+      "area_matched": [
+        58,
+        28,
+        178,
+        164
+      ],
+      "target_shift": [
+        121,
+        72,
+        175,
+        120
+      ],
+      "expanded_shift": [
+        95,
+        48,
+        200,
+        144
+      ],
+      "pair_shift": [
+        27,
+        64,
+        183,
+        200
+      ]
+    },
+    "localization_s": 2.498587582958862,
+    "crop_s": {
+      "target": 0.0006426668260246515,
+      "expanded": 0.0005065000150352716,
+      "pair": 0.000536083010956645,
+      "area_matched": 0.0005316669121384621,
+      "target_shift": 0.0004189580213278532,
+      "expanded_shift": 0.0005062499549239874,
+      "pair_shift": 0.0005539581179618835
+    }
+  },
+  {
+    "id": "q077",
+    "source_id": "113_1",
+    "image_id": "i023",
+    "image_path": "data/recorded/images/i023.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large clamp on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        50.0,
+        76.0,
+        140.0,
+        110.0
+      ],
+      "reference": [
+        0.0,
+        80.0,
+        40.0,
+        150.0
+      ]
+    },
+    "crops": {
+      "target": [
+        41,
+        72,
+        149,
+        114
+      ],
+      "expanded": [
+        0,
+        52,
+        200,
+        134
+      ],
+      "pair": [
+        0,
+        68,
+        154,
+        158
+      ],
+      "area_matched": [
+        18,
+        48,
+        172,
+        138
+      ],
+      "target_shift": [
+        71,
+        72,
+        179,
+        114
+      ],
+      "expanded_shift": [
+        17,
+        52,
+        200,
+        134
+      ],
+      "pair_shift": [
+        0,
+        68,
+        187,
+        158
+      ]
+    },
+    "localization_s": 2.4923939160071313,
+    "crop_s": {
+      "target": 0.00026516709476709366,
+      "expanded": 0.0003033748362213373,
+      "pair": 0.000368958106264472,
+      "area_matched": 0.0003684579860419035,
+      "target_shift": 0.00023112515918910503,
+      "expanded_shift": 0.00031479191966354847,
+      "pair_shift": 0.0003343331627547741
+    }
+  },
+  {
+    "id": "q078",
+    "source_id": "129_3",
+    "image_id": "i024",
+    "image_path": "data/recorded/images/i024.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. mug\nB. rubiks cube\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "rubiks cube",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        20.0,
+        20.0,
+        50.0,
+        70.0
+      ],
+      "reference": [
+        80.0,
+        60.0,
+        110.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        17,
+        15,
+        53,
+        75
+      ],
+      "expanded": [
+        0,
+        0,
+        71,
+        105
+      ],
+      "pair": [
+        11,
+        13,
+        119,
+        97
+      ],
+      "area_matched": [
+        0,
+        3,
+        108,
+        87
+      ],
+      "target_shift": [
+        47,
+        15,
+        83,
+        75
+      ],
+      "expanded_shift": [
+        29,
+        0,
+        101,
+        105
+      ],
+      "pair_shift": [
+        44,
+        13,
+        116,
+        97
+      ]
+    },
+    "localization_s": 3.0216987091116607,
+    "crop_s": {
+      "target": 0.0004793750122189522,
+      "expanded": 0.000421042088419199,
+      "pair": 0.00045120902359485626,
+      "area_matched": 0.0004430001135915518,
+      "target_shift": 0.00029908306896686554,
+      "expanded_shift": 0.0003845419269055128,
+      "pair_shift": 0.0004527920391410589
+    }
+  },
+  {
+    "id": "q079",
+    "source_id": "120_1",
+    "image_id": "i025",
+    "image_path": "data/recorded/images/i025.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        20.0,
+        140.0,
+        100.0,
+        199.8
+      ],
+      "reference": [
+        120.0,
+        60.0,
+        160.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        12,
+        134,
+        108,
+        200
+      ],
+      "expanded": [
+        0,
+        98,
+        156,
+        200
+      ],
+      "pair": [
+        6,
+        46,
+        174,
+        200
+      ],
+      "area_matched": [
+        0,
+        46,
+        168,
+        200
+      ],
+      "target_shift": [
+        42,
+        134,
+        138,
+        200
+      ],
+      "expanded_shift": [
+        0,
+        98,
+        186,
+        200
+      ],
+      "pair_shift": [
+        39,
+        46,
+        171,
+        200
+      ]
+    },
+    "localization_s": 3.7824963331222534,
+    "crop_s": {
+      "target": 0.00046204193495213985,
+      "expanded": 0.0004871250130236149,
+      "pair": 0.0007024579681456089,
+      "area_matched": 0.000660124933347106,
+      "target_shift": 0.0004070000723004341,
+      "expanded_shift": 0.00043704104609787464,
+      "pair_shift": 0.0006193749140948057
+    }
+  },
+  {
+    "id": "q080",
+    "source_id": "116_3",
+    "image_id": "i026",
+    "image_path": "data/recorded/images/i026.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. mug\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        60.0,
+        60.0,
+        100.0
+      ],
+      "reference": [
+        140.0,
+        100.0,
+        200.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        56,
+        66,
+        104
+      ],
+      "expanded": [
+        0,
+        32,
+        101,
+        128
+      ],
+      "pair": [
+        0,
+        52,
+        200,
+        148
+      ],
+      "area_matched": [
+        0,
+        32,
+        200,
+        128
+      ],
+      "target_shift": [
+        26,
+        56,
+        96,
+        104
+      ],
+      "expanded_shift": [
+        0,
+        32,
+        131,
+        128
+      ],
+      "pair_shift": [
+        15,
+        52,
+        200,
+        148
+      ]
+    },
+    "localization_s": 2.866792584070936,
+    "crop_s": {
+      "target": 0.00043512508273124695,
+      "expanded": 0.0005392911843955517,
+      "pair": 0.0003642500378191471,
+      "area_matched": 0.00035737501457333565,
+      "target_shift": 0.00035533285699784756,
+      "expanded_shift": 0.00043466687202453613,
+      "pair_shift": 0.0003926670178771019
+    }
+  },
+  {
+    "id": "q081",
+    "source_id": "131_3",
+    "image_id": "i027",
+    "image_path": "data/recorded/images/i027.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. large marker\nB. foam brick\nOnly answer with a single capital letter from (A, B).",
+    "target": "large marker",
+    "reference": "foam brick",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        86.0,
+        70.0,
+        112.0,
+        120.0
+      ],
+      "reference": [
+        170.0,
+        40.0,
+        200.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        83,
+        65,
+        115,
+        125
+      ],
+      "expanded": [
+        67,
+        35,
+        131,
+        155
+      ],
+      "pair": [
+        74,
+        32,
+        200,
+        128
+      ],
+      "area_matched": [
+        36,
+        47,
+        162,
+        143
+      ],
+      "target_shift": [
+        113,
+        65,
+        145,
+        125
+      ],
+      "expanded_shift": [
+        97,
+        35,
+        161,
+        155
+      ],
+      "pair_shift": [
+        107,
+        32,
+        200,
+        128
+      ]
+    },
+    "localization_s": 2.5767889579292387,
+    "crop_s": {
+      "target": 0.0003039168659597635,
+      "expanded": 0.00042970781214535236,
+      "pair": 0.000543458852916956,
+      "area_matched": 0.000520958099514246,
+      "target_shift": 0.0003110829275101423,
+      "expanded_shift": 0.00036874995566904545,
+      "pair_shift": 0.0005684169009327888
+    }
+  },
+  {
+    "id": "q082",
+    "source_id": "192_2",
+    "image_id": "i028",
+    "image_path": "data/recorded/images/i028.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. pudding box\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        82.0,
+        70.0,
+        170.0,
+        150.0
+      ],
+      "reference": [
+        0.0,
+        56.0,
+        80.0,
+        150.0
+      ]
+    },
+    "crops": {
+      "target": [
+        73,
+        62,
+        179,
+        158
+      ],
+      "expanded": [
+        20,
+        14,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        46,
+        187,
+        160
+      ],
+      "area_matched": [
+        13,
+        53,
+        200,
+        167
+      ],
+      "target_shift": [
+        103,
+        62,
+        200,
+        158
+      ],
+      "expanded_shift": [
+        50,
+        14,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        46,
+        200,
+        160
+      ]
+    },
+    "localization_s": 3.567026749951765,
+    "crop_s": {
+      "target": 0.0006991669069975615,
+      "expanded": 0.0006984581705182791,
+      "pair": 0.00044466694816946983,
+      "area_matched": 0.0004234591033309698,
+      "target_shift": 0.000522624934092164,
+      "expanded_shift": 0.0005453750491142273,
+      "pair_shift": 0.0004037912003695965
+    }
+  },
+  {
+    "id": "q083",
+    "source_id": "180_0",
+    "image_id": "i029",
+    "image_path": "data/recorded/images/i029.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pudding box on the left or right of banana in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "banana",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        40.0,
+        40.0,
+        120.0,
+        100.0
+      ],
+      "reference": [
+        0.0,
+        80.0,
+        40.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        32,
+        34,
+        128,
+        106
+      ],
+      "expanded": [
+        0,
+        0,
+        176,
+        142
+      ],
+      "pair": [
+        0,
+        30,
+        132,
+        150
+      ],
+      "area_matched": [
+        14,
+        10,
+        146,
+        130
+      ],
+      "target_shift": [
+        62,
+        34,
+        158,
+        106
+      ],
+      "expanded_shift": [
+        14,
+        0,
+        200,
+        142
+      ],
+      "pair_shift": [
+        0,
+        30,
+        165,
+        150
+      ]
+    },
+    "localization_s": 2.9175882500130683,
+    "crop_s": {
+      "target": 0.00042245793156325817,
+      "expanded": 0.0005366250406950712,
+      "pair": 0.000543166883289814,
+      "area_matched": 0.0005521669518202543,
+      "target_shift": 0.0003987918607890606,
+      "expanded_shift": 0.0005108749028295279,
+      "pair_shift": 0.0004781251773238182
+    }
+  },
+  {
+    "id": "q084",
+    "source_id": "163_2",
+    "image_id": "i030",
+    "image_path": "data/recorded/images/i030.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. power drill\nB. bowl\nOnly answer with a single capital letter from (A, B).",
+    "target": "power drill",
+    "reference": "bowl",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        140.0,
+        0.0,
+        200.0,
+        60.0
+      ],
+      "reference": [
+        20.0,
+        40.0,
+        100.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        134,
+        0,
+        200,
+        66
+      ],
+      "expanded": [
+        98,
+        0,
+        200,
+        102
+      ],
+      "pair": [
+        2,
+        0,
+        200,
+        132
+      ],
+      "area_matched": [
+        2,
+        0,
+        200,
+        132
+      ],
+      "target_shift": [
+        134,
+        0,
+        200,
+        66
+      ],
+      "expanded_shift": [
+        98,
+        0,
+        200,
+        102
+      ],
+      "pair_shift": [
+        2,
+        0,
+        200,
+        132
+      ]
+    },
+    "localization_s": 3.879862332949415,
+    "crop_s": {
+      "target": 0.0005676248110830784,
+      "expanded": 0.0005537078250199556,
+      "pair": 0.0005547921173274517,
+      "area_matched": 0.0004797498695552349,
+      "target_shift": 0.0004712080117315054,
+      "expanded_shift": 0.0005477918311953545,
+      "pair_shift": 0.0004822078626602888
+    }
+  },
+  {
+    "id": "q085",
+    "source_id": "148_2",
+    "image_id": "i031",
+    "image_path": "data/recorded/images/i031.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. large clamp\nB. scissors\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "scissors",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        0.0,
+        20.0,
+        40.0
+      ],
+      "reference": [
+        56.0,
+        60.0,
+        140.0,
+        140.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        0,
+        22,
+        44
+      ],
+      "expanded": [
+        0,
+        0,
+        34,
+        68
+      ],
+      "pair": [
+        0,
+        0,
+        154,
+        154
+      ],
+      "area_matched": [
+        0,
+        0,
+        154,
+        154
+      ],
+      "target_shift": [
+        28,
+        0,
+        52,
+        44
+      ],
+      "expanded_shift": [
+        16,
+        0,
+        64,
+        68
+      ],
+      "pair_shift": [
+        19,
+        0,
+        151,
+        154
+      ]
+    },
+    "localization_s": 2.8944520000368357,
+    "crop_s": {
+      "target": 0.000374416122213006,
+      "expanded": 0.00033483305014669895,
+      "pair": 0.0006582089699804783,
+      "area_matched": 0.0006568329408764839,
+      "target_shift": 0.0003215419128537178,
+      "expanded_shift": 0.00042195897549390793,
+      "pair_shift": 0.0006221670191735029
+    }
+  },
+  {
+    "id": "q086",
+    "source_id": "133_0",
+    "image_id": "i032",
+    "image_path": "data/recorded/images/i032.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large marker on the left or right of foam brick in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large marker",
+    "reference": "foam brick",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        46.0,
+        76.0,
+        140.0,
+        110.0
+      ],
+      "reference": [
+        20.0,
+        30.0,
+        50.0,
+        90.0
+      ]
+    },
+    "crops": {
+      "target": [
+        36,
+        72,
+        150,
+        114
+      ],
+      "expanded": [
+        0,
+        52,
+        200,
+        134
+      ],
+      "pair": [
+        8,
+        22,
+        152,
+        118
+      ],
+      "area_matched": [
+        21,
+        45,
+        165,
+        141
+      ],
+      "target_shift": [
+        66,
+        72,
+        180,
+        114
+      ],
+      "expanded_shift": [
+        10,
+        52,
+        200,
+        134
+      ],
+      "pair_shift": [
+        5,
+        22,
+        185,
+        118
+      ]
+    },
+    "localization_s": 2.579060124931857,
+    "crop_s": {
+      "target": 0.00047966698184609413,
+      "expanded": 0.0003825421445071697,
+      "pair": 0.0004780828021466732,
+      "area_matched": 0.0004381248727440834,
+      "target_shift": 0.00022983294911682606,
+      "expanded_shift": 0.0003081671893596649,
+      "pair_shift": 0.0003769590985029936
+    }
+  },
+  {
+    "id": "q087",
+    "source_id": "152_0",
+    "image_id": "i033",
+    "image_path": "data/recorded/images/i033.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is large clamp on the left or right of wood block in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "large clamp",
+    "reference": "wood block",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        136.0,
+        2.0,
+        199.8,
+        40.0
+      ],
+      "reference": [
+        2.0,
+        2.0,
+        200.0,
+        200.0
+      ]
+    },
+    "crops": {
+      "target": [
+        129,
+        0,
+        200,
+        44
+      ],
+      "expanded": [
+        91,
+        0,
+        200,
+        67
+      ],
+      "pair": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        200
+      ],
+      "target_shift": [
+        129,
+        0,
+        200,
+        44
+      ],
+      "expanded_shift": [
+        91,
+        0,
+        200,
+        67
+      ],
+      "pair_shift": [
+        0,
+        0,
+        200,
+        200
+      ]
+    },
+    "localization_s": 2.9268460830207914,
+    "crop_s": {
+      "target": 0.00040391692891716957,
+      "expanded": 0.00036479183472692966,
+      "pair": 0.0007067080587148666,
+      "area_matched": 0.0007114592008292675,
+      "target_shift": 0.00033329217694699764,
+      "expanded_shift": 0.00035091605968773365,
+      "pair_shift": 0.0006895838305354118
+    }
+  },
+  {
+    "id": "q088",
+    "source_id": "201_2",
+    "image_id": "i034",
+    "image_path": "data/recorded/images/i034.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. tuna fish can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        0.0,
+        76.0,
+        52.0,
+        140.0
+      ],
+      "reference": [
+        20.0,
+        2.0,
+        80.0,
+        40.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        69,
+        58,
+        147
+      ],
+      "expanded": [
+        0,
+        31,
+        89,
+        185
+      ],
+      "pair": [
+        0,
+        0,
+        88,
+        154
+      ],
+      "area_matched": [
+        0,
+        31,
+        88,
+        185
+      ],
+      "target_shift": [
+        24,
+        69,
+        88,
+        147
+      ],
+      "expanded_shift": [
+        0,
+        31,
+        119,
+        185
+      ],
+      "pair_shift": [
+        13,
+        0,
+        89,
+        154
+      ]
+    },
+    "localization_s": 2.817204999970272,
+    "crop_s": {
+      "target": 0.0004613329656422138,
+      "expanded": 0.00037845782935619354,
+      "pair": 0.0003765840083360672,
+      "area_matched": 0.00037337513640522957,
+      "target_shift": 0.00043287500739097595,
+      "expanded_shift": 0.0004932908341288567,
+      "pair_shift": 0.00034487503580749035
+    }
+  },
+  {
+    "id": "q089",
+    "source_id": "167_2",
+    "image_id": "i035",
+    "image_path": "data/recorded/images/i035.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. pudding box\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        90.0,
+        100.0,
+        180.0,
+        170.0
+      ],
+      "reference": [
+        0.0,
+        70.0,
+        100.0,
+        170.0
+      ]
+    },
+    "crops": {
+      "target": [
+        81,
+        93,
+        189,
+        177
+      ],
+      "expanded": [
+        27,
+        51,
+        200,
+        200
+      ],
+      "pair": [
+        0,
+        60,
+        198,
+        180
+      ],
+      "area_matched": [
+        2,
+        75,
+        200,
+        195
+      ],
+      "target_shift": [
+        101,
+        93,
+        200,
+        177
+      ],
+      "expanded_shift": [
+        47,
+        51,
+        200,
+        200
+      ],
+      "pair_shift": [
+        0,
+        60,
+        200,
+        180
+      ]
+    },
+    "localization_s": 3.4436734998598695,
+    "crop_s": {
+      "target": 0.0004999998491257429,
+      "expanded": 0.000576250022277236,
+      "pair": 0.0004310410004109144,
+      "area_matched": 0.00042812502942979336,
+      "target_shift": 0.0004822090268135071,
+      "expanded_shift": 0.0006307498551905155,
+      "pair_shift": 0.00042554200626909733
+    }
+  },
+  {
+    "id": "q090",
+    "source_id": "95_2",
+    "image_id": "i036",
+    "image_path": "data/recorded/images/i036.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. rubiks cube\nB. mug\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        90.0,
+        50.0,
+        170.0
+      ],
+      "reference": [
+        120.0,
+        70.0,
+        170.0,
+        130.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        82,
+        55,
+        178
+      ],
+      "expanded": [
+        0,
+        34,
+        84,
+        200
+      ],
+      "pair": [
+        0,
+        60,
+        187,
+        180
+      ],
+      "area_matched": [
+        0,
+        70,
+        187,
+        190
+      ],
+      "target_shift": [
+        27,
+        82,
+        85,
+        178
+      ],
+      "expanded_shift": [
+        0,
+        34,
+        114,
+        200
+      ],
+      "pair_shift": [
+        18,
+        60,
+        184,
+        180
+      ]
+    },
+    "localization_s": 2.5691838329657912,
+    "crop_s": {
+      "target": 0.00037824991159141064,
+      "expanded": 0.00035508302971720695,
+      "pair": 0.0004477500915527344,
+      "area_matched": 0.00044037518091499805,
+      "target_shift": 0.00034416699782013893,
+      "expanded_shift": 0.0004520830698311329,
+      "pair_shift": 0.0005269998218864202
+    }
+  },
+  {
+    "id": "q091",
+    "source_id": "160_1",
+    "image_id": "i037",
+    "image_path": "data/recorded/images/i037.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is wood block on the left or right of bowl in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "wood block",
+    "reference": "bowl",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        76.0,
+        0.0,
+        200.0,
+        40.0
+      ],
+      "reference": [
+        0.0,
+        0.0,
+        76.0,
+        40.0
+      ]
+    },
+    "crops": {
+      "target": [
+        63,
+        0,
+        200,
+        44
+      ],
+      "expanded": [
+        0,
+        0,
+        200,
+        68
+      ],
+      "pair": [
+        0,
+        0,
+        200,
+        44
+      ],
+      "area_matched": [
+        0,
+        0,
+        200,
+        44
+      ],
+      "target_shift": [
+        63,
+        0,
+        200,
+        44
+      ],
+      "expanded_shift": [
+        0,
+        0,
+        200,
+        68
+      ],
+      "pair_shift": [
+        0,
+        0,
+        200,
+        44
+      ]
+    },
+    "localization_s": 2.793965166900307,
+    "crop_s": {
+      "target": 0.00046291714534163475,
+      "expanded": 0.0003207910340279341,
+      "pair": 0.0002138339914381504,
+      "area_matched": 0.0001990839373320341,
+      "target_shift": 0.00021879211999475956,
+      "expanded_shift": 0.0002547500189393759,
+      "pair_shift": 0.00018591689877212048
+    }
+  },
+  {
+    "id": "q092",
+    "source_id": "83_1",
+    "image_id": "i038",
+    "image_path": "data/recorded/images/i038.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mustard bottle on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mustard bottle",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        100.0,
+        60.0,
+        180.0
+      ],
+      "reference": [
+        40.0,
+        60.0,
+        100.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        92,
+        66,
+        188
+      ],
+      "expanded": [
+        0,
+        44,
+        101,
+        200
+      ],
+      "pair": [
+        0,
+        48,
+        110,
+        192
+      ],
+      "area_matched": [
+        0,
+        56,
+        110,
+        200
+      ],
+      "target_shift": [
+        26,
+        92,
+        96,
+        188
+      ],
+      "expanded_shift": [
+        0,
+        44,
+        131,
+        200
+      ],
+      "pair_shift": [
+        25,
+        48,
+        107,
+        192
+      ]
+    },
+    "localization_s": 2.9393519170116633,
+    "crop_s": {
+      "target": 0.00040425010956823826,
+      "expanded": 0.00043291598558425903,
+      "pair": 0.0005086669698357582,
+      "area_matched": 0.00047870795242488384,
+      "target_shift": 0.0003974160645157099,
+      "expanded_shift": 0.0005494158249348402,
+      "pair_shift": 0.00037233391776680946
+    }
+  },
+  {
+    "id": "q093",
+    "source_id": "199_3",
+    "image_id": "i039",
+    "image_path": "data/recorded/images/i039.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. pudding box\nB. mustard bottle\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        60.0,
+        60.0,
+        120.0
+      ],
+      "reference": [
+        60.0,
+        40.0,
+        160.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        54,
+        66,
+        126
+      ],
+      "expanded": [
+        0,
+        18,
+        101,
+        162
+      ],
+      "pair": [
+        0,
+        32,
+        176,
+        128
+      ],
+      "area_matched": [
+        0,
+        42,
+        176,
+        138
+      ],
+      "target_shift": [
+        26,
+        54,
+        96,
+        126
+      ],
+      "expanded_shift": [
+        0,
+        18,
+        131,
+        162
+      ],
+      "pair_shift": [
+        19,
+        32,
+        173,
+        128
+      ]
+    },
+    "localization_s": 2.1382588751148432,
+    "crop_s": {
+      "target": 0.000772041967138648,
+      "expanded": 0.0005490828771144152,
+      "pair": 0.0004717081319540739,
+      "area_matched": 0.00039908289909362793,
+      "target_shift": 0.0005537909455597401,
+      "expanded_shift": 0.0006737499497830868,
+      "pair_shift": 0.00047858408652246
+    }
+  },
+  {
+    "id": "q094",
+    "source_id": "91_2",
+    "image_id": "i040",
+    "image_path": "data/recorded/images/i040.png",
+    "type": "object_choice",
+    "side": "left",
+    "question": "From the viewer's perspective, which object is on the left in the image?\nA. rubiks cube\nB. mug\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.4,
+        20.0,
+        20.0,
+        40.0
+      ],
+      "reference": [
+        60.0,
+        20.0,
+        120.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        18,
+        22,
+        42
+      ],
+      "expanded": [
+        0,
+        6,
+        33,
+        54
+      ],
+      "pair": [
+        0,
+        14,
+        132,
+        86
+      ],
+      "area_matched": [
+        0,
+        0,
+        132,
+        72
+      ],
+      "target_shift": [
+        30,
+        18,
+        52,
+        42
+      ],
+      "expanded_shift": [
+        20,
+        6,
+        63,
+        54
+      ],
+      "pair_shift": [
+        23,
+        14,
+        129,
+        86
+      ]
+    },
+    "localization_s": 2.892837166087702,
+    "crop_s": {
+      "target": 0.0004381248727440834,
+      "expanded": 0.000344832893460989,
+      "pair": 0.0003387089818716049,
+      "area_matched": 0.0003404999151825905,
+      "target_shift": 0.0003917498979717493,
+      "expanded_shift": 0.0004096671473234892,
+      "pair_shift": 0.00040333298966288567
+    }
+  },
+  {
+    "id": "q095",
+    "source_id": "89_0",
+    "image_id": "i041",
+    "image_path": "data/recorded/images/i041.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is mug on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "mug",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        106.0,
+        60.0,
+        150.0,
+        100.0
+      ],
+      "reference": [
+        20.0,
+        120.0,
+        80.0,
+        180.0
+      ]
+    },
+    "crops": {
+      "target": [
+        101,
+        56,
+        155,
+        104
+      ],
+      "expanded": [
+        75,
+        32,
+        181,
+        128
+      ],
+      "pair": [
+        7,
+        48,
+        163,
+        192
+      ],
+      "area_matched": [
+        44,
+        8,
+        200,
+        152
+      ],
+      "target_shift": [
+        131,
+        56,
+        185,
+        104
+      ],
+      "expanded_shift": [
+        105,
+        32,
+        200,
+        128
+      ],
+      "pair_shift": [
+        4,
+        48,
+        196,
+        192
+      ]
+    },
+    "localization_s": 4.048781999852508,
+    "crop_s": {
+      "target": 0.0008097919635474682,
+      "expanded": 0.0005479590035974979,
+      "pair": 0.0006129590328782797,
+      "area_matched": 0.000605541979894042,
+      "target_shift": 0.0004469160921871662,
+      "expanded_shift": 0.000595791032537818,
+      "pair_shift": 0.0006060418672859669
+    }
+  },
+  {
+    "id": "q096",
+    "source_id": "196_3",
+    "image_id": "i042",
+    "image_path": "data/recorded/images/i042.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. tuna fish can\nB. pudding box\nOnly answer with a single capital letter from (A, B).",
+    "target": "tuna fish can",
+    "reference": "pudding box",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        155.0,
+        62.0,
+        200.0,
+        100.0
+      ],
+      "reference": [
+        60.0,
+        60.0,
+        130.0,
+        130.0
+      ]
+    },
+    "crops": {
+      "target": [
+        150,
+        58,
+        200,
+        104
+      ],
+      "expanded": [
+        123,
+        35,
+        200,
+        127
+      ],
+      "pair": [
+        46,
+        53,
+        200,
+        137
+      ],
+      "area_matched": [
+        46,
+        39,
+        200,
+        123
+      ],
+      "target_shift": [
+        150,
+        58,
+        200,
+        104
+      ],
+      "expanded_shift": [
+        123,
+        35,
+        200,
+        127
+      ],
+      "pair_shift": [
+        46,
+        53,
+        200,
+        137
+      ]
+    },
+    "localization_s": 2.545765124959871,
+    "crop_s": {
+      "target": 0.00043466687202453613,
+      "expanded": 0.0004666659515351057,
+      "pair": 0.00035208300687372684,
+      "area_matched": 0.00035024993121623993,
+      "target_shift": 0.00041833287104964256,
+      "expanded_shift": 0.0004508339334279299,
+      "pair_shift": 0.00035470793955028057
+    }
+  },
+  {
+    "id": "q097",
+    "source_id": "101_1",
+    "image_id": "i043",
+    "image_path": "data/recorded/images/i043.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mustard bottle in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mustard bottle",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        154.0,
+        80.0,
+        199.8,
+        130.0
+      ],
+      "reference": [
+        60.0,
+        80.0,
+        120.0,
+        130.0
+      ]
+    },
+    "crops": {
+      "target": [
+        149,
+        75,
+        200,
+        135
+      ],
+      "expanded": [
+        121,
+        45,
+        200,
+        165
+      ],
+      "pair": [
+        46,
+        75,
+        200,
+        135
+      ],
+      "area_matched": [
+        46,
+        75,
+        200,
+        135
+      ],
+      "target_shift": [
+        149,
+        75,
+        200,
+        135
+      ],
+      "expanded_shift": [
+        122,
+        45,
+        200,
+        165
+      ],
+      "pair_shift": [
+        46,
+        75,
+        200,
+        135
+      ]
+    },
+    "localization_s": 2.91169258300215,
+    "crop_s": {
+      "target": 0.0004716250114142895,
+      "expanded": 0.00040395790711045265,
+      "pair": 0.0002733750734478235,
+      "area_matched": 0.00026175007224082947,
+      "target_shift": 0.00040374998934566975,
+      "expanded_shift": 0.0003833749797195196,
+      "pair_shift": 0.0002574168611317873
+    }
+  },
+  {
+    "id": "q098",
+    "source_id": "176_0",
+    "image_id": "i044",
+    "image_path": "data/recorded/images/i044.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is pudding box on the left or right of potted meat can in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "pudding box",
+    "reference": "potted meat can",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        60.0,
+        60.0,
+        140.0,
+        140.0
+      ],
+      "reference": [
+        120.0,
+        20.0,
+        180.0,
+        80.0
+      ]
+    },
+    "crops": {
+      "target": [
+        52,
+        52,
+        148,
+        148
+      ],
+      "expanded": [
+        4,
+        4,
+        196,
+        196
+      ],
+      "pair": [
+        48,
+        8,
+        192,
+        152
+      ],
+      "area_matched": [
+        28,
+        28,
+        172,
+        172
+      ],
+      "target_shift": [
+        82,
+        52,
+        178,
+        148
+      ],
+      "expanded_shift": [
+        34,
+        4,
+        200,
+        196
+      ],
+      "pair_shift": [
+        81,
+        8,
+        189,
+        152
+      ]
+    },
+    "localization_s": 2.197389916051179,
+    "crop_s": {
+      "target": 0.0006373750511556864,
+      "expanded": 0.0007127500139176846,
+      "pair": 0.0006044169422239065,
+      "area_matched": 0.0005969589110463858,
+      "target_shift": 0.0005165000911802053,
+      "expanded_shift": 0.0006423748563975096,
+      "pair_shift": 0.00046558305621147156
+    }
+  },
+  {
+    "id": "q099",
+    "source_id": "137_3",
+    "image_id": "i045",
+    "image_path": "data/recorded/images/i045.png",
+    "type": "object_choice",
+    "side": "right",
+    "question": "From the viewer's perspective, which object is on the right in the image?\nA. large marker\nB. large clamp\nOnly answer with a single capital letter from (A, B).",
+    "target": "large marker",
+    "reference": "large clamp",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        2.0,
+        40.0,
+        60.0,
+        80.0
+      ],
+      "reference": [
+        60.0,
+        60.0,
+        140.0,
+        120.0
+      ]
+    },
+    "crops": {
+      "target": [
+        0,
+        36,
+        66,
+        84
+      ],
+      "expanded": [
+        0,
+        12,
+        101,
+        108
+      ],
+      "pair": [
+        0,
+        32,
+        154,
+        128
+      ],
+      "area_matched": [
+        0,
+        12,
+        154,
+        108
+      ],
+      "target_shift": [
+        26,
+        36,
+        96,
+        84
+      ],
+      "expanded_shift": [
+        0,
+        12,
+        131,
+        108
+      ],
+      "pair_shift": [
+        21,
+        32,
+        151,
+        128
+      ]
+    },
+    "localization_s": 2.8465148750692606,
+    "crop_s": {
+      "target": 0.0003769579343497753,
+      "expanded": 0.0005194998811930418,
+      "pair": 0.00039958301931619644,
+      "area_matched": 0.0003942090552300215,
+      "target_shift": 0.00034416699782013893,
+      "expanded_shift": 0.00043020816519856453,
+      "pair_shift": 0.0004302919842302799
+    }
+  },
+  {
+    "id": "q100",
+    "source_id": "108_1",
+    "image_id": "i046",
+    "image_path": "data/recorded/images/i046.png",
+    "type": "relation",
+    "side": null,
+    "question": "From the viewer's perspective, is rubiks cube on the left or right of mug in the image?\n A. left, B. right\nOnly answer with a single capital letter from (A, B).",
+    "target": "rubiks cube",
+    "reference": "mug",
+    "size": [
+      200,
+      200
+    ],
+    "boxes": {
+      "target": [
+        106.0,
+        30.0,
+        136.0,
+        64.0
+      ],
+      "reference": [
+        20.0,
+        20.0,
+        50.0,
+        70.0
+      ]
+    },
+    "crops": {
+      "target": [
+        103,
+        26,
+        139,
+        68
+      ],
+      "expanded": [
+        85,
+        6,
+        157,
+        88
+      ],
+      "pair": [
+        8,
+        15,
+        148,
+        75
+      ],
+      "area_matched": [
+        51,
+        17,
+        191,
+        77
+      ],
+      "target_shift": [
+        133,
+        26,
+        169,
+        68
+      ],
+      "expanded_shift": [
+        115,
+        6,
+        187,
+        88
+      ],
+      "pair_shift": [
+        5,
+        15,
+        181,
+        75
+      ]
+    },
+    "localization_s": 3.686364833964035,
+    "crop_s": {
+      "target": 0.0005012080073356628,
+      "expanded": 0.0005055000074207783,
+      "pair": 0.00028962502256035805,
+      "area_matched": 0.0002762090880423784,
+      "target_shift": 0.00038762507028877735,
+      "expanded_shift": 0.0004996249917894602,
+      "pair_shift": 0.0002649999223649502
+    }
+  }
+]

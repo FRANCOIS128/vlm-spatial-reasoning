@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VLM Spatial Reasoning</title>
+  <link rel="icon" href="/static/mark.svg">
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="#recorded"><img src="/static/mark.svg" alt="" width="36" height="36">VLM Spatial Reasoning</a>
+      <nav aria-label="Workspace">
+        <a href="#recorded" aria-current="page">Recorded results</a>
+        <a href="#live">Live inference</a>
+        <a href="#figures">Study figures</a>
+      </nav>
+      <a class="docs" href="/docs" target="_blank" rel="noopener">API docs
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg>
+      </a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="recorded">
+      <h1>What changes when A and B swap?</h1>
+      <p class="intro">Explore saved answers from Qwen3.5-2B and two LoRA adapters on SpinBench. No live model calls.</p>
+      <div class="toolbar">
+        <div class="controls">
+          <div class="stepper">
+            <button id="prev" aria-label="Previous question"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m10 3-5 5 5 5"/></svg></button>
+            <select id="qid" aria-label="Recorded question"></select>
+            <button id="next" aria-label="Next question"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+          </div>
+          <select id="filter" aria-label="Filter by outcome">
+            <option value="all">All outcomes</option>
+            <option value="changed">Frozen changed</option>
+            <option value="corrected">Fixed recovered</option>
+            <option value="miss">Fixed failed</option>
+            <option value="success">All correct</option>
+          </select>
+        </div>
+        <div class="controls">
+          <div id="view" class="switch" role="group" aria-label="Model input">
+            <button data-view="direct" aria-pressed="true">Direct</button>
+            <button data-view="pair" aria-pressed="false">Pair crop</button>
+            <button data-view="duplicate" aria-pressed="false">Duplicate</button>
+          </div>
+          <select id="seed" aria-label="Base seed">
+            <option value="4542">Seed 4542</option>
+            <option value="5542">Seed 5542</option>
+            <option value="6542">Seed 6542</option>
+          </select>
+        </div>
+      </div>
+      <p role="status" id="status">Loading saved answers…</p>
+      <div id="saved-results"></div>
+      <div class="summary">
+        <div>
+          <h2 id="summary-title"></h2>
+          <p id="coverage"></p>
+        </div>
+        <div id="metric" class="switch" role="group" aria-label="Aggregate metric">
+          <button data-metric="both_correct" aria-pressed="true">Both correct</button>
+          <button data-metric="consistent" aria-pressed="false">Consistent</button>
+        </div>
+        <div class="bars" id="bars"></div>
+      </div>
+    </section>
+    <section id="live" hidden>
+      <h1>Test your own image</h1>
+      <p class="intro">A local MLX model locates both objects and answers twice, once per option order.</p>
+      <form id="live-form">
+        <div class="upload">
+          <label for="file">Choose a JPEG or PNG</label>
+          <input type="file" id="file" accept="image/jpeg,image/png">
+          <small>Up to 5 MiB, 4 megapixels and 4096 px per side.</small>
+          <button type="button" id="preset">Use the selected study image</button>
+          <img id="preview" alt="Your selected image" hidden>
+        </div>
+        <div class="settings">
+          <label>Target<input id="target" required maxlength="80" placeholder="e.g. red mug"></label>
+          <label>Reference<input id="reference" required maxlength="80" placeholder="e.g. plate"></label>
+          <label class="wide">Left/right question (optional)
+            <input id="question" maxlength="300" placeholder="Leave blank for the standard prompt">
+          </label>
+          <label>Correct answer
+            <select id="answer"><option value="">Unknown</option><option value="A">Left</option><option value="B">Right</option></select>
+          </label>
+          <label>Model input
+            <select id="live-view"><option value="direct">Original</option><option value="pair">Original + pair crop</option><option value="duplicate">Original + duplicate</option></select>
+          </label>
+          <div id="availability" class="wide"></div>
+          <button class="primary wide" id="run" disabled>Run both orders</button>
+        </div>
+      </form>
+      <p id="progress" role="status"></p>
+      <div id="live-results"></div>
+    </section>
+    <section id="figures" hidden>
+      <h1>Study figures</h1>
+      <p class="intro">Rebuilt from the recorded study. Click a figure to inspect it at full resolution.</p>
+      <div class="plots">
+        <div id="charts" role="group" aria-label="Study figure">
+          <button data-chart="robustness" aria-pressed="true">Option swaps</button>
+          <button data-chart="accuracy">Accuracy</button>
+          <button data-chart="bias">Answer bias</button>
+          <button data-chart="latency">Latency</button>
+          <button data-chart="ablation">Ablations</button>
+          <button data-chart="failures">Failure cases</button>
+          <button data-chart="transfer" hidden>Photo transfer</button>
+        </div>
+        <a id="full" target="_blank" rel="noopener"><img id="chart" alt=""></a>
+        <p id="chart-error" role="status" hidden>Run <code>make reproduce</code> to build this figure.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Qwen3.5-2B &nbsp; / &nbsp; MLX-VLM <a href="https://huggingface.co/datasets/YuyouZhang/SpinBench">SpinBench dataset</a></footer>
+
+  <template id="comparison">
+    <article>
+      <div class="media">
+        <div class="pictures">
+          <figure class="scene">
+            <div class="frame">
+              <img class="original" alt="Original image">
+              <svg class="boxes" aria-label="Predicted bounding boxes" role="img"></svg>
+            </div>
+            <figcaption>Original image</figcaption>
+          </figure>
+          <figure>
+            <img class="crop target" alt="Crop around the predicted target">
+            <figcaption>Target crop</figcaption>
+          </figure>
+          <figure>
+            <img class="crop pair" alt="Crop around both predicted objects">
+            <figcaption>Pair crop</figcaption>
+          </figure>
+        </div>
+        <div class="legend">
+          <label><input type="checkbox" checked> Predicted boxes</label>
+          <span class="key first">Target</span>
+          <span class="key second">Reference</span>
+        </div>
+        <small class="inputs"></small>
+      </div>
+      <div class="readout">
+        <h2 class="question"></h2>
+        <div class="order">
+          <span class="truth"></span>
+          <button class="swap" aria-pressed="false">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5h13l-3-3M15 11H2l3 3"/></svg>
+            <span>Swap options</span>
+          </button>
+        </div>
+        <table>
+          <thead><tr><th>Model</th><th class="start-order"></th><th class="end-order"></th><th>Consistency</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="interpretation"></p>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

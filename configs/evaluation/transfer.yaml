@@ -1,0 +1,15 @@
+dataset: amitakamath2/whatsup_vlms
+revision: 373b38706ec0f20a2506f61d6e7cae92aa89da31
+annotations_sha256: 01d82cd7d48265200dd2b4d27626cd199faada75e93afcaddda66a8d14951689
+photos_sha256: 82abc9a5cf446b49377515057d393b522d6f0aea2d54b2352f5401cfd52f74ae
+model_revision: 15852e8c16360a2fea060d615a32b45270f8a8fc
+historical_adapters:
+  fixed: fe84c2294df53333abd7fd7bb475c84a569519f412a9b06b477c9e285b10fc35
+  shuffled: 08a39b21b6d20c10b3215abb368c28b2843a7439eaa55cba96276aff402cf384
+max_side: 384
+seed: 4542
+max_tokens: 8
+conditions: [original, swap, mirror, reverse, paraphrase]
+paraphrase: "Looking at the photo, which side of the {reference} is the {target} on?"
+bootstrap_seed: 4542
+draws: 10000

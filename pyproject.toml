@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-spatial-reasoning"
+version = "1.0.0"
+description = "Measure spatial answer bias with paired image and option interventions"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md", "licenses/*.txt"]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pillow>=10.4,<14",
+  "PyYAML>=6,<7",
+  "matplotlib>=3.8,<4",
+]
+
+[project.optional-dependencies]
+demo = ["fastapi>=0.115,<1", "uvicorn>=0.30,<1", "pydantic>=2.8,<3"]
+dev = [
+  "httpx>=0.27,<1", "pytest>=8,<10", "ruff>=0.12,<1",
+  "mypy>=1.13,<3", "types-PyYAML>=6", "build>=1.2"
+]
+mlx = [
+  "mlx==0.32.4; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "mlx-vlm==0.7.12; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "transformers==5.22.2; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "torch==2.15.0; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "torchvision==0.29.2; sys_platform == 'darwin' and platform_machine == 'arm64'",
+  "Pillow==13.0.0; sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[project.urls]
+Repository = "https://github.com/FRANCOIS128/vlm-spatial-reasoning"
+
+[project.scripts]
+vlm-spatial = "vlm_spatial.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"vlm_spatial.serving" = ["static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+extend-exclude = [".local", "repro_outputs", "train_outputs", "runs"]
+
+[tool.mypy]
+python_version = "3.11"
+check_untyped_defs = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+no_implicit_optional = true
+
+[[tool.mypy.overrides]]
+module = ["mlx.*", "mlx_vlm.*"]
+ignore_missing_imports = true

@@ -1,0 +1,826 @@
+[
+  {
+    "file": "apple_left_of_armchair.jpeg",
+    "sha256": "16b788895b0f6cc1b81de0dedb78b2a0df1a8ef7c75929204c7fc2a6a6bf764a"
+  },
+  {
+    "file": "apple_right_of_armchair.jpeg",
+    "sha256": "3e3474d7254c590caef6d1f43c745840bffb37ab89a6870ec08bf789387471bd"
+  },
+  {
+    "file": "ball-of-yarn_left_of_chair.jpeg",
+    "sha256": "c5be3df4920db36b7d2a3761c43924493d944c105d3b2667f7f9a4f4f287238c"
+  },
+  {
+    "file": "ball-of-yarn_left_of_table.jpeg",
+    "sha256": "3a1ed08c6c1964acbe0a2acb8352b392a9d3c74041e6a122d282d6ff6b50e7d0"
+  },
+  {
+    "file": "ball-of-yarn_right_of_chair.jpeg",
+    "sha256": "36222d0120cba4601a6d1bdd1bf45d303fa552e45f07e1c00a98d6bd7102aa65"
+  },
+  {
+    "file": "ball-of-yarn_right_of_table.jpeg",
+    "sha256": "267ac67430814c137fee953b9762683955f149da38893e09a1d66303fa72b8ed"
+  },
+  {
+    "file": "banana_left_of_chair.jpeg",
+    "sha256": "8aebdb94f37dcdeeba0e696f2e555dec9461237d3b75f295ab4903478dd50c8b"
+  },
+  {
+    "file": "banana_left_of_table.jpeg",
+    "sha256": "cb43387611204fb9df938a3ea0433aa2ae91be70444ddd1555bb0172dff91f82"
+  },
+  {
+    "file": "banana_right_of_chair.jpeg",
+    "sha256": "382214188e94d28bd61550a4b9ea4aa804e37a0554b0cac2e47a7e877396e0bd"
+  },
+  {
+    "file": "banana_right_of_table.jpeg",
+    "sha256": "a5ff249b46317c33804894a98c71437989b00401cffa7497b27811c928b6de65"
+  },
+  {
+    "file": "banjo_left_of_armchair.jpeg",
+    "sha256": "8b8cdb6729a34b1fdc33efc34bb0ae46fc235c7cdb5daa3c285edf82d9f5181c"
+  },
+  {
+    "file": "banjo_right_of_armchair.jpeg",
+    "sha256": "da69644146083af6d487ca67808c256baf38c51f03913b22f14d57c8c5f504db"
+  },
+  {
+    "file": "beer-bottle_left_of_armchair.jpeg",
+    "sha256": "ad8cbd0bdc8f13dce0766b8fb2233f953447b989ae30d94fbb10daaf917a0e48"
+  },
+  {
+    "file": "beer-bottle_left_of_chair.jpeg",
+    "sha256": "8eb779f48f462843bfaee73ffafdc49283487141f08db549923d8e10e3e97c44"
+  },
+  {
+    "file": "beer-bottle_right_of_armchair.jpeg",
+    "sha256": "26069e03891efbccc6df3f44dc512a3d24464a0c998b6a67e9cca61634e4badc"
+  },
+  {
+    "file": "beer-bottle_right_of_chair.jpeg",
+    "sha256": "23511e20e81e76e5ae225bbc26ebe8a1ff321a660179b01e006e928f146aa78b"
+  },
+  {
+    "file": "blanket_left_of_chair.jpeg",
+    "sha256": "4497c9b81cd7d7823a84707d6248eb2d5403b5b94e323d866b4c8d647c4e392b"
+  },
+  {
+    "file": "blanket_right_of_chair.jpeg",
+    "sha256": "2bc774296ce836e27903ef0bf7b790350904555aedffba3f9d02294a925159f8"
+  },
+  {
+    "file": "book_left_of_armchair.jpeg",
+    "sha256": "b5f4f71fa72304893b71023ed129ae793410b3921ada7705caee3fd7a1838e12"
+  },
+  {
+    "file": "book_left_of_chair.jpeg",
+    "sha256": "947de4234ac066e44283ab2ab54528b72cb8cfe4901129a18fa2d724050ec65d"
+  },
+  {
+    "file": "book_left_of_table.jpeg",
+    "sha256": "555d4de8c4328d7fc0fd68b9ef5ed71aa2230cb31d2b29934204875382e59eaf"
+  },
+  {
+    "file": "book_right_of_armchair.jpeg",
+    "sha256": "38a9ff688c99835c1d6fc331d40409a8ef0bd25e4f76551dc96fc1bcd4596cf3"
+  },
+  {
+    "file": "book_right_of_chair.jpeg",
+    "sha256": "438f3786a0956356498bead757f16a2c681d3d45f66b2d2dac618f8871be3c19"
+  },
+  {
+    "file": "book_right_of_table.jpeg",
+    "sha256": "c73fa9aa3aacd91f7aa35df40e9cce06c5cb7985f017d0b9f53226b01691ec1f"
+  },
+  {
+    "file": "bottle-of-mustard_left_of_chair.jpeg",
+    "sha256": "821049fb67b759c7b263ce7b77b93d4e3deefd5ad5adb75f9be44433f4e0986c"
+  },
+  {
+    "file": "bottle-of-mustard_right_of_chair.jpeg",
+    "sha256": "dd3950f080f232171bc45640f59deafca135fa083d692168fd5dd0f0d695aefa"
+  },
+  {
+    "file": "bottle-of-orange-juice_left_of_chair.jpeg",
+    "sha256": "7a58b85421c21d6b91dddb6e9b07a36879f4cddfbe4ae1e45433c6f3cec7a399"
+  },
+  {
+    "file": "bottle-of-orange-juice_right_of_chair.jpeg",
+    "sha256": "17872ee9ddd0e262b51a9dd3089ef2315119dc3d8365e647321c6e9f44987046"
+  },
+  {
+    "file": "bottle_left_of_armchair.jpeg",
+    "sha256": "a8fff52f86ec6bf1c22e09bb3d920725bad80b224843e70456b6fee6256e5420"
+  },
+  {
+    "file": "bottle_left_of_chair.jpeg",
+    "sha256": "bcc2d3c05380dc636284221e13feb9221262a1124839af52f46feb6cedaebf1a"
+  },
+  {
+    "file": "bottle_left_of_table.jpeg",
+    "sha256": "3135e6defcc33808daaa06895385824a62d8f9a7be91248cd7025f9980179d9e"
+  },
+  {
+    "file": "bottle_right_of_armchair.jpeg",
+    "sha256": "0676cb569e12cd38e6fa526cb10569344bcc7874a02cf69d8c999796cd627016"
+  },
+  {
+    "file": "bottle_right_of_chair.jpeg",
+    "sha256": "cacf4a1f65fdd4a18815f7c74b82de9b52324349c21d91e5aeca797a5383fcc5"
+  },
+  {
+    "file": "bottle_right_of_table.jpeg",
+    "sha256": "6585497ec4880c5328b05698285213759cf92e0de48ec2705701d683cdb08797"
+  },
+  {
+    "file": "bowl_left_of_armchair.jpeg",
+    "sha256": "f0a66cee4d66c53d8e52efedd77c6b6a4592fc63828de7ca74ebf5ceb7adb2a3"
+  },
+  {
+    "file": "bowl_left_of_chair.jpeg",
+    "sha256": "90e6929ca5939b4fa757041f8c595ef20000e11103d448bbc7c575ba96b668b8"
+  },
+  {
+    "file": "bowl_left_of_table.jpeg",
+    "sha256": "48b75765d352ab4abef063fc1e0802d21e97c5b832b6f5983c98a53b1700403f"
+  },
+  {
+    "file": "bowl_right_of_armchair.jpeg",
+    "sha256": "cc81e0078fe8326673ac574d3593ea0ec3b9e076981eadb5530bdc429c66ba30"
+  },
+  {
+    "file": "bowl_right_of_chair.jpeg",
+    "sha256": "4d8169b77c16cb5a6a68a143cdc99d1df08c099c4851159734ac6c8aa2bb4077"
+  },
+  {
+    "file": "bowl_right_of_table.jpeg",
+    "sha256": "a816caac8812b6f8c8cdca3c7bfda40bce6e9248d72fa6dd1057dd06938ccf63"
+  },
+  {
+    "file": "box_left_of_chair.jpeg",
+    "sha256": "c12ab99d0597dff0b171fa05f76e82283fb5aab78c79fd0b7d2efa52a684ae40"
+  },
+  {
+    "file": "box_right_of_chair.jpeg",
+    "sha256": "4792558b78f968927e1deb31e66bd716136658fa62cfd3182a32f08f5f522ebf"
+  },
+  {
+    "file": "bread_left_of_armchair.jpeg",
+    "sha256": "d2a9468f69feae46ac3d6e658d872373af0c89353de8bcffd2907bdda6bf0a95"
+  },
+  {
+    "file": "bread_right_of_armchair.jpeg",
+    "sha256": "e2cf6625809d25e5c0cb6e809ee11afa52c70f264d415b52a111897d6ff94bec"
+  },
+  {
+    "file": "can_left_of_armchair.jpeg",
+    "sha256": "b9bf7f56b19f310765fe1e3d6cbd8661c0a055ebf1f79d36561ca2e193df0d4f"
+  },
+  {
+    "file": "can_left_of_chair.jpeg",
+    "sha256": "0fdf98731516ab304cf9f658f55ac2bc1655d72b8d0b3897aef33ce126ebe10b"
+  },
+  {
+    "file": "can_right_of_armchair.jpeg",
+    "sha256": "a6911761f9b0c39530276ebd37937b5e49a3d958812214521793368f31cb01c4"
+  },
+  {
+    "file": "can_right_of_chair.jpeg",
+    "sha256": "b3485b530aa6e74f3d5bf4c9b7ee33026ad6dfd46e4a1981253bd65922b34a50"
+  },
+  {
+    "file": "cap_left_of_armchair.jpeg",
+    "sha256": "1e0ca44caa1755f0f9f6a82b7f59021d0401901e35ac765e547ff547ac88e92f"
+  },
+  {
+    "file": "cap_left_of_chair.jpeg",
+    "sha256": "24e747bbd28e190f3b09fa282a6988ded0ef0d2a96bf29b2aaeb5623801b882e"
+  },
+  {
+    "file": "cap_left_of_table.jpeg",
+    "sha256": "6cf63d4090abbae33b5953bc16c907f790d39beb42174af78e1547f867b81204"
+  },
+  {
+    "file": "cap_right_of_armchair.jpeg",
+    "sha256": "89d76504b40534c653cbee1f834ece768b58bee0599ce21d25cd66a10a7f54c3"
+  },
+  {
+    "file": "cap_right_of_chair.jpeg",
+    "sha256": "ed7099df3e0d2cb75d38d461435ae0ee8ef8b1f8de1e69c1ad6e5e13fba6e410"
+  },
+  {
+    "file": "cap_right_of_table.jpeg",
+    "sha256": "e27df1ded0b5fbd4ba3e8925ce5e55dd4855c3bd3a5f963a068c6eb2a1bdea18"
+  },
+  {
+    "file": "cup_left_of_armchair.jpeg",
+    "sha256": "4bc15688d1f094230cdc399ad907a1db5761a9d71a188e791d88491f72b9d13d"
+  },
+  {
+    "file": "cup_left_of_chair.jpeg",
+    "sha256": "dcbc7e25b65f94c6fc81ddcfd8790ca9d02a13293066b86cc78db7b1877d4688"
+  },
+  {
+    "file": "cup_left_of_table.jpeg",
+    "sha256": "9d053d374c51e5324e1c43f6d018dfb8b2ee1e75494388d80ec6f627bebceec0"
+  },
+  {
+    "file": "cup_right_of_armchair.jpeg",
+    "sha256": "32079483433ab5dd72339d10c52ae4f414c7408e2c0d1f6168fe0dd8620491f5"
+  },
+  {
+    "file": "cup_right_of_chair.jpeg",
+    "sha256": "2be065b4f5ff07b8d13199fbd1c2135a8228267b13ea94c95cf2b3753187d4b1"
+  },
+  {
+    "file": "cup_right_of_table.jpeg",
+    "sha256": "538b765d32ad73df3f0ceae9dc7e4097f749a74319317c83a3eaef915b5baa31"
+  },
+  {
+    "file": "dog_left_of_table.jpeg",
+    "sha256": "71323add4ceae784bb85198f42455a14b2bca1b65ec65ec024c5635ca0d16f66"
+  },
+  {
+    "file": "dog_right_of_table.jpeg",
+    "sha256": "2532d0caa7ae64539798bf2c91dfbd3bad10a6f3a69bb87fb13095ed14d3ae78"
+  },
+  {
+    "file": "dragonfruit_left_of_chair.jpeg",
+    "sha256": "0133b519bdc629f95244c8191397acce470c6f475441bf5a0b2e1afac23d2bc8"
+  },
+  {
+    "file": "dragonfruit_left_of_table.jpeg",
+    "sha256": "ff808b42fc36e8de1c52f98ddf5b1cca15b578a4cde16d30cb665a26ac536dd4"
+  },
+  {
+    "file": "dragonfruit_right_of_chair.jpeg",
+    "sha256": "8621e5eaa499c8d637d7633a4956b02f74a87405ff2eda9b2eba6af0f9cb10e7"
+  },
+  {
+    "file": "dragonfruit_right_of_table.jpeg",
+    "sha256": "12fd209f5cac30bc6b2f45361e2a419e5f365da6f38b074813c5aecb96c938c9"
+  },
+  {
+    "file": "glass_left_of_armchair.jpeg",
+    "sha256": "d80af0ec34e6032bed029a4635ef1c0f9eb4f43ac0f63025cc54803bf744167b"
+  },
+  {
+    "file": "glass_right_of_armchair.jpeg",
+    "sha256": "ab80176dc30b72094134d6edd9d198075778f6104937aca73abd4c77fd0ee959"
+  },
+  {
+    "file": "glasses_left_of_armchair.jpeg",
+    "sha256": "9aa9991f49e5649de1d3e86c776587771f0949e016f810326675200f5a4c9d2d"
+  },
+  {
+    "file": "glasses_right_of_armchair.jpeg",
+    "sha256": "70d467cde86a7432611428ad86401083dbd61283b60d5d404d36bba7993ebbb0"
+  },
+  {
+    "file": "glove_left_of_armchair.jpeg",
+    "sha256": "45bc46939f3f09960dec0d66f31aa2d72f2f642db967668e83b389e67425c819"
+  },
+  {
+    "file": "glove_right_of_armchair.jpeg",
+    "sha256": "599c7732e960f3a8fb39afbf6db373d39f2c5e1ccfa8546dfe8a37a26904de0d"
+  },
+  {
+    "file": "hat_left_of_chair.jpeg",
+    "sha256": "f6c4b29bf1f0ebe23cd69f57375894ac6c3adafe9db80e489fdfa49f3fcb0240"
+  },
+  {
+    "file": "hat_right_of_chair.jpeg",
+    "sha256": "b4f28ca5c88b5fc26c75ec1e4f738730cfbaa3f0b219743f298f14cc71ddc909"
+  },
+  {
+    "file": "headphones_left_of_armchair.jpeg",
+    "sha256": "c7611458c62569517fc064fed43a956e15d5ca9dc0a4c66611c79b234771def3"
+  },
+  {
+    "file": "headphones_left_of_chair.jpeg",
+    "sha256": "e65b500d37e41b69181bbf3cb3d595338a04c3146889ee5e416aad0cfa909ea5"
+  },
+  {
+    "file": "headphones_right_of_armchair.jpeg",
+    "sha256": "9ec65d1bb143e8e868df7708e8662e39921f431c18f52c59986477e8d7679cd4"
+  },
+  {
+    "file": "headphones_right_of_chair.jpeg",
+    "sha256": "f499d91c2b4969317ad57eea1260056792e8b6f6557ca929444ebd8822d23f72"
+  },
+  {
+    "file": "helmet_left_of_chair.jpeg",
+    "sha256": "b35d3fbaa253193ab954b69184e51a3eeac3aaa567c1c68b1c22ec0c1700e73b"
+  },
+  {
+    "file": "helmet_left_of_table.jpeg",
+    "sha256": "4615acaebb23bdf6f63726615d1aa576b2fea77109e8f83799da2b3a37771cfd"
+  },
+  {
+    "file": "helmet_right_of_chair.jpeg",
+    "sha256": "9a73d0dfd056de6e2852dcea150118c7953b39bfd9851bd73d4190ac947a2beb"
+  },
+  {
+    "file": "helmet_right_of_table.jpeg",
+    "sha256": "2ce6c5f03903aa6098848d7f016f7247e9c5e3f6b966da3e12c5e612cfc48668"
+  },
+  {
+    "file": "kettle_left_of_chair.jpeg",
+    "sha256": "7822cb526b4d5b973cce8ea4cd9141f22da1c7a5488b0f9ea6f28fb7e44af2dc"
+  },
+  {
+    "file": "kettle_left_of_table.jpeg",
+    "sha256": "e60d85b03caef8b554f6d360d69c47c404a286134f1df7ece5fa684e29c81c5b"
+  },
+  {
+    "file": "kettle_right_of_chair.jpeg",
+    "sha256": "d6f8da1240a90f33287f8bcf35b3c794d8070c74ad3f23700cb6f3e494131f8d"
+  },
+  {
+    "file": "kettle_right_of_table.jpeg",
+    "sha256": "e4c0a0fd81a711ba1678529d65f620c7fe09ba0e5c440ad79100e3e8dde0f5a9"
+  },
+  {
+    "file": "knife_left_of_chair.jpeg",
+    "sha256": "284280c619fb2948046cfe4c177557dfc8187781e38deb5e8d2260712e748ba8"
+  },
+  {
+    "file": "knife_left_of_table.jpeg",
+    "sha256": "5f8bc773efdd08901e0a5d423c5c4592c85367121baf7a0f6ce2d2b2567375aa"
+  },
+  {
+    "file": "knife_right_of_chair.jpeg",
+    "sha256": "601609b2fa56ec60961b41664d2dbb9a8069e8f6e1c2dde2c5e51947813fda1b"
+  },
+  {
+    "file": "knife_right_of_table.jpeg",
+    "sha256": "39600a4217a46ede05444dff11c03c7bf46579b2a72aab021ab057b2cdc0addc"
+  },
+  {
+    "file": "lamp_left_of_chair.jpeg",
+    "sha256": "2bc1dbc8b7f33d1ec707bbe91eeb2496982e865617cfc7f65b209fc03ee32cca"
+  },
+  {
+    "file": "lamp_left_of_table.jpeg",
+    "sha256": "8d5eedb95f0c9e867a62616e8be85c7393119ad2d90283b12d23ddda01670e70"
+  },
+  {
+    "file": "lamp_right_of_chair.jpeg",
+    "sha256": "282b3c388578976cf4183e6fcf6545e06078027223ea22de109e16e80ce78ec5"
+  },
+  {
+    "file": "lamp_right_of_table.jpeg",
+    "sha256": "810461f03bf38eb0fe5d41e81d539b8907af5ff25e79d0f2c8bd74453ca64ccf"
+  },
+  {
+    "file": "laptop_left_of_armchair.jpeg",
+    "sha256": "c4c5defed0c4e8fec8e3eb3cf493a5c3b68285f968659164dbacd8b8091aef3f"
+  },
+  {
+    "file": "laptop_left_of_chair.jpeg",
+    "sha256": "17763b4b5aaa764755d2f4715f2f4e339d8710e22b2e2426ab416c4013af3cc2"
+  },
+  {
+    "file": "laptop_right_of_armchair.jpeg",
+    "sha256": "740dae282a8af78ba0c2ddf8e5161f26f6eee3a2c70e30b0dd567d01f3204318"
+  },
+  {
+    "file": "laptop_right_of_chair.jpeg",
+    "sha256": "364c41ebe266e07ec6e4249dc0df382cba446a8cf39434d2d4a82413acf88e0d"
+  },
+  {
+    "file": "lemon_left_of_chair.jpeg",
+    "sha256": "d3e604ea666f11bf88bc1d08eef9948b68cbedecf624d1b2e270090024530d54"
+  },
+  {
+    "file": "lemon_left_of_table.jpeg",
+    "sha256": "a1093f19d5111423ff5c3742b55c6dec7138cd48d03626597dd8b5b635e3f71f"
+  },
+  {
+    "file": "lemon_right_of_chair.jpeg",
+    "sha256": "edeafba363e21dec13b11b4b9fcf3494052f1e0df9d16e1b961a7fdec4d8c504"
+  },
+  {
+    "file": "lemon_right_of_table.jpeg",
+    "sha256": "2fa857365c3feb04334858d9a2ffe4c16f76b205256f9e5ed809e4a16fff8caf"
+  },
+  {
+    "file": "microphone_left_of_chair.jpeg",
+    "sha256": "5f1e52d12fadf8a07caaa158c466627294a91ed1571e3550ca827582ed093e6c"
+  },
+  {
+    "file": "microphone_right_of_chair.jpeg",
+    "sha256": "c182dca29b26d7468422e9b00a58b55998f36662120c3ae26fbffcdf0bc1d738"
+  },
+  {
+    "file": "mug_left_of_armchair.jpeg",
+    "sha256": "ef0127781f64e99f0324e18f6897b2ea9f89857edb12893f73886287eb3549bf"
+  },
+  {
+    "file": "mug_left_of_chair.jpeg",
+    "sha256": "14f0db36491e79435f72cf1446962dc33829cacbebdeaffa1bf68ea35361f9d9"
+  },
+  {
+    "file": "mug_left_of_table.jpeg",
+    "sha256": "fa4e98e74547755f69c16287bd492179e2586f8c968839367afa113e9f43a561"
+  },
+  {
+    "file": "mug_right_of_armchair.jpeg",
+    "sha256": "5dbf16a8eb9e05f84d21fcaf3d25f1d2f4266bd58fb8cd9ee84031e03ac2fac6"
+  },
+  {
+    "file": "mug_right_of_chair.jpeg",
+    "sha256": "440444d8c3bcc5da73fde53f27f3435981b67b87d157b24aab7e5e5af69782d2"
+  },
+  {
+    "file": "mug_right_of_table.jpeg",
+    "sha256": "6ccb0d9bb1cb18fdd1eaa4c86cb661f56a27d4d1b9c49ca6764d8a38b3d227eb"
+  },
+  {
+    "file": "notepad_left_of_armchair.jpeg",
+    "sha256": "be5fc1e6b0bede2443a2c6e640089abdf810fca4c3c3ccda4d546977c27dcd67"
+  },
+  {
+    "file": "notepad_right_of_armchair.jpeg",
+    "sha256": "cc590e24e429a29c7441a87ea2dcffa2e8cd840e289b16936ab166e3d089f805"
+  },
+  {
+    "file": "orange_left_of_armchair.jpeg",
+    "sha256": "55c67de0a4e536589a383d952a07157600b400b70f12028f95be648b78861dcb"
+  },
+  {
+    "file": "orange_left_of_chair.jpeg",
+    "sha256": "5695aa2dc13423500113c761ed58b7ea2b6aee6bb2d514b59db2ec750b10bc85"
+  },
+  {
+    "file": "orange_left_of_table.jpeg",
+    "sha256": "e56ae30e0d5f14928fb57be15be546ff50b2275c2a875350f2f04c2be410ee99"
+  },
+  {
+    "file": "orange_right_of_armchair.jpeg",
+    "sha256": "cf3812f5cdbab40f7fd9a044722bb50564de974646ea646b29a0a35437f36f02"
+  },
+  {
+    "file": "orange_right_of_chair.jpeg",
+    "sha256": "5ecc9fa84e3c9a376169382db06bbdc0e569e8bfd747e38142d2291f42f79b2c"
+  },
+  {
+    "file": "orange_right_of_table.jpeg",
+    "sha256": "774ad40f0116699bb97139b062c64108c64f85508f384146d64b63af29fe275e"
+  },
+  {
+    "file": "oven-mitt_left_of_chair.jpeg",
+    "sha256": "b6fe0c24da7e498506718c1893eb96e28e93ae3f584816d7ac88828c0dd8a225"
+  },
+  {
+    "file": "oven-mitt_right_of_chair.jpeg",
+    "sha256": "8287027d1aed5979d69d8d6c58aec2cd188d0e00f53efcd1f682df3de8c18d81"
+  },
+  {
+    "file": "painting_left_of_chair.jpeg",
+    "sha256": "8499d17464c75c10e7aba56775e0649f77ce8fe41da2421104aefe023c7e822c"
+  },
+  {
+    "file": "painting_left_of_table.jpeg",
+    "sha256": "c2a0489520eb34304a0646ae3530eec7f2a074bbb1706331b79f8173d349f1a3"
+  },
+  {
+    "file": "painting_right_of_chair.jpeg",
+    "sha256": "22c455de62e7c093e2119b85397bbdb6f6e9ac0d46652d051d8484331dda41f7"
+  },
+  {
+    "file": "painting_right_of_table.jpeg",
+    "sha256": "85f9cad8639ba776c743540012553fccd59a27441aff4e83b87a4053a3a2d4cf"
+  },
+  {
+    "file": "pan_left_of_armchair.jpeg",
+    "sha256": "5bb1adb777b589531971f8a9a166b59f458a35aae41d271091cc0f0bad035bbd"
+  },
+  {
+    "file": "pan_left_of_chair.jpeg",
+    "sha256": "53151b06c967272a25f35fb6cc1aa6f9c79897f17c280ff22305ee21b59b82e1"
+  },
+  {
+    "file": "pan_right_of_armchair.jpeg",
+    "sha256": "7a7a25685617b9f99eab144df3c024bc56b8673fd7e9b9448697d9372f808f97"
+  },
+  {
+    "file": "pan_right_of_chair.jpeg",
+    "sha256": "79149444ecb0ff12f8d87c6e22bdc9681bac637c00a58dd92ce43aea7984c5ea"
+  },
+  {
+    "file": "phone_left_of_armchair.jpeg",
+    "sha256": "e9f3df394b0e69d71c1bcd45060d4cc0acb9847e339c7c147018910ab535d460"
+  },
+  {
+    "file": "phone_left_of_table.jpeg",
+    "sha256": "1b3f4a5c827aa97d9b4a4a749f6dcd17c9d0def258bc2e6cc7277250e7f1d964"
+  },
+  {
+    "file": "phone_right_of_armchair.jpeg",
+    "sha256": "c1cb15b170c29a97edcdc2d05c51949e0bcb45f24a102098d520e24e60053fff"
+  },
+  {
+    "file": "phone_right_of_table.jpeg",
+    "sha256": "270553d1c3764b9d84074131488284da56fd751c6078cfb7045b58a715883242"
+  },
+  {
+    "file": "photograph_left_of_chair.jpeg",
+    "sha256": "c08d9a537b5da2cae31323c499f9043e473591b6278bfbcbeea41489d1b0231a"
+  },
+  {
+    "file": "photograph_right_of_chair.jpeg",
+    "sha256": "552eb5342d6281046223fee8caa0f71c873505afe735d5df97b9b46fd8ad83d0"
+  },
+  {
+    "file": "pillow_left_of_armchair.jpeg",
+    "sha256": "d405faa9a6705804fdd4b7f63c8d6596e8c800edad59a5e0c5684ea1397ad007"
+  },
+  {
+    "file": "pillow_left_of_chair.jpeg",
+    "sha256": "78e8f4e54bff0d54266eb893c41c34e42a2a074e2c8df9ad0d1c5193bc0fe7d5"
+  },
+  {
+    "file": "pillow_left_of_table.jpeg",
+    "sha256": "e3edef5254983fefbed541ac2add2cb03df1f4824c3977c84f63acd0bfa605bc"
+  },
+  {
+    "file": "pillow_right_of_armchair.jpeg",
+    "sha256": "ce861b477d8404b4376da39cd9aa5eb9933ba77708c03cd93aab492aa1b81baf"
+  },
+  {
+    "file": "pillow_right_of_chair.jpeg",
+    "sha256": "22b1213f92f2de7e407cab984ea20e8139b92a06dbeeb95800f8971861098b31"
+  },
+  {
+    "file": "pillow_right_of_table.jpeg",
+    "sha256": "2c660b1ee2330a8a983dd60a395a3a0ce65adc7caad2892b622252e2c21195ed"
+  },
+  {
+    "file": "plant_left_of_chair.jpeg",
+    "sha256": "2d08e647e582f55a9a025eab59b8d48299e7368dbc3507131775d43112a2b527"
+  },
+  {
+    "file": "plant_left_of_table.jpeg",
+    "sha256": "49c0cae39e7262869138a5c2dc61e4a7616adabac1bd074de5f64f3b37370768"
+  },
+  {
+    "file": "plant_right_of_chair.jpeg",
+    "sha256": "50de0dccaa0d46ef57054a7c02f08a81028d56f0832583f3f26868b4f8c828a2"
+  },
+  {
+    "file": "plant_right_of_table.jpeg",
+    "sha256": "5494350d9a1f6770ea647d6235ea1e220b979566207beca0507f4a2533d42a05"
+  },
+  {
+    "file": "plate_left_of_armchair.jpeg",
+    "sha256": "96aa9ff09c43c86dd3e1da3668b447cb7a1702c70c5c666009f6e35768c3d64a"
+  },
+  {
+    "file": "plate_left_of_chair.jpeg",
+    "sha256": "09935f9a3ba64b575104591ceef875f0e3e12c460099333d269b82b1d57eeca3"
+  },
+  {
+    "file": "plate_left_of_table.jpeg",
+    "sha256": "6d32bc8363c643600fb11888c5e0d3c1b47672130ebd3ba00a39610e242564e2"
+  },
+  {
+    "file": "plate_right_of_armchair.jpeg",
+    "sha256": "1a5c151909e1460024db230e3e2db51a478bb81889a8fbf177cb535cd24099b9"
+  },
+  {
+    "file": "plate_right_of_chair.jpeg",
+    "sha256": "565cf883ab4236ee823eb2ea48df41979f7e14edba1249bb01b8a74319ec7866"
+  },
+  {
+    "file": "plate_right_of_table.jpeg",
+    "sha256": "6f6a3a7ce3c05164a7baba1345e0589001c14f23aa4596b06fa20a5415e331f6"
+  },
+  {
+    "file": "pot_left_of_chair.jpeg",
+    "sha256": "c194fefdd73e0c29d71ff12f7338c59dc29d1e40458be5b093e00c3ac9ffaf83"
+  },
+  {
+    "file": "pot_right_of_chair.jpeg",
+    "sha256": "85ef1a0a400a873bf33845ea80e78417e4dc2e319c6f4ad6c47f08d6e49a9891"
+  },
+  {
+    "file": "remote_left_of_armchair.jpeg",
+    "sha256": "e87dd746613343f404705e916fa932b9dbb840658ed38db4dd52c9e0bb194824"
+  },
+  {
+    "file": "remote_left_of_chair.jpeg",
+    "sha256": "250b8b5c4361e9e8e53a08db9bc963dda429cbd398202672ef929c086498733a"
+  },
+  {
+    "file": "remote_right_of_armchair.jpeg",
+    "sha256": "e72d862456725b2d5c1c847d44c057e0ab1a212c9582d775cb1cf4124ab6733c"
+  },
+  {
+    "file": "remote_right_of_chair.jpeg",
+    "sha256": "8567b0c24a16b9cdc5a39eff321c42d3cf69325c587fb7831746146e2dcce8fa"
+  },
+  {
+    "file": "rose_left_of_armchair.jpeg",
+    "sha256": "6c69e745bab9ac00d7eb7f5ee0ec85bdcb9e82bb496dc33dd5517fae2923aac6"
+  },
+  {
+    "file": "rose_right_of_armchair.jpeg",
+    "sha256": "f73819c0fc2c932d155fd686bb3459b636eb2fedb17b882f5e69a80545816bd6"
+  },
+  {
+    "file": "scarf_left_of_armchair.jpeg",
+    "sha256": "9f8b72c363a8394229e0ba0fd7b78fb82a68975287928a9457763683760ab16c"
+  },
+  {
+    "file": "scarf_left_of_chair.jpeg",
+    "sha256": "6e548a716b0a5389c809d1f455c6d2e227dea06084de31746249dae4e875e028"
+  },
+  {
+    "file": "scarf_left_of_table.jpeg",
+    "sha256": "045df64c29aebfe56e0235c7a01a9a3474878e94325d5dd5222602212172af41"
+  },
+  {
+    "file": "scarf_right_of_armchair.jpeg",
+    "sha256": "5313a6538917dd0a72ca113002b91a167be22d339159b5608800777a85f2791b"
+  },
+  {
+    "file": "scarf_right_of_chair.jpeg",
+    "sha256": "59e1d90534015eae6d42f559292657d1efe58c1aa14038e7af8aae32c12e3316"
+  },
+  {
+    "file": "scarf_right_of_table.jpeg",
+    "sha256": "732a86ff385c7c577d5896ab37f4c5a2183d7f671d91d8917db07bb596895e03"
+  },
+  {
+    "file": "scissors_left_of_chair.jpeg",
+    "sha256": "af362e09de95d3e5c9d451c2affae2eaec4c78af76a4602fb92302ccc9575866"
+  },
+  {
+    "file": "scissors_left_of_table.jpeg",
+    "sha256": "c8e4c53d7e8b1ce1a7047ec91d3464bd0f47fbcf49ccf83bfb881a9603a039cc"
+  },
+  {
+    "file": "scissors_right_of_chair.jpeg",
+    "sha256": "60ebb6e8ee67a74cb07ae407860a37a0d339e3c85882aaf9f19b173b4a46b670"
+  },
+  {
+    "file": "scissors_right_of_table.jpeg",
+    "sha256": "38bf092772e3cdda2f86084cf19bfa5282bb337d59aae4d2ac1a248168221c3c"
+  },
+  {
+    "file": "shoes_left_of_chair.jpeg",
+    "sha256": "666c8277dc86dd980d120f34f26c4e53360821f01959189cfeee008b58e810e1"
+  },
+  {
+    "file": "shoes_right_of_chair.jpeg",
+    "sha256": "007ed0e45d2af1d404bac81fd34d4343f06f3a3c0ad388ef4ca4308fa6f043a6"
+  },
+  {
+    "file": "soda-can_left_of_armchair.jpeg",
+    "sha256": "1a7a28cea7af71fd054dfbf7fa7b022bf24c106734b90945ab054f26eeac582d"
+  },
+  {
+    "file": "soda-can_right_of_armchair.jpeg",
+    "sha256": "1150eb0cb434c51b92ba7ae33bfc8162f9dfe2326c3634f2718c957444c53299"
+  },
+  {
+    "file": "spatula_left_of_chair.jpeg",
+    "sha256": "6283dfe04990963b912afceeb40ca0e52fdc948ed7613176a64cba9c2a7cc835"
+  },
+  {
+    "file": "spatula_left_of_table.jpeg",
+    "sha256": "13a1fccd36bdfd77697c82568cc751c8cee3ca81f72a751742ec7fa8803c9810"
+  },
+  {
+    "file": "spatula_right_of_chair.jpeg",
+    "sha256": "fe282f90c26843e654529017dd689302b8326e1ec3bb5257d50739944ab2e168"
+  },
+  {
+    "file": "spatula_right_of_table.jpeg",
+    "sha256": "62e4643a4bc0683005fdd9e990bb6f896f2f041e469b536f480f2b055436586b"
+  },
+  {
+    "file": "sunglasses_left_of_armchair.jpeg",
+    "sha256": "b1cb2cb80795b3593a44db7a1f0f37fda6cbdbb044c68b57eb12ac478ec308ff"
+  },
+  {
+    "file": "sunglasses_left_of_chair.jpeg",
+    "sha256": "bd4f2d400903e1a60101d009a45bb9a193540c4c41fcc132fd3d4b9bbeff9cd3"
+  },
+  {
+    "file": "sunglasses_left_of_table.jpeg",
+    "sha256": "cd7de74ec0d7f5fdef200ef765dd15e7fab0a533f61a34a19b161dbef13cec6f"
+  },
+  {
+    "file": "sunglasses_right_of_armchair.jpeg",
+    "sha256": "63136835b3522d8f3d6e267bf1e08cfb72d6e19d7e78cb07717c3ba4f2882c48"
+  },
+  {
+    "file": "sunglasses_right_of_chair.jpeg",
+    "sha256": "db00814e411865560ad4519da6946e24324ccb51b647db461f70f46089dee75d"
+  },
+  {
+    "file": "sunglasses_right_of_table.jpeg",
+    "sha256": "bc9d204631fb8b96b90883fc8cfa71246687e73871a53af7dd44aa055c352be8"
+  },
+  {
+    "file": "tape_left_of_armchair.jpeg",
+    "sha256": "e1d72d314e082746f619ac30a3ff6b0b451c50e1109bbff8f17340a17a73649f"
+  },
+  {
+    "file": "tape_right_of_armchair.jpeg",
+    "sha256": "5530733eb98063f81eb92b4d55431df360bb4f71ddcd4eb611b3296ba67a4033"
+  },
+  {
+    "file": "toilet-roll_left_of_chair.jpeg",
+    "sha256": "65ac834d27fd2ab04b1b47984b624860da9003065fe43d716b25972eb40f9654"
+  },
+  {
+    "file": "toilet-roll_left_of_table.jpeg",
+    "sha256": "8bbde34a48d158e9989d16612467f6b310aa193f63765edeecd8a1bb91b1d54c"
+  },
+  {
+    "file": "toilet-roll_right_of_chair.jpeg",
+    "sha256": "aa9d86227f9293341cc75c0e5c49674019357352d27747a82a7ad6ca8aa6c1f8"
+  },
+  {
+    "file": "toilet-roll_right_of_table.jpeg",
+    "sha256": "ca01eaa7bbf612bec59a1d1d3d9f7d362b2e8d4227e8c852e0b6f631d03ef39a"
+  },
+  {
+    "file": "toy-cactus_left_of_chair.jpeg",
+    "sha256": "07e4a9be3b1a151b67faab7986fe77d28d0035cfb21b5b38d024c0cf616c7f98"
+  },
+  {
+    "file": "toy-cactus_right_of_chair.jpeg",
+    "sha256": "c5fb3fc05f510cb49d7db5bf375ff1e0d2420e2dd21f306d2094c14e09f8a52e"
+  },
+  {
+    "file": "vase_left_of_chair.jpeg",
+    "sha256": "0481b4a3672fee8a7e28597ca62fa3708bb773d6b425f5313bcc27c3f48b13db"
+  },
+  {
+    "file": "vase_right_of_chair.jpeg",
+    "sha256": "9223a36e7b0ea58504cfa253beef044d7503eeb56cbe85bcd1bd05b3506b450a"
+  },
+  {
+    "file": "water-bottle_left_of_armchair.jpeg",
+    "sha256": "d17a38b1c5e6cce29e6899fde28b61a2771add3c3592a528604005199decab00"
+  },
+  {
+    "file": "water-bottle_left_of_chair.jpeg",
+    "sha256": "29118d4a05e8c978d4d667feb7414abbbfbffbedc65d7523fb7c7bfe2040f2a5"
+  },
+  {
+    "file": "water-bottle_right_of_armchair.jpeg",
+    "sha256": "3eafe7762346931d552a13242ca35be08fdb0ebd1c026a9d9e7997e422802fb4"
+  },
+  {
+    "file": "water-bottle_right_of_chair.jpeg",
+    "sha256": "e788f792b484f1682666f937ad97b5ee70fd1c7bc7c8b36bc85decb350532673"
+  },
+  {
+    "file": "water-filter_left_of_chair.jpeg",
+    "sha256": "bb99e50d299a54322c4ebd61976e37b403b37f5f4417a55ce25cfe72993cd154"
+  },
+  {
+    "file": "water-filter_right_of_chair.jpeg",
+    "sha256": "c4cbc4c9e069c3cf38b79b56453699e7def0009a3ef6fc328f047f5ce0e380f7"
+  },
+  {
+    "file": "wineglass_left_of_armchair.jpeg",
+    "sha256": "fae8fb366bff3ee6a1323becd180720c7b64aa36e4934f0be2f1bbfd5be9b71e"
+  },
+  {
+    "file": "wineglass_left_of_chair.jpeg",
+    "sha256": "351e6ae051dd725fd5921c73c713e04d18c95b49e349a33ec1b4cd52388f4fdb"
+  },
+  {
+    "file": "wineglass_left_of_table.jpeg",
+    "sha256": "5911cce0d79580d35b207b818e4dca201c39b8aff5a6ea4de1cd0a555ab07bbf"
+  },
+  {
+    "file": "wineglass_right_of_armchair.jpeg",
+    "sha256": "3bb2207ad7c535069fa218013e4d4f046e115f577ccf1dd16c4518e387a87608"
+  },
+  {
+    "file": "wineglass_right_of_chair.jpeg",
+    "sha256": "a4727e1a98ebfbcb858104f9a9e1a7af3c5283a1d3f936dd9732a808f8b68253"
+  },
+  {
+    "file": "wineglass_right_of_table.jpeg",
+    "sha256": "16e18302280ff5938b601b6d95a0764fc1b8ed2100c112ca85bac0b422f29d6f"
+  },
+  {
+    "file": "yarn_left_of_armchair.jpeg",
+    "sha256": "20e7481c698930909438bb6b21c9335623b12915a66d7e73f3af176e7709b8dd"
+  },
+  {
+    "file": "yarn_right_of_armchair.jpeg",
+    "sha256": "f4ff031337a26fb71083c7822968faed0511a7bec8a6151644a4f2a510979a60"
+  }
+]

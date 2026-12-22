@@ -1,0 +1,206 @@
+{"file": "apple_left_of_armchair.jpeg", "target": "apple", "reference": "armchair", "gold": "A"}
+{"file": "apple_right_of_armchair.jpeg", "target": "apple", "reference": "armchair", "gold": "B"}
+{"file": "ball-of-yarn_left_of_chair.jpeg", "target": "ball of yarn", "reference": "chair", "gold": "A"}
+{"file": "ball-of-yarn_left_of_table.jpeg", "target": "ball of yarn", "reference": "table", "gold": "A"}
+{"file": "ball-of-yarn_right_of_chair.jpeg", "target": "ball of yarn", "reference": "chair", "gold": "B"}
+{"file": "ball-of-yarn_right_of_table.jpeg", "target": "ball of yarn", "reference": "table", "gold": "B"}
+{"file": "banana_left_of_chair.jpeg", "target": "banana", "reference": "chair", "gold": "A"}
+{"file": "banana_left_of_table.jpeg", "target": "banana", "reference": "table", "gold": "A"}
+{"file": "banana_right_of_chair.jpeg", "target": "banana", "reference": "chair", "gold": "B"}
+{"file": "banana_right_of_table.jpeg", "target": "banana", "reference": "table", "gold": "B"}
+{"file": "banjo_left_of_armchair.jpeg", "target": "banjo", "reference": "armchair", "gold": "A"}
+{"file": "banjo_right_of_armchair.jpeg", "target": "banjo", "reference": "armchair", "gold": "B"}
+{"file": "beer-bottle_left_of_armchair.jpeg", "target": "beer bottle", "reference": "armchair", "gold": "A"}
+{"file": "beer-bottle_left_of_chair.jpeg", "target": "beer bottle", "reference": "chair", "gold": "A"}
+{"file": "beer-bottle_right_of_armchair.jpeg", "target": "beer bottle", "reference": "armchair", "gold": "B"}
+{"file": "beer-bottle_right_of_chair.jpeg", "target": "beer bottle", "reference": "chair", "gold": "B"}
+{"file": "blanket_left_of_chair.jpeg", "target": "blanket", "reference": "chair", "gold": "A"}
+{"file": "blanket_right_of_chair.jpeg", "target": "blanket", "reference": "chair", "gold": "B"}
+{"file": "book_left_of_armchair.jpeg", "target": "book", "reference": "armchair", "gold": "A"}
+{"file": "book_left_of_chair.jpeg", "target": "book", "reference": "chair", "gold": "A"}
+{"file": "book_left_of_table.jpeg", "target": "book", "reference": "table", "gold": "A"}
+{"file": "book_right_of_armchair.jpeg", "target": "book", "reference": "armchair", "gold": "B"}
+{"file": "book_right_of_chair.jpeg", "target": "book", "reference": "chair", "gold": "B"}
+{"file": "book_right_of_table.jpeg", "target": "book", "reference": "table", "gold": "B"}
+{"file": "bottle-of-mustard_left_of_chair.jpeg", "target": "bottle of mustard", "reference": "chair", "gold": "A"}
+{"file": "bottle-of-mustard_right_of_chair.jpeg", "target": "bottle of mustard", "reference": "chair", "gold": "B"}
+{"file": "bottle-of-orange-juice_left_of_chair.jpeg", "target": "bottle of orange juice", "reference": "chair", "gold": "A"}
+{"file": "bottle-of-orange-juice_right_of_chair.jpeg", "target": "bottle of orange juice", "reference": "chair", "gold": "B"}
+{"file": "bottle_left_of_armchair.jpeg", "target": "bottle", "reference": "armchair", "gold": "A"}
+{"file": "bottle_left_of_chair.jpeg", "target": "bottle", "reference": "chair", "gold": "A"}
+{"file": "bottle_left_of_table.jpeg", "target": "bottle", "reference": "table", "gold": "A"}
+{"file": "bottle_right_of_armchair.jpeg", "target": "bottle", "reference": "armchair", "gold": "B"}
+{"file": "bottle_right_of_chair.jpeg", "target": "bottle", "reference": "chair", "gold": "B"}
+{"file": "bottle_right_of_table.jpeg", "target": "bottle", "reference": "table", "gold": "B"}
+{"file": "bowl_left_of_armchair.jpeg", "target": "bowl", "reference": "armchair", "gold": "A"}
+{"file": "bowl_left_of_chair.jpeg", "target": "bowl", "reference": "chair", "gold": "A"}
+{"file": "bowl_left_of_table.jpeg", "target": "bowl", "reference": "table", "gold": "A"}
+{"file": "bowl_right_of_armchair.jpeg", "target": "bowl", "reference": "armchair", "gold": "B"}
+{"file": "bowl_right_of_chair.jpeg", "target": "bowl", "reference": "chair", "gold": "B"}
+{"file": "bowl_right_of_table.jpeg", "target": "bowl", "reference": "table", "gold": "B"}
+{"file": "box_left_of_chair.jpeg", "target": "box", "reference": "chair", "gold": "A"}
+{"file": "box_right_of_chair.jpeg", "target": "box", "reference": "chair", "gold": "B"}
+{"file": "bread_left_of_armchair.jpeg", "target": "bread", "reference": "armchair", "gold": "A"}
+{"file": "bread_right_of_armchair.jpeg", "target": "bread", "reference": "armchair", "gold": "B"}
+{"file": "can_left_of_armchair.jpeg", "target": "can", "reference": "armchair", "gold": "A"}
+{"file": "can_left_of_chair.jpeg", "target": "can", "reference": "chair", "gold": "A"}
+{"file": "can_right_of_armchair.jpeg", "target": "can", "reference": "armchair", "gold": "B"}
+{"file": "can_right_of_chair.jpeg", "target": "can", "reference": "chair", "gold": "B"}
+{"file": "cap_left_of_armchair.jpeg", "target": "cap", "reference": "armchair", "gold": "A"}
+{"file": "cap_left_of_chair.jpeg", "target": "cap", "reference": "chair", "gold": "A"}
+{"file": "cap_left_of_table.jpeg", "target": "cap", "reference": "table", "gold": "A"}
+{"file": "cap_right_of_armchair.jpeg", "target": "cap", "reference": "armchair", "gold": "B"}
+{"file": "cap_right_of_chair.jpeg", "target": "cap", "reference": "chair", "gold": "B"}
+{"file": "cap_right_of_table.jpeg", "target": "cap", "reference": "table", "gold": "B"}
+{"file": "cup_left_of_armchair.jpeg", "target": "cup", "reference": "armchair", "gold": "A"}
+{"file": "cup_left_of_chair.jpeg", "target": "cup", "reference": "chair", "gold": "A"}
+{"file": "cup_left_of_table.jpeg", "target": "cup", "reference": "table", "gold": "A"}
+{"file": "cup_right_of_armchair.jpeg", "target": "cup", "reference": "armchair", "gold": "B"}
+{"file": "cup_right_of_chair.jpeg", "target": "cup", "reference": "chair", "gold": "B"}
+{"file": "cup_right_of_table.jpeg", "target": "cup", "reference": "table", "gold": "B"}
+{"file": "dog_left_of_table.jpeg", "target": "dog", "reference": "table", "gold": "A"}
+{"file": "dog_right_of_table.jpeg", "target": "dog", "reference": "table", "gold": "B"}
+{"file": "dragonfruit_left_of_chair.jpeg", "target": "dragonfruit", "reference": "chair", "gold": "A"}
+{"file": "dragonfruit_left_of_table.jpeg", "target": "dragonfruit", "reference": "table", "gold": "A"}
+{"file": "dragonfruit_right_of_chair.jpeg", "target": "dragonfruit", "reference": "chair", "gold": "B"}
+{"file": "dragonfruit_right_of_table.jpeg", "target": "dragonfruit", "reference": "table", "gold": "B"}
+{"file": "glass_left_of_armchair.jpeg", "target": "glass", "reference": "armchair", "gold": "A"}
+{"file": "glass_right_of_armchair.jpeg", "target": "glass", "reference": "armchair", "gold": "B"}
+{"file": "glasses_left_of_armchair.jpeg", "target": "glasses", "reference": "armchair", "gold": "A"}
+{"file": "glasses_right_of_armchair.jpeg", "target": "glasses", "reference": "armchair", "gold": "B"}
+{"file": "glove_left_of_armchair.jpeg", "target": "glove", "reference": "armchair", "gold": "A"}
+{"file": "glove_right_of_armchair.jpeg", "target": "glove", "reference": "armchair", "gold": "B"}
+{"file": "hat_left_of_chair.jpeg", "target": "hat", "reference": "chair", "gold": "A"}
+{"file": "hat_right_of_chair.jpeg", "target": "hat", "reference": "chair", "gold": "B"}
+{"file": "headphones_left_of_armchair.jpeg", "target": "headphones", "reference": "armchair", "gold": "A"}
+{"file": "headphones_left_of_chair.jpeg", "target": "headphones", "reference": "chair", "gold": "A"}
+{"file": "headphones_right_of_armchair.jpeg", "target": "headphones", "reference": "armchair", "gold": "B"}
+{"file": "headphones_right_of_chair.jpeg", "target": "headphones", "reference": "chair", "gold": "B"}
+{"file": "helmet_left_of_chair.jpeg", "target": "helmet", "reference": "chair", "gold": "A"}
+{"file": "helmet_left_of_table.jpeg", "target": "helmet", "reference": "table", "gold": "A"}
+{"file": "helmet_right_of_chair.jpeg", "target": "helmet", "reference": "chair", "gold": "B"}
+{"file": "helmet_right_of_table.jpeg", "target": "helmet", "reference": "table", "gold": "B"}
+{"file": "kettle_left_of_chair.jpeg", "target": "kettle", "reference": "chair", "gold": "A"}
+{"file": "kettle_left_of_table.jpeg", "target": "kettle", "reference": "table", "gold": "A"}
+{"file": "kettle_right_of_chair.jpeg", "target": "kettle", "reference": "chair", "gold": "B"}
+{"file": "kettle_right_of_table.jpeg", "target": "kettle", "reference": "table", "gold": "B"}
+{"file": "knife_left_of_chair.jpeg", "target": "knife", "reference": "chair", "gold": "A"}
+{"file": "knife_left_of_table.jpeg", "target": "knife", "reference": "table", "gold": "A"}
+{"file": "knife_right_of_chair.jpeg", "target": "knife", "reference": "chair", "gold": "B"}
+{"file": "knife_right_of_table.jpeg", "target": "knife", "reference": "table", "gold": "B"}
+{"file": "lamp_left_of_chair.jpeg", "target": "lamp", "reference": "chair", "gold": "A"}
+{"file": "lamp_left_of_table.jpeg", "target": "lamp", "reference": "table", "gold": "A"}
+{"file": "lamp_right_of_chair.jpeg", "target": "lamp", "reference": "chair", "gold": "B"}
+{"file": "lamp_right_of_table.jpeg", "target": "lamp", "reference": "table", "gold": "B"}
+{"file": "laptop_left_of_armchair.jpeg", "target": "laptop", "reference": "armchair", "gold": "A"}
+{"file": "laptop_left_of_chair.jpeg", "target": "laptop", "reference": "chair", "gold": "A"}
+{"file": "laptop_right_of_armchair.jpeg", "target": "laptop", "reference": "armchair", "gold": "B"}
+{"file": "laptop_right_of_chair.jpeg", "target": "laptop", "reference": "chair", "gold": "B"}
+{"file": "lemon_left_of_chair.jpeg", "target": "lemon", "reference": "chair", "gold": "A"}
+{"file": "lemon_left_of_table.jpeg", "target": "lemon", "reference": "table", "gold": "A"}
+{"file": "lemon_right_of_chair.jpeg", "target": "lemon", "reference": "chair", "gold": "B"}
+{"file": "lemon_right_of_table.jpeg", "target": "lemon", "reference": "table", "gold": "B"}
+{"file": "microphone_left_of_chair.jpeg", "target": "microphone", "reference": "chair", "gold": "A"}
+{"file": "microphone_right_of_chair.jpeg", "target": "microphone", "reference": "chair", "gold": "B"}
+{"file": "mug_left_of_armchair.jpeg", "target": "mug", "reference": "armchair", "gold": "A"}
+{"file": "mug_left_of_chair.jpeg", "target": "mug", "reference": "chair", "gold": "A"}
+{"file": "mug_left_of_table.jpeg", "target": "mug", "reference": "table", "gold": "A"}
+{"file": "mug_right_of_armchair.jpeg", "target": "mug", "reference": "armchair", "gold": "B"}
+{"file": "mug_right_of_chair.jpeg", "target": "mug", "reference": "chair", "gold": "B"}
+{"file": "mug_right_of_table.jpeg", "target": "mug", "reference": "table", "gold": "B"}
+{"file": "notepad_left_of_armchair.jpeg", "target": "notepad", "reference": "armchair", "gold": "A"}
+{"file": "notepad_right_of_armchair.jpeg", "target": "notepad", "reference": "armchair", "gold": "B"}
+{"file": "orange_left_of_armchair.jpeg", "target": "orange", "reference": "armchair", "gold": "A"}
+{"file": "orange_left_of_chair.jpeg", "target": "orange", "reference": "chair", "gold": "A"}
+{"file": "orange_left_of_table.jpeg", "target": "orange", "reference": "table", "gold": "A"}
+{"file": "orange_right_of_armchair.jpeg", "target": "orange", "reference": "armchair", "gold": "B"}
+{"file": "orange_right_of_chair.jpeg", "target": "orange", "reference": "chair", "gold": "B"}
+{"file": "orange_right_of_table.jpeg", "target": "orange", "reference": "table", "gold": "B"}
+{"file": "oven-mitt_left_of_chair.jpeg", "target": "oven mitt", "reference": "chair", "gold": "A"}
+{"file": "oven-mitt_right_of_chair.jpeg", "target": "oven mitt", "reference": "chair", "gold": "B"}
+{"file": "painting_left_of_chair.jpeg", "target": "painting", "reference": "chair", "gold": "A"}
+{"file": "painting_left_of_table.jpeg", "target": "painting", "reference": "table", "gold": "A"}
+{"file": "painting_right_of_chair.jpeg", "target": "painting", "reference": "chair", "gold": "B"}
+{"file": "painting_right_of_table.jpeg", "target": "painting", "reference": "table", "gold": "B"}
+{"file": "pan_left_of_armchair.jpeg", "target": "pan", "reference": "armchair", "gold": "A"}
+{"file": "pan_left_of_chair.jpeg", "target": "pan", "reference": "chair", "gold": "A"}
+{"file": "pan_right_of_armchair.jpeg", "target": "pan", "reference": "armchair", "gold": "B"}
+{"file": "pan_right_of_chair.jpeg", "target": "pan", "reference": "chair", "gold": "B"}
+{"file": "phone_left_of_armchair.jpeg", "target": "phone", "reference": "armchair", "gold": "A"}
+{"file": "phone_left_of_table.jpeg", "target": "phone", "reference": "table", "gold": "A"}
+{"file": "phone_right_of_armchair.jpeg", "target": "phone", "reference": "armchair", "gold": "B"}
+{"file": "phone_right_of_table.jpeg", "target": "phone", "reference": "table", "gold": "B"}
+{"file": "photograph_left_of_chair.jpeg", "target": "photograph", "reference": "chair", "gold": "A"}
+{"file": "photograph_right_of_chair.jpeg", "target": "photograph", "reference": "chair", "gold": "B"}
+{"file": "pillow_left_of_armchair.jpeg", "target": "pillow", "reference": "armchair", "gold": "A"}
+{"file": "pillow_left_of_chair.jpeg", "target": "pillow", "reference": "chair", "gold": "A"}
+{"file": "pillow_left_of_table.jpeg", "target": "pillow", "reference": "table", "gold": "A"}
+{"file": "pillow_right_of_armchair.jpeg", "target": "pillow", "reference": "armchair", "gold": "B"}
+{"file": "pillow_right_of_chair.jpeg", "target": "pillow", "reference": "chair", "gold": "B"}
+{"file": "pillow_right_of_table.jpeg", "target": "pillow", "reference": "table", "gold": "B"}
+{"file": "plant_left_of_chair.jpeg", "target": "plant", "reference": "chair", "gold": "A"}
+{"file": "plant_left_of_table.jpeg", "target": "plant", "reference": "table", "gold": "A"}
+{"file": "plant_right_of_chair.jpeg", "target": "plant", "reference": "chair", "gold": "B"}
+{"file": "plant_right_of_table.jpeg", "target": "plant", "reference": "table", "gold": "B"}
+{"file": "plate_left_of_armchair.jpeg", "target": "plate", "reference": "armchair", "gold": "A"}
+{"file": "plate_left_of_chair.jpeg", "target": "plate", "reference": "chair", "gold": "A"}
+{"file": "plate_left_of_table.jpeg", "target": "plate", "reference": "table", "gold": "A"}
+{"file": "plate_right_of_armchair.jpeg", "target": "plate", "reference": "armchair", "gold": "B"}
+{"file": "plate_right_of_chair.jpeg", "target": "plate", "reference": "chair", "gold": "B"}
+{"file": "plate_right_of_table.jpeg", "target": "plate", "reference": "table", "gold": "B"}
+{"file": "pot_left_of_chair.jpeg", "target": "pot", "reference": "chair", "gold": "A"}
+{"file": "pot_right_of_chair.jpeg", "target": "pot", "reference": "chair", "gold": "B"}
+{"file": "remote_left_of_armchair.jpeg", "target": "remote", "reference": "armchair", "gold": "A"}
+{"file": "remote_left_of_chair.jpeg", "target": "remote", "reference": "chair", "gold": "A"}
+{"file": "remote_right_of_armchair.jpeg", "target": "remote", "reference": "armchair", "gold": "B"}
+{"file": "remote_right_of_chair.jpeg", "target": "remote", "reference": "chair", "gold": "B"}
+{"file": "rose_left_of_armchair.jpeg", "target": "rose", "reference": "armchair", "gold": "A"}
+{"file": "rose_right_of_armchair.jpeg", "target": "rose", "reference": "armchair", "gold": "B"}
+{"file": "scarf_left_of_armchair.jpeg", "target": "scarf", "reference": "armchair", "gold": "A"}
+{"file": "scarf_left_of_chair.jpeg", "target": "scarf", "reference": "chair", "gold": "A"}
+{"file": "scarf_left_of_table.jpeg", "target": "scarf", "reference": "table", "gold": "A"}
+{"file": "scarf_right_of_armchair.jpeg", "target": "scarf", "reference": "armchair", "gold": "B"}
+{"file": "scarf_right_of_chair.jpeg", "target": "scarf", "reference": "chair", "gold": "B"}
+{"file": "scarf_right_of_table.jpeg", "target": "scarf", "reference": "table", "gold": "B"}
+{"file": "scissors_left_of_chair.jpeg", "target": "scissors", "reference": "chair", "gold": "A"}
+{"file": "scissors_left_of_table.jpeg", "target": "scissors", "reference": "table", "gold": "A"}
+{"file": "scissors_right_of_chair.jpeg", "target": "scissors", "reference": "chair", "gold": "B"}
+{"file": "scissors_right_of_table.jpeg", "target": "scissors", "reference": "table", "gold": "B"}
+{"file": "shoes_left_of_chair.jpeg", "target": "shoes", "reference": "chair", "gold": "A"}
+{"file": "shoes_right_of_chair.jpeg", "target": "shoes", "reference": "chair", "gold": "B"}
+{"file": "soda-can_left_of_armchair.jpeg", "target": "soda can", "reference": "armchair", "gold": "A"}
+{"file": "soda-can_right_of_armchair.jpeg", "target": "soda can", "reference": "armchair", "gold": "B"}
+{"file": "spatula_left_of_chair.jpeg", "target": "spatula", "reference": "chair", "gold": "A"}
+{"file": "spatula_left_of_table.jpeg", "target": "spatula", "reference": "table", "gold": "A"}
+{"file": "spatula_right_of_chair.jpeg", "target": "spatula", "reference": "chair", "gold": "B"}
+{"file": "spatula_right_of_table.jpeg", "target": "spatula", "reference": "table", "gold": "B"}
+{"file": "sunglasses_left_of_armchair.jpeg", "target": "sunglasses", "reference": "armchair", "gold": "A"}
+{"file": "sunglasses_left_of_chair.jpeg", "target": "sunglasses", "reference": "chair", "gold": "A"}
+{"file": "sunglasses_left_of_table.jpeg", "target": "sunglasses", "reference": "table", "gold": "A"}
+{"file": "sunglasses_right_of_armchair.jpeg", "target": "sunglasses", "reference": "armchair", "gold": "B"}
+{"file": "sunglasses_right_of_chair.jpeg", "target": "sunglasses", "reference": "chair", "gold": "B"}
+{"file": "sunglasses_right_of_table.jpeg", "target": "sunglasses", "reference": "table", "gold": "B"}
+{"file": "tape_left_of_armchair.jpeg", "target": "tape", "reference": "armchair", "gold": "A"}
+{"file": "tape_right_of_armchair.jpeg", "target": "tape", "reference": "armchair", "gold": "B"}
+{"file": "toilet-roll_left_of_chair.jpeg", "target": "toilet roll", "reference": "chair", "gold": "A"}
+{"file": "toilet-roll_left_of_table.jpeg", "target": "toilet roll", "reference": "table", "gold": "A"}
+{"file": "toilet-roll_right_of_chair.jpeg", "target": "toilet roll", "reference": "chair", "gold": "B"}
+{"file": "toilet-roll_right_of_table.jpeg", "target": "toilet roll", "reference": "table", "gold": "B"}
+{"file": "toy-cactus_left_of_chair.jpeg", "target": "toy cactus", "reference": "chair", "gold": "A"}
+{"file": "toy-cactus_right_of_chair.jpeg", "target": "toy cactus", "reference": "chair", "gold": "B"}
+{"file": "vase_left_of_chair.jpeg", "target": "vase", "reference": "chair", "gold": "A"}
+{"file": "vase_right_of_chair.jpeg", "target": "vase", "reference": "chair", "gold": "B"}
+{"file": "water-bottle_left_of_armchair.jpeg", "target": "water bottle", "reference": "armchair", "gold": "A"}
+{"file": "water-bottle_left_of_chair.jpeg", "target": "water bottle", "reference": "chair", "gold": "A"}
+{"file": "water-bottle_right_of_armchair.jpeg", "target": "water bottle", "reference": "armchair", "gold": "B"}
+{"file": "water-bottle_right_of_chair.jpeg", "target": "water bottle", "reference": "chair", "gold": "B"}
+{"file": "water-filter_left_of_chair.jpeg", "target": "water filter", "reference": "chair", "gold": "A"}
+{"file": "water-filter_right_of_chair.jpeg", "target": "water filter", "reference": "chair", "gold": "B"}
+{"file": "wineglass_left_of_armchair.jpeg", "target": "wineglass", "reference": "armchair", "gold": "A"}
+{"file": "wineglass_left_of_chair.jpeg", "target": "wineglass", "reference": "chair", "gold": "A"}
+{"file": "wineglass_left_of_table.jpeg", "target": "wineglass", "reference": "table", "gold": "A"}
+{"file": "wineglass_right_of_armchair.jpeg", "target": "wineglass", "reference": "armchair", "gold": "B"}
+{"file": "wineglass_right_of_chair.jpeg", "target": "wineglass", "reference": "chair", "gold": "B"}
+{"file": "wineglass_right_of_table.jpeg", "target": "wineglass", "reference": "table", "gold": "B"}
+{"file": "yarn_left_of_armchair.jpeg", "target": "yarn", "reference": "armchair", "gold": "A"}
+{"file": "yarn_right_of_armchair.jpeg", "target": "yarn", "reference": "armchair", "gold": "B"}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original model and benchmark papers."
+title: "VLM Spatial Reasoning: Diagnosing and Mitigating Answer Bias through Parameter-Efficient Fine-Tuning"
+type: software
+authors:
+  - name: FRANCOIS128
+    website: "https://github.com/FRANCOIS128"
+repository-code: "https://github.com/FRANCOIS128/vlm-spatial-reasoning"
+version: 1.0.0
+license: MIT
+keywords:
+  - spatial reasoning
+  - LoRA
+  - multimodal evaluation

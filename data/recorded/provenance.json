@@ -1,0 +1,38 @@
+{
+  "dataset": {
+    "id": "YuyouZhang/SpinBench",
+    "revision": "291aaab6aa820f9975eff8a193914a240f5a60fe",
+    "task": "infinigen_spatial_relation_grounding_left_right"
+  },
+  "model": "Qwen/Qwen3.5-2B",
+  "model_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "environment": {
+    "mlx": "0.32.4",
+    "mlx-vlm": "0.7.12",
+    "transformers": "5.22.2",
+    "Pillow": "13.0.0"
+  },
+  "generation": {
+    "max_tokens": 2048,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5,
+    "presence_context_size": 2048
+  },
+  "seed_offsets": "Zero-based evaluation position added to the base seed.",
+  "base_seeds": [
+    4542,
+    5542,
+    6542
+  ],
+  "evaluation_sha256": "3780cb00465c7f86a59a331c372c8f0e2ceabadf2b99901a6bf2caeccceb858f",
+  "raw_predictions_sha256": {
+    "main": "70a8d62754ed7ad8caeb20a8ac5a2b42d935e99aaf802d57929105ae1c80c276",
+    "frozen": "110dd1983a85caf6e10f3ef5b5611400b08a158cdd322b9bfcd28fae8f07b751",
+    "fixed": "d43e2f3ffc6c3715c13b7af574750eb20d4a1a654cc3533c4e1d8c0e755f568a",
+    "shuffled": "3e0671b768c02a389625549bacd05a623c4841caa41dddd72f8964bdc8b10434",
+    "fixed_lr1e-4": "364618caa08dca388cf8b805713c77047ea0ff1285875746c20655bfa421a2fa",
+    "shuffled_lr1e-4": "283f5ba91d6f212a8504d3d897df46bc958013417bd09d94824500118371db90"
+  }
+}
