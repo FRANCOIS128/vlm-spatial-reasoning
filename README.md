@@ -1,20 +1,16 @@
-# VLM Spatial Reasoning: Diagnosing and Mitigating Answer Bias through Parameter-Efficient Fine-Tuning
+# VLM Spatial Reasoning
 
 [![CPU verification](https://github.com/FRANCOIS128/vlm-spatial-reasoning/actions/workflows/ci.yml/badge.svg)](https://github.com/FRANCOIS128/vlm-spatial-reasoning/actions/workflows/ci.yml)
 [![Code license](https://img.shields.io/badge/code-MIT-007B75)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.11%E2%80%933.13-305C99)](pyproject.toml)
 
-**Does a vision-language model still know left from right when A and B trade places?**
-On a 100-question SpinBench subset, frozen Qwen3.5-2B answered 78.7% correctly in
-the original order. Only **41.3%** were correct in both orders. A rank-8 LoRA adapter
-trained on 528 synthetic examples raised that joint score to **95.0%**.
+What happens when a vision-language model sees the same picture, but the two answer choices trade places? In [Question 012](#inspect-an-answer), Qwen3.5-2B picks B twice. The second time, B means the opposite direction.
 
-The repository includes the evidence, a CPU replay, an interactive error browser,
-a FastAPI service and an Apple Silicon training pipeline. A separate experiment on
-206 photographs tests where the improvement transfers.
+**[Inspect an answer](#inspect-an-answer)** · [View Code](src/vlm_spatial/) · [Run locally](#quick-start) · [Photo experiment](docs/transfer.md)
 
-[Quick start](#quick-start) · [Trial browser](#inspect-an-answer) · [Research notes](docs/analysis.md) ·
-[Photo experiment](docs/transfer.md) · [Training](docs/live.md) · [API](docs/api.md)
+A rank-8 LoRA adapter trained with a fixed answer order on 528 synthetic examples raised the share of answers correct in **both orders** from 41.3% to 95.0% across 100 synthetic questions and three inference seeds. On 206 controlled photographs, the base model already got 202 right in both orders. The adapter got 204.
+
+You can explore the recorded answers on a CPU, inspect individual errors in the local browser or use the FastAPI service. The [training guide](docs/live.md) covers new runs on Apple Silicon. See the [research notes](docs/analysis.md) and [API reference](docs/api.md) for details.
 
 ## Quick start
 
