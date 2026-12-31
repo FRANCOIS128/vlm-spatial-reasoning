@@ -25,8 +25,12 @@ def replay(tmp_path_factory: pytest.TempPathFactory) -> Tables:
     shutil.copytree(SOURCE, sandbox / "data/recorded")
     tables = reproduce(sandbox, figures=False)
     assert json.loads((sandbox / "results/summary.json").read_text()) == tables
+    assert (sandbox / "results/summary.json").read_bytes() == (
+        ROOT / "results/summary.json"
+    ).read_bytes()
     for key, rows in tables.items():
         output = sandbox / f"results/{key}.csv"
+        assert output.read_bytes() == (ROOT / "results" / output.name).read_bytes()
         with output.open(newline="") as stream:
             assert len(list(csv.DictReader(stream))) == len(rows)
     return tables

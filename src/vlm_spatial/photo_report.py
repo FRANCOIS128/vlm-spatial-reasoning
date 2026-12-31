@@ -1,6 +1,5 @@
 """Portable evidence and paired inference for the locked photograph experiment."""
 
-import csv
 import json
 import math
 from collections import Counter, defaultdict
@@ -9,11 +8,13 @@ from pathlib import Path
 import numpy as np
 
 from .data.io import Record, digest, verify, write
+from .evaluation import write_tables
 from .inference.questions import parse_answer
 from .statistics import GroupedBootstrap
 from .transfer import CONFIG, MODELS, PHOTOS, VIEWS, Photo, photos, protocol
 
 ARCHIVE = Path("data/transfer")
+PhotoTrials = dict[tuple[str, int, str], Record]
 MEASURES = (
     "prepare_s",
     "generate_s",
@@ -73,15 +74,7 @@ def export_photos(root: Path, source: Path, dest: Path) -> None:
     )
 
 
-def load_photos(
-    folder: Path,
-) -> tuple[list[Photo], dict[tuple[str, int, str], Record], Record]:
-    cfg = protocol()
-    checksums = json.loads((folder / "sha256.json").read_bytes())
-    if set(checksums) != {"session.json", "cohort.jsonl", "responses.jsonl"}:
-        raise ValueError("Unexpected transfer archive")
-    for name, checksum in checksums.items():
-        verify(folder / name, checksum)
+def _load_session(folder: Path, cfg: Record) -> Record:
     session = json.loads((folder / "session.json").read_bytes())
     loads = session.get("loads", {})
     if set(loads) != set(MODELS):
@@ -116,6 +109,10 @@ def load_photos(
         )
     ):
         raise ValueError("Photo evaluation identity mismatch")
+    return session
+
+
+def _load_cohort(folder: Path) -> list[Photo]:
     cohort = [
         Photo(**json.loads(line))
         for line in (folder / "cohort.jsonl").read_text().splitlines()
@@ -130,6 +127,10 @@ def load_photos(
         or any(("_left_of_" in p.file) != (p.gold == "A") for p in cohort)
     ):
         raise ValueError("Photo labels or group structure changed")
+    return cohort
+
+
+def _load_trials(folder: Path, n: int, max_tokens: int) -> PhotoTrials:
     trials = {}
     with (folder / "responses.jsonl").open() as fp:
         for line in fp:
@@ -138,7 +139,7 @@ def load_photos(
             if (
                 m not in MODELS
                 or type(i) is not int
-                or not 0 <= i < len(cohort)
+                or not 0 <= i < n
                 or v not in VIEWS
                 or (m, i, v) in trials
                 or r["answer"] not in ("A", "B", None)
@@ -146,7 +147,7 @@ def load_photos(
                 raise ValueError("Bad photo trial")
             if (
                 type(r.get("generated_tokens")) is not int
-                or r["generated_tokens"] > cfg["max_tokens"]
+                or r["generated_tokens"] > max_tokens
                 or any(
                     type(r.get(k)) not in (float, int)
                     or not math.isfinite(r[k])
@@ -159,8 +160,21 @@ def load_photos(
             ):
                 raise ValueError("Invalid photo timing or memory")
             trials[m, i, v] = r
-    if len(trials) != len(MODELS) * len(cohort) * len(VIEWS):
+    if len(trials) != len(MODELS) * n * len(VIEWS):
         raise ValueError("Missing photo trial")
+    return trials
+
+
+def load_photos(folder: Path) -> tuple[list[Photo], PhotoTrials, Record]:
+    cfg = protocol()
+    checksums = json.loads((folder / "sha256.json").read_bytes())
+    if set(checksums) != {"session.json", "cohort.jsonl", "responses.jsonl"}:
+        raise ValueError("Unexpected transfer archive")
+    for name, checksum in checksums.items():
+        verify(folder / name, checksum)
+    session = _load_session(folder, cfg)
+    cohort = _load_cohort(folder)
+    trials = _load_trials(folder, len(cohort), cfg["max_tokens"])
     return cohort, trials, session
 
 
@@ -169,6 +183,58 @@ def consistent(original: str | None, answer: str | None, view: str) -> bool:
     if original is None or answer is None:
         return False
     return (original != answer) == (view in {"mirror", "reverse", "swap"})
+
+
+def _photo_scores(
+    cohort: list[Photo],
+    answers: dict[str, list[str | None]],
+    pairs: dict[tuple[str, str], list[int]],
+) -> dict[str, np.ndarray]:
+    scores = {}
+    original = answers["original"]
+    for view, predictions in answers.items():
+        scores[view] = np.array(
+            [a == p.label(view) for a, p in zip(predictions, cohort, strict=True)],
+            dtype=float,
+        )
+        if view != "original":
+            scores[view + "_consistency"] = np.array(
+                [
+                    consistent(a, b, view)
+                    for a, b in zip(original, predictions, strict=True)
+                ],
+                dtype=float,
+            )
+    scores["both_orders"] = scores["original"] * scores["swap"]
+    scores["all_five"] = np.prod([scores[v] for v in VIEWS], axis=0)
+
+    # Repeat each paired outcome for its two photos to preserve bootstrap weights.
+    placements = np.zeros(len(cohort))
+    for positions in pairs.values():
+        placements[positions] = scores["original"][positions].prod()
+    scores["both_placements"] = placements
+    return scores
+
+
+def _efficiency(model: str, calls: list[Record], loads: list[Record]) -> Record:
+    latency = np.array([c["seconds"] for c in calls])
+    return {
+        "model": model,
+        "calls": len(calls),
+        "loads": len(loads),
+        "mean_load_s": np.mean([entry["load_s"] for entry in loads]),
+        **{
+            k: loads[0][k]
+            for k in ("parameters", "adapter_parameters", "adapter_bytes")
+        },
+        **{f"mean_{k}": np.mean([c[k] for c in calls]) for k in MEASURES[:3]},
+        "mean_s": latency.mean(),
+        "p50_s": np.median(latency),
+        "p95_s": np.quantile(latency, 0.95),
+        "peak_gb": max(c["peak_gb"] for c in calls),
+        "calls_per_s": 1 / latency.mean(),
+        "tokens_per_s": sum(c["generated_tokens"] for c in calls) / latency.sum(),
+    }
 
 
 def analyze_photos(folder: Path) -> dict[str, list[Record]]:
@@ -182,83 +248,41 @@ def analyze_photos(folder: Path) -> dict[str, list[Record]]:
     bs = GroupedBootstrap(
         list(subjects.values()), seed=cfg["bootstrap_seed"], draws=cfg["draws"]
     )
-    measures: dict[str, dict[str, np.ndarray]] = {}
     n = len(cohort)
-    contrasts = []
-    timing = []
+    measures = {}
     results = []
-    for m in MODELS:
-        scores = {}
-        original = [index[m, i, "original"]["answer"] for i in range(n)]
-        for view in VIEWS:
-            pred = [index[m, i, view]["answer"] for i in range(n)]
-            scores[view] = np.array(
-                [a == p.label(view) for a, p in zip(pred, cohort, strict=True)],
-                dtype=float,
-            )
-            if view != "original":
-                scores[view + "_consistency"] = np.array(
-                    [
-                        consistent(a, b, view)
-                        for a, b in zip(original, pred, strict=True)
-                    ],
-                    dtype=float,
-                )
-        scores["both_orders"] = scores["original"] * scores["swap"]
-        scores["all_five"] = np.prod([scores[v] for v in VIEWS], axis=0)
-        # Each pair has two photos, so repeating its binary outcome twice preserves equal weights.
-        placements = np.zeros(n)
-        for pos in pairs.values():
-            placements[pos] = scores["original"][pos].prod()
-        scores["both_placements"] = placements
-        measures[m] = scores
+    timing = []
+    for model in MODELS:
+        answers = {
+            view: [index[model, i, view]["answer"] for i in range(n)] for view in VIEWS
+        }
+        scores = _photo_scores(cohort, answers, pairs)
+        measures[model] = scores
         for metric, values in scores.items():
             total = 103 if metric == "both_placements" else n
             ci = bs.estimate(values[:, None])
+            predictions = answers.get(metric)
             results.append(
                 {
-                    "model": m,
+                    "model": model,
                     "metric": metric,
                     "successes": round(values.mean() * total),
                     "n": total,
                     "rate": ci.estimate,
                     "low": ci.low,
                     "high": ci.high,
-                    "letter_B": sum(
-                        index[m, i, metric]["answer"] == "B" for i in range(n)
-                    )
-                    if metric in VIEWS
+                    "letter_B": predictions.count("B")
+                    if predictions is not None
                     else None,
-                    "invalid": sum(
-                        index[m, i, metric]["answer"] is None for i in range(n)
-                    )
-                    if metric in VIEWS
+                    "invalid": predictions.count(None)
+                    if predictions is not None
                     else None,
                 }
             )
-        calls = [index[m, i, v] for i in range(n) for v in VIEWS]
-        loads = session["loads"][m]
-        latency = np.array([c["seconds"] for c in calls])
-        timing.append(
-            {
-                "model": m,
-                "calls": len(calls),
-                "loads": len(loads),
-                "mean_load_s": np.mean([entry["load_s"] for entry in loads]),
-                **{
-                    k: loads[0][k]
-                    for k in ("parameters", "adapter_parameters", "adapter_bytes")
-                },
-                **{f"mean_{k}": np.mean([c[k] for c in calls]) for k in MEASURES[:3]},
-                "mean_s": latency.mean(),
-                "p50_s": np.median(latency),
-                "p95_s": np.quantile(latency, 0.95),
-                "peak_gb": max(c["peak_gb"] for c in calls),
-                "calls_per_s": 1 / latency.mean(),
-                "tokens_per_s": sum(c["generated_tokens"] for c in calls)
-                / latency.sum(),
-            }
-        )
+        calls = [index[model, i, view] for i in range(n) for view in VIEWS]
+        timing.append(_efficiency(model, calls, session["loads"][model]))
+
+    contrasts = []
     for m, base in (("fixed", "frozen"), ("shuffled", "frozen"), ("shuffled", "fixed")):
         for metric, values in measures[m].items():
             prior = measures[base][metric]
@@ -283,19 +307,12 @@ def replay_photos(
     folder: Path = ARCHIVE, out: Path = Path("results"), *, figures: bool = True
 ) -> list[Record]:
     tables = analyze_photos(folder)
-    out.mkdir(parents=True, exist_ok=True)
-    for name, rows in tables.items():
+    for rows in tables.values():
         for row in rows:
             for key, value in row.items():
                 if isinstance(value, (float, np.floating)):
                     row[key] = round(float(value), 9) or 0.0
-        with (out / f"{name}.csv").open("w", newline="") as fp:
-            writer = csv.DictWriter(fp, fieldnames=list(rows[0]), lineterminator="\n")
-            writer.writeheader()
-            writer.writerows(rows)
-    (out / "transfer.json").write_text(
-        json.dumps(tables, indent=2, allow_nan=False) + "\n"
-    )
+    write_tables(out / "transfer.json", tables)
     if figures:
         draw(tables["transfer"], out.parent / "assets/transfer.png")
     return [r for r in tables["transfer"] if r["metric"] == "both_orders"]
